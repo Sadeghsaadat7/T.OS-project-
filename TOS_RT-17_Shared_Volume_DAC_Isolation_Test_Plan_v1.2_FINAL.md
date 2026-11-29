@@ -3,7 +3,7 @@
 **Document ID:** TOS-RT-17-SVDAI-TP-001  
 **Version:** 1.2  
 **Date:** 2026-11-29  
-**Status:** FINAL — PREPARED FOR USER ACCEPTANCE; NOT UPLOADED; EXECUTION NOT AUTHORIZED  
+**Status:** FINAL — PREPARED FOR USER ACCEPTANCE; UPLOADED AND VERIFIED ON MAIN; EXECUTION NOT AUTHORIZED
 **Assessment Track:** Local Execution Environment Feasibility — Agent Identity & Permission Isolation  
 **Target Runtime:** Podman 6.2.1 / WSL2 / Linux ARM64 / rootless  
 **Target Image:** Existing local `quay.io/fedora/fedora:latest` (`linux/arm64`); image pull prohibited  
@@ -735,14 +735,16 @@ If container removal fails, do not remove the volume until all v1.2 containers a
 |---|---|
 | Document ID | `TOS-RT-17-SVDAI-TP-001` |
 | Version | `1.2` |
-| Status | `FINAL — PREPARED FOR USER ACCEPTANCE; NOT UPLOADED; EXECUTION NOT AUTHORIZED` |
+| Status | FINAL — PREPARED FOR USER ACCEPTANCE; UPLOADED AND VERIFIED ON MAIN; EXECUTION NOT AUTHORIZED |
 | Supersedes | v1.1 procedure for any future formal RT-17 run; v1.0 and v1.1 remain historical records |
 | Change Summary | Retains v1.1 initializer-first copy-up and DAC procedure; accepts the protected v1.0 initializer as `running` or normal `exited/0` with empty `State.Error`; adds field-level v1.0 volume baseline validation before and after the run; adds explicit runtime and superseded-resource preflight gates; strengthens final canary integrity checks; reserves isolated v1.2 resource names |
-| Plan Review | `FINAL TECHNICAL REVIEW COMPLETED — USER ACCEPTANCE PENDING` |
-| GitHub Upload | `NOT UPLOADED` |
-| GitHub Verification | `NOT VERIFIED` |
+| Plan Review | FINAL TECHNICAL REVIEW COMPLETED — USER ACCEPTANCE PENDING |
+| GitHub Upload |UPLOADED — VERIFIED ON MAIN |
+| GitHub Verification | PASS — EXACT FILE PRESENT ON MAIN; CONTENT AND BLOB SHA VERIFIED |
+| Commit SHA: ef3f099db41b56c15919a76d3f8015e416ea9857|
+| Blob SHA: b6f9d9684d8e1227d6d30d3facbe5295aca0d83a|
 | GitHub Path | `TOS_RT-17_Shared_Volume_DAC_Isolation_Test_Plan_v1.2_FINAL.md` |
-| Execution Authorization | `NOT AUTHORIZED — REQUIRES SEPARATE EXPLICIT USER APPROVAL AFTER UPLOAD VERIFICATION` |
+| Execution Authorization | NOT AUTHORIZED |
 | Test Execution | `NOT STARTED` |
 | Test Result | `NOT ASSESSED` |
 | Production Authorization | `NOT GRANTED` |
