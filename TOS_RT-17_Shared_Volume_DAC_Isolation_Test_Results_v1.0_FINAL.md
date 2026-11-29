@@ -257,7 +257,7 @@ No unauthorized cross-file operation succeeded. No permission, owner, mount, map
 | Formal result | PASS |
 | Scoped cleanup | PASS |
 | Production authorization | NOT GRANTED |
-| GitHub upload | PENDING USER ACTION |
+| GitHub upload | UPLOADED — VERIFIED ON MAIN |
 | User acceptance of this report | PENDING |
 | Next stage | User review and acceptance; then manual GitHub upload and read-only verification |
 
