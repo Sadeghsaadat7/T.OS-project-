@@ -3,7 +3,7 @@
 **Document ID:** TOS-RT-17-SVDAI-TP-001  
 **Version:** 1.4  
 **Date:** 2026-11-29  
-**Status:** FINAL — ACCEPTED BY USER; V1.4 CONTINUATION AUTHORIZED; EXECUTION COMPLETED; RESULT PASS; SCOPED CLEANUP VERIFIED  
+**Status:** FINAL — ACCEPTED BY USER; V1.4 CONTINUATION AUTHORIZED; EXECUTION COMPLETED; RESULT PASS; SCOPED CLEANUP VERIFIED; RESULTS REPORT ACCEPTED; RT-17 CLOSED 
 **Assessment Track:** Local Execution Environment Feasibility — Agent Identity & Permission Isolation  
 **Target Runtime:** Podman 6.2.1 / WSL2 / Linux ARM64 / rootless  
 **Target Image:** Existing local `quay.io/fedora/fedora:latest` (`linux/arm64`); image pull prohibited  
@@ -296,7 +296,7 @@ The Step 7.8A output must be retained as evidence even if it fails. Do not recon
 |---|---|
 | Document ID | `TOS-RT-17-SVDAI-TP-001` |
 | Version | `1.4` |
-| Status | FINAL — ACCEPTED BY USER; CONTINUATION AUTHORIZED; EXECUTION COMPLETED; RESULT PASS; SCOPED CLEANUP VERIFIED |
+| Status | FINAL — ACCEPTED BY USER; CONTINUATION AUTHORIZED; EXECUTION COMPLETED; RESULT PASS; SCOPED CLEANUP VERIFIED; RESULTS REPORT ACCEPTED; RT-17 CLOSED |
 | Supersedes | v1.3 only for the Step 7.8 acceptance criterion, final ownership-view interpretation, and continuation point; all unaffected v1.3 controls remain applicable |
 | Change Summary | Corrects the initializer's unmapped UID/GID acceptance criterion; documents UID/GID mapping arithmetic; adds read-only overflow UID/GID confirmation; defines continuation from the existing v1.3 resources without recreation |
 | Technical Review | PASS — DOCUMENT/PROCEDURE REVIEW COMPLETED ON 2026-11-29; EXECUTION EVIDENCE AND OUTCOME DOCUMENTED IN THE RESULTS REPORT |
@@ -306,7 +306,8 @@ The Step 7.8A output must be retained as evidence even if it fails. Do not recon
 | Continuation Authorization | AUTHORIZED — USER APPROVED ON 2026-11-29 |
 | Test Execution | COMPLETED — STEP 7.8A AND STEPS 7.9–7.14 PASS; SCOPED CLEANUP VERIFIED |
 | Test Result | PASS — SEE `TOS-RT-17-SVDAI-TR-001`, VERSION `1.0` |
+| Results Report Acceptance | ACCEPTED — USER CONFIRMED ON 2026-11-29 |
 | Production Authorization | NOT GRANTED |
-| Next Stage | User review and explicit acceptance of the RT-17 results report; then RT-17 stage closure. Production authorization remains not granted. |
+| Next Stage | RT-17 CLOSED — Results report `TOS-RT-17-SVDAI-TR-001`, version `1.0`, accepted by the user on 2026-11-29. Production Authorization remains NOT GRANTED. |
 
 **End of Document**
