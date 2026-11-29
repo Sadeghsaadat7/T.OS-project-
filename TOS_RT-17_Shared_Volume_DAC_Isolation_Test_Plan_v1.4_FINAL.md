@@ -3,7 +3,7 @@
 **Document ID:** TOS-RT-17-SVDAI-TP-001  
 **Version:** 1.4  
 **Date:** 2026-11-29  
-**Status:** FINAL — TECHNICAL REVIEW PASSED; PREPARED FOR USER ACCEPTANCE; NOT UPLOADED; V1.4 CONTINUATION NOT AUTHORIZED  
+**Status:** FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING; V1.4 CONTINUATION NOT AUTHORIZED  
 **Assessment Track:** Local Execution Environment Feasibility — Agent Identity & Permission Isolation  
 **Target Runtime:** Podman 6.2.1 / WSL2 / Linux ARM64 / rootless  
 **Target Image:** Existing local `quay.io/fedora/fedora:latest` (`linux/arm64`); image pull prohibited  
@@ -297,12 +297,12 @@ The Step 7.8A output must be retained as evidence even if it fails. Do not recon
 |---|---|
 | Document ID | `TOS-RT-17-SVDAI-TP-001` |
 | Version | `1.4` |
-| Status | FINAL — TECHNICAL REVIEW PASSED; PREPARED FOR USER ACCEPTANCE; NOT UPLOADED; V1.4 CONTINUATION NOT AUTHORIZED |
+| Status | FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING; V1.4 CONTINUATION NOT AUTHORIZED |
 | Supersedes | v1.3 only for the Step 7.8 acceptance criterion, final ownership-view interpretation, and continuation point; all unaffected v1.3 controls remain applicable |
 | Change Summary | Corrects the initializer's unmapped UID/GID acceptance criterion; documents UID/GID mapping arithmetic; adds read-only overflow UID/GID confirmation; defines continuation from the existing v1.3 resources without recreation |
 | Technical Review | PASS — DOCUMENT/PROCEDURE REVIEW COMPLETED ON 2026-11-29; POWERSHELL 5.1 RUNTIME NOT EXECUTED; USER ACCEPTANCE PENDING |
-| GitHub Upload | NOT UPLOADED |
-| GitHub Verification | NOT VERIFIED |
+| GitHub Upload | UPLOADED — VERIFIED ON MAIN |
+| GitHub Verification | PASS |
 | Plan Acceptance | PENDING USER ACCEPTANCE |
 | Continuation Authorization | NOT AUTHORIZED |
 | Test Execution | PAUSED AFTER V1.3 STEP 7.8; V1.4 CONTINUATION NOT STARTED |
