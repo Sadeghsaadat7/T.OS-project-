@@ -741,8 +741,6 @@ If container removal fails, do not remove the volume until all v1.2 containers a
 | Plan Review | FINAL TECHNICAL REVIEW COMPLETED — USER ACCEPTANCE PENDING |
 | GitHub Upload |UPLOADED — VERIFIED ON MAIN |
 | GitHub Verification | PASS — EXACT FILE PRESENT ON MAIN; CONTENT AND BLOB SHA VERIFIED |
-| GitHub Commit SHA | `4271a3a39b36af8137713057332da1de87bcee62` |
-| GitHub Blob SHA | `06043366bfaf03b2a6b7abb1edc661ecf62b7fb7` |
 | GitHub Path | `TOS_RT-17_Shared_Volume_DAC_Isolation_Test_Plan_v1.2_FINAL.md` |
 | Execution Authorization | NOT AUTHORIZED |
 | Test Execution | `NOT STARTED` |
