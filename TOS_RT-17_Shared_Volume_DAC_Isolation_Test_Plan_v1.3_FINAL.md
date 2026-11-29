@@ -3,7 +3,7 @@
 **Document ID:** TOS-RT-17-SVDAI-TP-001  
 **Version:** 1.3  
 **Date:** 2026-11-29  
-**Status:** FINAL — PREPARED FOR USER ACCEPTANCE; NOT UPLOADED; EXECUTION NOT AUTHORIZED  
+**Status:**FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING; EXECUTION NOT AUTHORIZED
 **Assessment Track:** Local Execution Environment Feasibility — Agent Identity & Permission Isolation  
 **Target Runtime:** Podman 6.2.1 / WSL2 / Linux ARM64 / rootless  
 **Target Image:** Existing local `quay.io/fedora/fedora:latest` (`linux/arm64`); image pull prohibited  
@@ -1059,12 +1059,12 @@ If container removal fails, do not remove the volume until all v1.3 containers a
 |---|---|
 | Document ID | `TOS-RT-17-SVDAI-TP-001` |
 | Version | `1.3` |
-| Status | FINAL — PREPARED FOR USER ACCEPTANCE; NOT UPLOADED; EXECUTION NOT AUTHORIZED |
+| Status | FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING; EXECUTION NOT AUTHORIZED |
 | Supersedes | v1.2 procedure for any future formal RT-17 run; v1.0, v1.1, and v1.2 remain historical records |
 | Change Summary | Retains the shared-volume DAC objective and initializer-first copy-up design; records the v1.2 command-transport failure; protects v1.2 failed resources; reserves isolated v1.3 resource names; uses direct `sleep infinity` container commands and a UTF-8 Base64 shell-script helper; adds a transport smoke gate and expanded read-only historical-resource preflight |
-| Plan Review | FINAL TECHNICAL REVIEW COMPLETED — USER ACCEPTANCE PENDING |
-| GitHub Upload | NOT UPLOADED |
-| GitHub Verification | NOT VERIFIED |
+| Plan Review |FINAL TECHNICAL REVIEW COMPLETED — USER ACCEPTANCE PENDING|
+| GitHub Upload | UPLOADED — VERIFIED ON MAIN |
+| GitHub Verification |PASS — EXACT FILE PRESENT ON MAIN; CONTENT AND BLOB SHA VERIFIED |
 | Execution Authorization | NOT AUTHORIZED |
 | Test Execution | NOT STARTED |
 | Test Result | NOT ASSESSED |
