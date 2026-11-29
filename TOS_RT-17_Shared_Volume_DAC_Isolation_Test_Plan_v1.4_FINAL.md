@@ -3,7 +3,7 @@
 **Document ID:** TOS-RT-17-SVDAI-TP-001  
 **Version:** 1.4  
 **Date:** 2026-11-29  
-**Status:** FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING; V1.4 CONTINUATION NOT AUTHORIZED  
+**Status:** FINAL — ACCEPTED BY USER; V1.4 CONTINUATION AUTHORIZED; EXECUTION COMPLETED; RESULT PASS; SCOPED CLEANUP VERIFIED  
 **Assessment Track:** Local Execution Environment Feasibility — Agent Identity & Permission Isolation  
 **Target Runtime:** Podman 6.2.1 / WSL2 / Linux ARM64 / rootless  
 **Target Image:** Existing local `quay.io/fedora/fedora:latest` (`linux/arm64`); image pull prohibited  
@@ -292,22 +292,21 @@ The Step 7.8A output must be retained as evidence even if it fails. Do not recon
 3. RT-17 v1.3 Step 7.8 execution evidence — PowerShell output supplied on 2026-11-29, including successful A/B canary creation and the three namespace metadata views.
 
 ## 12. Document Control
-
 | Field | Value |
 |---|---|
 | Document ID | `TOS-RT-17-SVDAI-TP-001` |
 | Version | `1.4` |
-| Status | FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING; V1.4 CONTINUATION NOT AUTHORIZED |
+| Status | FINAL — ACCEPTED BY USER; CONTINUATION AUTHORIZED; EXECUTION COMPLETED; RESULT PASS; SCOPED CLEANUP VERIFIED |
 | Supersedes | v1.3 only for the Step 7.8 acceptance criterion, final ownership-view interpretation, and continuation point; all unaffected v1.3 controls remain applicable |
 | Change Summary | Corrects the initializer's unmapped UID/GID acceptance criterion; documents UID/GID mapping arithmetic; adds read-only overflow UID/GID confirmation; defines continuation from the existing v1.3 resources without recreation |
-| Technical Review | PASS — DOCUMENT/PROCEDURE REVIEW COMPLETED ON 2026-11-29; POWERSHELL 5.1 RUNTIME NOT EXECUTED; USER ACCEPTANCE PENDING |
+| Technical Review | PASS — DOCUMENT/PROCEDURE REVIEW COMPLETED ON 2026-11-29; EXECUTION EVIDENCE AND OUTCOME DOCUMENTED IN THE RESULTS REPORT |
 | GitHub Upload | UPLOADED — VERIFIED ON MAIN |
 | GitHub Verification | PASS |
-| Plan Acceptance | PENDING USER ACCEPTANCE |
-| Continuation Authorization | NOT AUTHORIZED |
-| Test Execution | PAUSED AFTER V1.3 STEP 7.8; V1.4 CONTINUATION NOT STARTED |
-| Test Result | NOT ASSESSED |
+| Plan Acceptance | ACCEPTED — USER APPROVED ON 2026-11-29 |
+| Continuation Authorization | AUTHORIZED — USER APPROVED ON 2026-11-29 |
+| Test Execution | COMPLETED — STEP 7.8A AND STEPS 7.9–7.14 PASS; SCOPED CLEANUP VERIFIED |
+| Test Result | PASS — SEE `TOS-RT-17-SVDAI-TR-001`, VERSION `1.0` |
 | Production Authorization | NOT GRANTED |
-| Next Stage | User reviews and accepts v1.4; upload and verify exact file on `main`; obtain separate explicit authorization; then execute Step 7.8A read-only reconciliation |
+| Next Stage | User review and explicit acceptance of the RT-17 results report; then RT-17 stage closure. Production authorization remains not granted. |
 
 **End of Document**
