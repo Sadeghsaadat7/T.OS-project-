@@ -2,7 +2,7 @@
 ## Security Test Progress Report v1.1
 
 **Date:** 2026-11-29
-**Document Status:** FINAL — READY FOR GITHUB UPLOAD; USER ACCEPTANCE PENDING
+**Document Status:** FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING
 **Supersedes:** Progress Report v1.0 for the current consolidated status only; v1.0 remains preserved as a historical snapshot
 **Scope:** Local Execution Environment — Security and Evidence Infrastructure Feasibility
 **Project:** Trading Operations System (TOS)
@@ -207,11 +207,10 @@ This report is a consolidated summary, not a replacement for the source plans or
 | Parent ID-15 document-control reconciliation | OPEN — see Section 5.1 |
 | Next technical test | NOT SELECTED / NOT AUTHORIZED |
 | Production authorization | NOT GRANTED |
-| Document status | FINAL — READY FOR GITHUB UPLOAD |
+| Document status | FINAL — UPLOADED AND VERIFIED ON MAIN; USER ACCEPTANCE PENDING |
 | User acceptance of this progress report | PENDING |
-| GitHub upload verification | PENDING USER ACTION |
-| Next stage | User uploads this report to `main` and confirms the upload; read-only content verification follows, then explicit report acceptance. Parent ID-15 document-control reconciliation remains a separate open item. |
-
+| GitHub upload verification | VERIFIED ON MAIN |
+| Next stage | User review and explicit acceptance of this progress report; then progress-report acceptance and closure of this reconciliation stage. Parent ID-15 document-control reconciliation remains a separate open item. |
 This progress report closes only the current evidence-reconciliation drafting task after user acceptance and verified repository publication. It does not close the broader ID-15 feasibility assessment or authorize any technical test.
 
 ---
