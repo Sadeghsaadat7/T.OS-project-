@@ -3,7 +3,7 @@
 **Document ID:** TOS-RT-17-SVDAI-TR-001  
 **Version:** 1.0  
 **Date:** 2026-11-29  
-**Status:** FINAL — FORMAL TEST RESULT: PASS; SCOPED CLEANUP VERIFIED; USER ACCEPTANCE PENDING
+**Status:** FINAL — FORMAL TEST RESULT: PASS; SCOPED CLEANUP VERIFIED; USER ACCEPTED; RT-17 CLOSED
 **Assessment Track:** Local Execution Environment Feasibility — Agent Identity & Permission Isolation  
 **Test Class:** Controlled, synthetic, non-production runtime validation  
 **Authority:** TOS Human Authority / System Owner
@@ -53,7 +53,7 @@ The v1.4 Document Control section has now been updated to reflect these events. 
 
 No GitHub write was performed by the assistant. The previously published results-report revision, blob `dbf8b6ca53a763b8bce66ad071eae7fd7b5e4ae2`, was manually uploaded by the user and read-only verified on `main`. This corrected revision incorporates the document-control updates.
 
-User acceptance of this results report remains pending.
+The user explicitly accepted this results report on 2026-11-29. RT-17 is closed following acceptance of the final results report and completion of the required document-control closeout.
 
 ## 3. Test Environment
 
@@ -261,14 +261,14 @@ No unauthorized cross-file operation succeeded. No permission, owner, mount, map
 |---|---|
 | Document ID | `TOS-RT-17-SVDAI-TR-001` |
 | Version | `1.0` |
-| Status | FINAL — FORMAL TEST RESULT: PASS; SCOPED CLEANUP VERIFIED; USER ACCEPTANCE PENDING |
+| Status | FINAL — FORMAL TEST RESULT: PASS; SCOPED CLEANUP VERIFIED; USER ACCEPTED; RT-17 CLOSED |
 | Governing procedure | RT-17 v1.3, continued under accepted and authorized v1.4 correction |
 | Execution date | 2026-11-29 |
 | Formal result | PASS |
 | Scoped cleanup | PASS |
 | Production authorization | NOT GRANTED |
 | GitHub upload | UPLOADED — VERIFIED ON MAIN |
-| User acceptance of this report | PENDING |
-| Next stage | User review and explicit acceptance of this report; then RT-17 stage closure |
+| User acceptance of this report | ACCEPTED — USER CONFIRMED ON 2026-11-29 |
+| Next stage | RT-17 CLOSED — No further RT-17 test execution is required or authorized by this test record. Production Authorization remains NOT GRANTED. |
 
 **End of Document**
