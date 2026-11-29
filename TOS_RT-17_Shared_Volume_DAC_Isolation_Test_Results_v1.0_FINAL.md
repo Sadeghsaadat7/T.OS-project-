@@ -3,7 +3,7 @@
 **Document ID:** TOS-RT-17-SVDAI-TR-001  
 **Version:** 1.0  
 **Date:** 2026-11-29  
-**Status:** FINAL — READY FOR USER ACCEPTANCE; FORMAL TEST RESULT: PASS; SCOPED CLEANUP VERIFIED  
+**Status:** FINAL — FORMAL TEST RESULT: PASS; SCOPED CLEANUP VERIFIED; USER ACCEPTANCE PENDING
 **Assessment Track:** Local Execution Environment Feasibility — Agent Identity & Permission Isolation  
 **Test Class:** Controlled, synthetic, non-production runtime validation  
 **Authority:** TOS Human Authority / System Owner
@@ -36,16 +36,24 @@ The formal run used the resources created under v1.3 and continued under the cor
 | Original formal execution plan | `TOS_RT-17_Shared_Volume_DAC_Isolation_Test_Plan_v1.3_FINAL.md` |
 | v1.3 plan blob on `main` | `a0d17ba2b72276842cecf846f914dea3298c6c34` |
 | Corrective continuation plan | `TOS_RT-17_Shared_Volume_DAC_Isolation_Test_Plan_v1.4_FINAL.md` |
-| v1.4 plan blob on `main` | `ae5f0fb144b411dc562a0173ae2dc254a9e16fb1` |
+| v1.4 execution-baseline blob used for plan acceptance and authorization | `ae5f0fb144b411dc562a0173ae2dc254a9e16fb1` |
 | v1.4 user acceptance | Explicitly provided in the conversation on 2026-11-29 |
 | v1.4 continuation authorization | Explicitly provided in the conversation on 2026-11-29 |
+| v1.2 user acceptance | Explicitly provided on 2026-11-29 |
+| v1.2 execution authorization | Explicitly provided on 2026-11-29; execution was blocked at the initializer gate |
 | Scoped v1.3 cleanup authorization | Explicitly provided after final integrity review on 2026-11-29 |
 
-### 2.1 Repository document-control discrepancy
+### 2.1 Repository Document-Control Reconciliation
 
-The copy of the v1.4 plan fetched read-only from GitHub `main` still contains stale status fields in Section 12 / Document Control stating that user acceptance is pending, continuation is not authorized, and execution is paused. Those fields do not reflect the user's subsequent explicit approvals in the conversation. The v1.4 plan content/blob was not modified during this test. The status metadata should be reconciled in the repository as a separate user-controlled documentation update.
+The v1.4 revision used as the execution baseline was uploaded to `main` with pre-execution status fields that still showed acceptance pending, continuation unauthorized, and execution paused.
 
-No GitHub write was performed by the assistant. Upload and repository verification of this results report remain pending. The user's acceptance of this report is also pending.
+The user subsequently explicitly accepted v1.4 and authorized continuation. Step 7.8A and the remaining formal test steps were completed, followed by the explicitly authorized scoped cleanup.
+
+The v1.4 Document Control section has now been updated to reflect these events. The original execution-baseline blob SHA is preserved in Section 2 for traceability. This administrative correction does not change the approved technical procedure or the recorded execution evidence.
+
+No GitHub write was performed by the assistant. The previously published results-report revision, blob `dbf8b6ca53a763b8bce66ad071eae7fd7b5e4ae2`, was manually uploaded by the user and read-only verified on `main`. This corrected revision incorporates the document-control updates.
+
+User acceptance of this results report remains pending.
 
 ## 3. Test Environment
 
@@ -92,7 +100,9 @@ The same named volume was mounted read/write at `/usr/share` in the initializer,
 
 The three ranges were pairwise non-overlapping. A's in-container UID/GID `1000` maps to parent ID `197609`; B's in-container UID/GID `1000` maps to parent ID `263145`. Both are outside the initializer's mapped parent-ID range, which ends at `196608`.
 
-The v1.4 reconciliation read-back confirmed initializer `overflowuid=65534` and `overflowgid=65534`. The initializer's `65534:65534` view of the workload-owned files was therefore interpreted as the expected unmapped-ID presentation, not as evidence that the initializer owned those files.
+The v1.4 reconciliation read-back, performed from inside the initializer, confirmed that `/proc/sys/kernel/overflowuid` and `/proc/sys/kernel/overflowgid` returned `65534` each. Linux uses the configured overflow UID/GID when an ID cannot be represented in the target User Namespace in user-space results such as `stat(2)`. The default value is `65534`.
+
+Together with the recorded creator identities and UID/GID mapping arithmetic, these read-backs support interpreting the initializer's `65534:65534` view of the workload-owned files as the expected unmapped-ID presentation, not as evidence that the initializer owned those files.
 
 ### 4.3 Expected ownership views
 
@@ -125,7 +135,7 @@ The formal test used the already-created v1.3 resources. No resources were recre
 
 ### 5.1 Step 7.8 amendment interpretation
 
-The original v1.3 Step 7.8 expected the initializer to display the creators' mapped owner IDs. That expectation was incompatible with the recorded namespace maps: the A and B parent owner IDs (`197609` and `263145`) were outside the initializer's mapped range (`131073–196608`). The observed initializer view of `65534:65534` was consistent with the namespace overflow UID/GID, which Step 7.8A subsequently confirmed as `65534` for both UID and GID.
+The original v1.3 Step 7.8 expected the initializer to display the creators' mapped owner IDs. That expectation was incompatible with the recorded namespace maps: the A and B parent owner IDs (`197609` and `263145`) were outside the initializer's mapped range (`131073–196608`). The observed initializer view of `65534:65534` was consistent with the overflow UID/GID values, which Step 7.8A subsequently confirmed as `65534` for both UID and GID.
 
 The original Step 7.8 was therefore recorded as paused for a criterion mismatch, not as a failed DAC control. The v1.4 read-only reconciliation passed. No ownership, permission, sysctl, mount, mapping, or container-state modification was used to obtain that result.
 
@@ -191,7 +201,7 @@ Earlier plan/setup attempts are retained as history and must not be conflated wi
 
 - **v1.0:** The initial setup encountered first-mount volume ownership/copy-up behavior. It did not establish a formal DAC pass or fail.
 - **v1.1:** Formal preflight was blocked because the protected v1.0 initializer had naturally exited (`ExitCode=0`) while the v1.1 preflight required it to be running. No v1.1 formal resources were created.
-- **v1.2:** The initializer shell command was split by Windows PowerShell 5.1 native argument quoting; `stat` reported `missing operand`, and the initializer exited with code `1`. The v1.2 formal test was blocked at its initializer gate. No A/B workload test was run.
+- **v1.2:** The user accepted the v1.2 plan and explicitly authorized its execution on 2026-11-29. Execution was blocked at the initializer gate because Windows PowerShell 5.1 native argument quoting split the `stat` command arguments. The command returned `stat: missing operand`, and the initializer exited with code `1`. No A/B workload test was run. This attempt is classified as BLOCKED, not as a DAC PASS or FAIL.
 - **Design probes P1–P10:** Completed as isolated feasibility probes and cleaned. They are design evidence only and are not counted as formal RT-17 test results.
 
 These earlier events do not change the PASS result for the later formal run. The historical v1.0 and v1.2 resources were preserved.
@@ -219,7 +229,7 @@ The shared directory is intentionally world-writable (`1777`) to permit each wor
 ## 9. Deviations, Evidence Retention, and Issues
 
 1. **Corrected Step 7.8 acceptance criterion:** The initializer ownership-view criterion in v1.3 was technically incorrect for the recorded non-overlapping mappings. v1.4 corrected the interpretation and added read-only confirmation of overflow UID/GID. Step 7.8A passed.
-2. **Stale v1.4 status metadata on GitHub:** The fetched repository copy still records acceptance pending and continuation unauthorized, despite later explicit approvals by the user in the conversation. This is a document-control discrepancy, not a test failure. It requires a separate user-controlled repository update.
+2. **v1.4 post-execution document-control reconciliation:** The original execution-baseline revision contained pre-execution status fields. The Document Control section has now been updated to reflect the user's explicit acceptance, continuation authorization, completed execution, PASS result, and verified scoped cleanup. The original execution-baseline blob SHA is preserved in Section 2 for traceability. This administrative correction did not alter the test procedure or execution evidence.
 3. **Evidence form:** This results document is a structured summary of the PowerShell evidence supplied during the execution conversation. It is not a verbatim transcript of every command and output. The original execution messages/console outputs remain the detailed source evidence and should be retained or exported as companion evidence with this report. In particular, this report records the Step 7.10 and Step 7.11 capture markers but does not assert exact timestamps for those two steps where an exact timestamp is not restated in the retained execution record.
 
 No unauthorized cross-file operation succeeded. No permission, owner, mount, mapping, sysctl, or container-configuration workaround was applied during the formal access tests.
@@ -251,7 +261,7 @@ No unauthorized cross-file operation succeeded. No permission, owner, mount, map
 |---|---|
 | Document ID | `TOS-RT-17-SVDAI-TR-001` |
 | Version | `1.0` |
-| Status | FINAL — READY FOR USER ACCEPTANCE; RESULT PASS; CLEANUP VERIFIED |
+| Status | FINAL — FORMAL TEST RESULT: PASS; SCOPED CLEANUP VERIFIED; USER ACCEPTANCE PENDING |
 | Governing procedure | RT-17 v1.3, continued under accepted and authorized v1.4 correction |
 | Execution date | 2026-11-29 |
 | Formal result | PASS |
@@ -259,6 +269,6 @@ No unauthorized cross-file operation succeeded. No permission, owner, mount, map
 | Production authorization | NOT GRANTED |
 | GitHub upload | UPLOADED — VERIFIED ON MAIN |
 | User acceptance of this report | PENDING |
-| Next stage | User review and acceptance; then manual GitHub upload and read-only verification |
+| Next stage | User review and explicit acceptance of this report; then RT-17 stage closure |
 
 **End of Document**
