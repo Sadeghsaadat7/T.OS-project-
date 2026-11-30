@@ -2,8 +2,9 @@
 
 **Document ID:** TOS-ID-15N-MRITP-001  
 **Version:** 1.0  
-**Status:** FINAL — READY FOR USER REVIEW / GITHUB UPLOAD  
+| Document Status | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** | 
 **Assessment Track:** ID-15 — Independent Execution Environment Feasibility Assessment  
+| Verified GitHub Path | `TOS_ID-15N_Minimum_Runtime_Isolation_Test_Plan_v1.0_FINAL.md` |
 **Prepared:** 2026-11-22  
 **Authority:** TOS Human Authority / System Owner
 
@@ -315,10 +316,14 @@ A PASS in RT-10 or RT-11 is evidence about the tested Windows mechanisms only. I
 
 ## Document Control
 
-**Document status:** FINAL — READY FOR USER REVIEW / GITHUB UPLOAD  
+| Document Status | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** | 
 **Plan review/acceptance:** PENDING USER REVIEW  
 **Test execution status:** NOT EXECUTED  
 **State-changing test authorization:** NOT GRANTED  
 **System changes authorized by this document:** NONE  
 **Runtime selection:** NOT FINALIZED  
 **Production authorization:** NOT GRANTED
+| User Acceptance | PENDING |
+| Stage Closure | NOT CLOSED — user review and explicit acceptance pending |
+
+**Document control note:** This test plan is uploaded and verified on the GitHub main branch at the repository path recorded above. The plan remains subject to user review and explicit acceptance. No test execution is authorized by this document-control update.****
