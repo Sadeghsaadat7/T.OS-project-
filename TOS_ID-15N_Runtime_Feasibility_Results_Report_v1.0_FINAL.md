@@ -386,10 +386,6 @@ The report does not claim that:
 
 The findings are limited to the specific observations and test scope recorded in this report. Where an output was not supplied or a behavior was not tested, the corresponding claim remains unverified.
 
-**Header Status:**
-
-**Status:** FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING
-
 ---
 
 ## 16. Document Control
