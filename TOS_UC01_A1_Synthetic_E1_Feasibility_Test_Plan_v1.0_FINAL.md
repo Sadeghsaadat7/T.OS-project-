@@ -592,7 +592,7 @@ These references provide traceability to the accepted task baseline only. Actual
 | A1 Task Package | CLOSED — ACCEPTED |
 | A1 Executor Method & Readiness Assessment | CLOSED — ACCEPTED |
 | Local A1 Structured Executor Feasibility Plan | Accepted baseline |
-| Synthetic E1 Feasibility Test Plan | FINAL — FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE |
+| Synthetic E1 Feasibility Test Plan | FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE |
 | Executor selection | NOT PERFORMED |
 | Existing-capability inventory | NOT PERFORMED |
 | Test environment approval | NOT PERFORMED |
