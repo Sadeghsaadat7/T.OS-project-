@@ -274,7 +274,7 @@ The Human Authority formally accepted the proposed responsibility interpretation
 
 **Human Authority acceptance:** ACCEPTED — 2026-11-30.  
 **GitHub upload:** COMPLETED — 2026-11-30.  
-**Main-branch verification:** COMPLETED — exact content fetched from `main`; Git Blob SHA `0af957661a2880c35bba4951a314ff1daa6a6976`.  
+**Main-branch verification:** COMPLETED — exact content fetched from `main`.  
 **Production Authorization:** NOT GRANTED.
 
 ---
