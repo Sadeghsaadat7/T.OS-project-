@@ -6,11 +6,11 @@
 | Version | `1.0` |
 | Assessment date | 2026-11-22 |
 | Evidence cutoff | 2026-11-22 |
-| Status | **FINAL — READY FOR GITHUB UPLOAD** |
-| Recommended GitHub path | `TOS_External_Memory/TOS_ID-15M_Local_Runtime_Readiness_Linux_VM_Feasibility_Assessment_v1.0.md` |
+| Status | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** |
+| Verified GitHub path | `TOS_ID-15M_Local_Runtime_Readiness_Linux_VM_Feasibility_Assessment_v1.0.md` |
 | Scope | Surface Pro X local runtime readiness; Windows Sandbox and Linux ARM64 VM feasibility |
 | Decision authority | TOS Human Authority / System Owner |
-| Stage closure | **PENDING GITHUB UPLOAD AND EXPLICIT USER CONFIRMATION** |
+| Stage closure | **PENDING USER REVIEW AND EXPLICIT ACCEPTANCE** |
 
 ---
 
@@ -263,8 +263,8 @@ If a later proof-of-boot test is approved, it must be limited to one VM and must
 | Linux VM execution | **NOT DEMONSTRATED** |
 | Runtime selection | **NOT MADE** |
 | Production authorization | **NOT GRANTED** |
-| Document | **FINAL — READY FOR GITHUB UPLOAD** |
-| Stage closure | **NOT CLOSED — upload and explicit user confirmation pending** |
+| Document | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** |
+| Stage closure | **NOT CLOSED — user review and explicit acceptance pending** |
 
 ## 12. References
 
@@ -284,4 +284,4 @@ The following external documentation supports the platform-level statements. The
 
 ---
 
-**Document control note:** This document is final and prepared for repository upload. The ID-15M stage remains open until the user confirms that the final file has been uploaded to the designated GitHub location.
+**Document control note:** This assessment is uploaded and verified on the GitHub main branch at the repository path recorded above. Its technical findings remain limited to the evidence cutoff of 2026-11-22. The ID-15M stage remains open pending user review and explicit acceptance.
