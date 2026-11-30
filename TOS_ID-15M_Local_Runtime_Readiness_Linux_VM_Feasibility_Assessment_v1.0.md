@@ -6,11 +6,11 @@
 | Version | `1.0` |
 | Assessment date | 2026-11-22 |
 | Evidence cutoff | 2026-11-22 |
-| Status | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** |
+| Status | **FINAL — ACCEPTED BY USER; UPLOADED AND VERIFIED ON MAIN** |
 | Verified GitHub path | `TOS_ID-15M_Local_Runtime_Readiness_Linux_VM_Feasibility_Assessment_v1.0.md` |
 | Scope | Surface Pro X local runtime readiness; Windows Sandbox and Linux ARM64 VM feasibility |
 | Decision authority | TOS Human Authority / System Owner |
-| Stage closure | **PENDING USER REVIEW AND EXPLICIT ACCEPTANCE** |
+| Stage closure | **NOT CLOSED — parent ID-15 document-control reconciliation remains pending** |
 
 ---
 
@@ -263,8 +263,8 @@ If a later proof-of-boot test is approved, it must be limited to one VM and must
 | Linux VM execution | **NOT DEMONSTRATED** |
 | Runtime selection | **NOT MADE** |
 | Production authorization | **NOT GRANTED** |
-| Document | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** |
-| Stage closure | **NOT CLOSED — user review and explicit acceptance pending** |
+| Document | **FINAL — ACCEPTED BY USER; UPLOADED AND VERIFIED ON MAIN** |
+| Stage closure | **NOT CLOSED — parent ID-15 document-control reconciliation remains pending** |
 
 ## 12. References
 
@@ -284,4 +284,10 @@ The following external documentation supports the platform-level statements. The
 
 ---
 
-**Document control note:** This assessment is uploaded and verified on the GitHub main branch at the repository path recorded above. Its technical findings remain limited to the evidence cutoff of 2026-11-22. The ID-15M stage remains open pending user review and explicit acceptance.
+**Document control note:** This assessment was formally reviewed and accepted by the Human Authority / System Owner on 2026-11-30.
+
+The technical findings and host-state observations in this assessment remain limited to the evidence cutoff of 2026-11-22. Subsequent host/runtime changes and WSL2/Podman feasibility activity are documented separately in the ID-15N Runtime Feasibility Results Report v1.0. Those later activities do not retroactively alter the observations recorded in this assessment.
+
+Acceptance of this document does not establish practical Hyper-V readiness, demonstrate Linux VM execution, select a final TOS runtime, authorize feature activation, installation, VM creation, additional tests or system changes, or grant Production Authorization.
+
+The parent ID-15 document-control reconciliation remains open.
