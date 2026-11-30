@@ -4,7 +4,7 @@
 **Version:** 1.0  
 **Date:** 2026-11-30  
 **Document Type:** Interpretive Ownership and Boundary Reconciliation  
-**Status:** FINAL — PREPARED FOR HUMAN AUTHORITY ACCEPTANCE; NOT YET ACCEPTED OR UPLOADED  
+**Status:** FINAL — HUMAN AUTHORITY ACCEPTED; UPLOADED TO MAIN; CONTENT VERIFIED  
 **Authority:** Human Authority / System Owner  
 **Repository Baseline:** `main` — source files and Git Blob SHAs recorded in Section 10  
 **Scope:** Reconciliation of the D4/D9 traceability and observability ownership overlap only
@@ -266,15 +266,15 @@ Any later source revision must be reviewed before this reconciliation is reused 
 
 ## 11. Human Authority Review and Acceptance
 
-This document is finalized as a proposal for Human Authority decision. Its proposed responsibility split is not accepted merely by preparation, review, or GitHub upload.
+The Human Authority formally accepted the proposed responsibility interpretation on 2026-11-30. The acceptance is limited to the document-control clarification described below; it does not amend any frozen source architecture or authorize execution.
 
 **Acceptance statement:**
 
 > I accept the D4/D9 responsibility interpretation in Sections 2.2, 4, 5, 7, and 8 as the current document-control clarification for the existing architecture. This acceptance does not amend or replace any frozen source document, including D4, D5, D6, D8, D9, or D14; does not reopen or close an architectural stage; and does not authorize tests, implementation, installation, network connections, system changes, or Production activity.
 
-**Current status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE.  
-**GitHub upload:** NOT YET UPLOADED.  
-**Main-branch verification of this reconciliation:** NOT YET PERFORMED.  
+**Human Authority acceptance:** ACCEPTED — 2026-11-30.  
+**GitHub upload:** COMPLETED — 2026-11-30.  
+**Main-branch verification:** COMPLETED — exact content fetched from `main`; Git Blob SHA `0af957661a2880c35bba4951a314ff1daa6a6976`.  
 **Production Authorization:** NOT GRANTED.
 
 ---
