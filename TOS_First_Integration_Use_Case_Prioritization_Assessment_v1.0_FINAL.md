@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC-001  
 **Version:** v1.0  
-**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE AND GITHUB UPLOAD  
+**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE  
 **Date:** 2026-11-30  
 **Authority:** TOS Human Authority / System Owner  
 **Scope:** Prioritization and bounded definition of the first Integration Security use-case candidate  
@@ -251,7 +251,7 @@ A synthetic-only connectivity/security test, if later justified, must be separat
 
 ## 11. Next Bounded Work Item
 
-After this assessment is formally accepted and published, the next proposed work item is:
+After this assessment is formally accepted, the next proposed work item is:
 
 **UC-01 Definition — Single-Source-Unit Educational Workflow / Conditional INT-01 Assessment.**
 
@@ -285,7 +285,7 @@ Provider comparison/selection, real connectivity, source disclosure, practical t
 
 ## 13. Governance, Acceptance, and Version Record
 
-This document is final for the current prioritization scope and is submitted for Human Authority acceptance and repository publication.
+This document is final for the current prioritization scope, published in the main repository, and pending Human Authority acceptance.
 
 Acceptance means that the relative priority and the bounded UC-01 definition direction are accepted. It does not mean that a remote Model Provider is required, selected, trusted, or approved; that an Integration Profile is approved; that source material may be disclosed; that controls are implemented or tested; or that a test or Agent execution is authorized.
 
@@ -294,7 +294,7 @@ Any material change to the selected use case, Source Unit scope, operation inven
 | Version | Date | Status | Change |
 |---|---|---|---|
 | v0.1 | 2026-11-30 | Working Assessment | Initial comparison of four integration use-case candidates and first prioritization recommendation. |
-| v1.0 | 2026-11-30 | Final — Pending Human Authority Acceptance and GitHub Upload | Completed final review; qualified INT-01 as conditional on proving remote-provider necessity; clarified one-Source-Unit scope, existing A1–A5/G1–G4 boundaries, prerequisites, risks, readiness limitations, and non-authorizations. |
+| v1.0 | 2026-11-30 | Final — Pending Human Authority Acceptance | Completed final review; qualified INT-01 as conditional on proving remote-provider necessity; clarified one-Source-Unit scope, existing A1–A5/G1–G4 boundaries, prerequisites, risks, readiness limitations, and non-authorizations. |
 
 ---
 
