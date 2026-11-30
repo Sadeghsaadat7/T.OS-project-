@@ -3,7 +3,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-PKG-001  
 **Version:** v1.0  
-**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE AND GITHUB UPLOAD  
+**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE  
 **Date:** 2026-11-30  
 **Authority:** TOS Human Authority / System Owner  
 **Prepared by:** Project Designer / System Architect  
@@ -41,7 +41,7 @@ The assessment may not expand to another Registry row, another lesson, a seconda
 |---|---|
 | Task ID | `TOS-UC01-A1-SR-001` |
 | Task version | `v1.0` |
-| Package ID | `TOS-UC01-A1-PKG-001` |
+| Package ID | TOS-INTSEC-UC01-A1-PKG-001 |
 | Package version | `v1.0` |
 | Candidate ID | `SU-CAND-01` |
 | Task-scoped Source Unit / Candidate reference | `SU-CAND-01` — provisional candidate reference only; not an operational Source Unit selection |
@@ -230,10 +230,10 @@ Do not force an `ELIGIBLE` result to advance the workflow. An `A1` task result i
 | Registry / Knowledge Base modification | NOT AUTHORIZED |
 | Production Authorization | NOT GRANTED |
 
-This package is ready for Human Authority document acceptance and repository publication. After acceptance, it may be supplied to an authorized A1 executor together with the complete S10.5 Common Prompt-Control Baseline and A1-specific prompt. It does not claim the A1 assessment has run or passed.
+This package is published in the main repository and is pending Human Authority document acceptance. After acceptance, it may be supplied to an authorized A1 executor together with the complete S10.5 Common Prompt-Control Baseline and A1-specific prompt.
 
 ## 12. Version Record
 
 | Version | Date | Change | Status |
 |---|---|---|---|
-| v1.0 | 2026-11-30 | Initial bounded A1 task authorization and P1/P2/P3/P6 input package for SU-CAND-01 / Registry Record 57. | Final — pending Human Authority acceptance and GitHub upload |
+| v1.0 | 2026-11-30 | Initial bounded A1 task authorization and P1/P2/P3/P6 input package for SU-CAND-01 / Registry Record 57. | Final — Published; Pending Human Authority Acceptance |
