@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-DEF-001  
 **Version:** v1.0  
-**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE AND GITHUB UPLOAD  
+**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE  
 **Date:** 2026-11-30  
 **Authority:** TOS Human Authority / System Owner  
 **Prepared by:** Project Designer / System Architect  
@@ -10,7 +10,7 @@
 **Related Security Baseline:** TOS-INTSEC-BR-001 v1.0  
 **Production Authorization:** NOT GRANTED
 **Definition Outcome:** PASS — BOUNDED UC-01 DEFINITION AND METADATA-ONLY LEAD CANDIDATE IDENTIFIED; EXECUTION READINESS NOT ESTABLISHED
-
+**Current definition status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE.
 ---
 
 ## 1. Purpose
@@ -429,7 +429,7 @@ The source inventory and completion audit documents explicitly state that curren
 
 ## 15. Governance, Acceptance, and Version Record
 
-This document is final for the bounded definition scope and is submitted for Human Authority acceptance and repository publication.
+This document is final for the bounded definition scope, published in the main repository, and pending Human Authority acceptance.
 
 Acceptance applies only to the UC-01 definition, operation-to-criterion mapping, preliminary execution-mode positions, and the metadata-only lead-candidate recommendation as stated. It does not constitute selection of the operational Source Unit, authorization to access the source, an A1 assignment, G1 acceptance, provider approval, Integration Profile approval, or execution authorization.
 
@@ -440,6 +440,6 @@ Any change to the candidate record, scope, operation inventory, execution mode, 
 | v0.1 | 2026-11-30 | Working draft | Initial source-neutral UC-01 definition and Agent operation inventory. |
 | v0.2 | 2026-11-30 | Working draft | Expanded operation-to-criterion mapping, execution-mode alternatives, security preconditions, and A4 independence treatment. |
 | v0.3 | 2026-11-30 | Working draft | Added Source Unit candidate criteria and open-decision register. |
-| v1.0 | 2026-11-30 | Final — Pending Human Authority Acceptance and GitHub Upload | Completed final review; screened the exact 115-record Registry workbook; identified Record 57 as a provisional lead only; recorded candidate-level evidence/limitations; clarified E1 non-provider boundary, next A1 authorization gate, source references, and non-authorizations. |
+| v1.0 | 2026-11-30 | Final — Pending Human Authority Acceptance | Completed final review; screened the exact 115-record Registry workbook; identified Record 57 as a provisional lead only; recorded candidate-level evidence/limitations; clarified E1 non-provider boundary, next A1 authorization gate, source references, and non-authorizations. |
 
 **End of Document — TOS-INTSEC-UC01-DEF-001 v1.0**
