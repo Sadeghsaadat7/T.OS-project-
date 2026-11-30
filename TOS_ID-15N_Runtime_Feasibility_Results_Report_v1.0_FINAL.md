@@ -395,7 +395,7 @@ The findings are limited to the specific observations and test scope recorded in
 | User Acceptance | ACCEPTED BY HUMAN AUTHORITY / SYSTEM OWNER |
 | User Acceptance Date | 2026-11-30 |
 | GitHub Upload Verification | VERIFIED ON MAIN |
-| Stage Closure | NOT CLOSED — parent ID-15 reconciliation and ID-15M acceptance remain pending |
+| Stage Closure | NOT CLOSED — RT-10/RT-11 execution or formally accepted deferral remains pending; RT-12 remains DEFERRED. |
 
 **Acceptance Note**: 
 The report was formally reviewed and accepted by the Human Authority / System Owner on 2026-11-30.
