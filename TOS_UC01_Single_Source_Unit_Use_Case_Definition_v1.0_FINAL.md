@@ -10,7 +10,7 @@
 **Related Security Baseline:** TOS-INTSEC-BR-001 v1.0  
 **Production Authorization:** NOT GRANTED
 **Definition Outcome:** PASS — BOUNDED UC-01 DEFINITION AND METADATA-ONLY LEAD CANDIDATE IDENTIFIED; EXECUTION READINESS NOT ESTABLISHED
-**Current definition status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE.
+
 ---
 
 ## 1. Purpose
@@ -398,7 +398,7 @@ This document does not authorize:
 - changes to the official Registry or Knowledge Base; or
 - Production Authorization.
 
-**Current definition status:** FINAL — pending Human Authority acceptance and GitHub upload.  
+**Current definition status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE. 
 **Source candidate:** SU-CAND-01 / Registry Record 57 — PROVISIONAL LEAD ONLY; NOT SELECTED.  
 **A1 assignment / source assessment:** NOT AUTHORIZED.  
 **Provider / model / execution mode:** NOT SELECTED.  
