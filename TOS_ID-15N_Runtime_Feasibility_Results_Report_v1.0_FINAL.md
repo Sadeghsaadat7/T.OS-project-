@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-ID-15N-RFR-001  
 **Version:** 1.0  
-**Status:** FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING
+**Status:** FINAL — ACCEPTED BY USER; UPLOADED AND VERIFIED ON MAIN
 **Assessment Track:** ID-15 — Independent Execution Environment Feasibility Assessment  
 **Assessment Date:** 2026-11-26  
 **Host Platform:** Microsoft Surface Pro X — Windows 11 Pro ARM64  
@@ -393,25 +393,18 @@ The findings are limited to the specific observations and test scope recorded in
 ---
 
 ## 16. Document Control
+| Field | Value |
+|---|---|
+| Document Status | FINAL — ACCEPTED BY USER; UPLOADED AND VERIFIED ON MAIN |
+| User Acceptance | ACCEPTED BY HUMAN AUTHORITY / SYSTEM OWNER |
+| User Acceptance Date | 2026-11-30 |
+| GitHub Upload Verification | VERIFIED ON MAIN |
+| Stage Closure | NOT CLOSED — parent ID-15 reconciliation and ID-15M acceptance remain pending |
 
-| Field                      | Status                                                                                       |
-| -------------------------- | -------------------------------------------------------------------------------------------- |
-| Document ID                | TOS-ID-15N-RFR-001                                                                           |
-| Version                    | 1.0                                                                                          |
-| Document Status            | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING**                  |
-| Technical Assessment       | Initial Podman + WSL2 feasibility completed                                                  |
-| RT-09                      | HOLD / NOT OPERATIONAL — ROOT CAUSE UNRESOLVED                                               |
-| RT-10                      | NOT EXECUTED                                                                                 |
-| RT-11                      | NOT EXECUTED                                                                                 |
-| RT-12                      | DEFERRED                                                                                     |
-| Runtime Selection          | NOT FINALIZED                                                                                |
-| Production Authorization   | NOT GRANTED                                                                                  |
-| Verified GitHub Path       | `TOS_ID-15N_Runtime_Feasibility_Results_Report_v1.0_FINAL.md`                                |
-| GitHub Upload Verification | VERIFIED ON MAIN                                                                             |
-| User Acceptance            | PENDING                                                                                      |
-| Stage Closure              | NOT CLOSED — results report review/acceptance and parent ID-15 reconciliation remain pending |
+**Acceptance Note**: 
+The report was formally reviewed and accepted by the Human Authority / System Owner on 2026-11-30.
 
-**Document control note:** This report is uploaded and verified on the GitHub main branch at the repository path recorded above. It remains subject to Human Authority / System Owner review and explicit acceptance. This report documents the limited initial Podman + WSL2 feasibility assessment only. It does not establish completion of RT-10 or RT-11, convert RT-12 into a PASS, finalize Runtime selection, authorize system changes, or grant Production authorization.
+This acceptance applies only to the documented initial Podman and WSL2 runtime feasibility assessment. It does not establish completion of RT-10 or RT-11, convert RT-12 into PASS, finalize runtime selection, authorize additional system changes or tests, or grant Production Authorization.
 
 ---
 
