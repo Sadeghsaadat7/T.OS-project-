@@ -316,14 +316,16 @@ A PASS in RT-10 or RT-11 is evidence about the tested Windows mechanisms only. I
 
 ## Document Control
 
-| Document Status | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** | 
-**Plan review/acceptance:** PENDING USER REVIEW  
-**Test execution status:** NOT EXECUTED  
-**State-changing test authorization:** NOT GRANTED  
-**System changes authorized by this document:** NONE  
-**Runtime selection:** NOT FINALIZED  
-**Production authorization:** NOT GRANTED
+| Item | Status |
+|---|---|
+| Document Status | **FINAL — UPLOADED AND VERIFIED ON MAIN; USER REVIEW / ACCEPTANCE PENDING** |
+| Plan review/acceptance | PENDING USER REVIEW |
+| Test execution status | NOT EXECUTED |
+| State-changing test authorization | NOT GRANTED |
+| System changes authorized by this document | NONE |
+| Runtime selection | NOT FINALIZED |
+| Production authorization | NOT GRANTED |
 | User Acceptance | PENDING |
 | Stage Closure | NOT CLOSED — user review and explicit acceptance pending |
 
-**Document control note:** This test plan is uploaded and verified on the GitHub main branch at the repository path recorded above. The plan remains subject to user review and explicit acceptance. No test execution is authorized by this document-control update.****
+**Document control note:** This test plan is uploaded and verified on the GitHub main branch at the repository path recorded above. The plan remains subject to user review and explicit acceptance. No test execution is authorized by this document-control update.
