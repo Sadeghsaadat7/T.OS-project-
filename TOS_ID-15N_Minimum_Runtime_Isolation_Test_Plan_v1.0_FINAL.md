@@ -327,6 +327,6 @@ A PASS in RT-10 or RT-11 is evidence about the tested Windows mechanisms only. I
 | Runtime selection | NOT FINALIZED |
 | Production authorization | NOT GRANTED |
 | User Acceptance | ACCEPTED |
-| Stage Closure | NOT CLOSED — ID-15N results report and parent ID-15 reconciliation remain pending |
+| Stage Closure | NOT CLOSED — RT-10/RT-11 execution or formally accepted deferral remains pending; RT-12 remains DEFERRED. |
 
 **Document control note:** This test plan was formally reviewed and accepted by the Human Authority / System Owner on 2026-11-30. The document is uploaded to and verified on the GitHub main branch. Acceptance applies to the test plan document only; it does not authorize test execution, system changes, runtime selection, or Production use.
