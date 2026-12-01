@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-RCR-001  
 **Version:** 1.0  
-**Document Status:** FINAL — READY FOR HUMAN AUTHORITY REVIEW AND ACCEPTANCE  
+**Document Status:** FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE  
 **Collection Outcome:** PARTIAL  
 **Workstream:** Integration Security — UC-01 / A1  
 **Assessment Label:** `E1-ENV-01`  
@@ -235,7 +235,7 @@ Acceptance of this result record acknowledges the accuracy and handling of the r
 | Parent collection plan | TOS-INTSEC-UC01-A1-RCP-001 v1.0 |
 | Scope | Sanitized record of one-time, limited read-only metadata collection and operator attestations |
 | Change Summary | Initial result record; captures the submitted command inventory and platform metadata, records missing PowerShell session values as UNKNOWN, classifies the collection PARTIAL, and preserves all downstream authorization boundaries. |
-| Repository publication | NOT YET PUBLISHED |
+| Repository publication | PUBLISHED — main |
 | Human Authority acceptance | PENDING |
 | Additional collection authorization | NOT GRANTED |
 | Synthetic E1 test authorization | NOT GRANTED |
