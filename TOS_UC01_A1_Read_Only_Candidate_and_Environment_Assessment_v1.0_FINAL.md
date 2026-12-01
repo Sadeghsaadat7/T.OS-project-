@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-ROA-001  
 **Version:** v1.0  
-**Document Status:** FINAL — READY FOR PUBLICATION; PENDING HUMAN AUTHORITY ACCEPTANCE  
+**Document Status:** FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE  
 **Date:** 2026-11-30  
 **Authority:** TOS Human Authority / System Owner  
 **Prepared by:** Project Designer / System Architect  
@@ -513,7 +513,7 @@ This document does not authorize:
 |---|---|
 | Document ID | TOS-INTSEC-UC01-A1-ROA-001 |
 | Version | v1.0 |
-| Document Status | FINAL — READY FOR PUBLICATION; PENDING HUMAN AUTHORITY ACCEPTANCE |
+| Document Status | FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE |
 | Supersedes | Initial working draft for the same assessment procedure; no previously accepted version. |
 | Change summary | Finalized scope, governing references, evidence classes, candidate and environment criteria, restricted read-only collection model, PowerShell query examples, stop conditions, cost/value rules, CP-02 relationship, and non-authorizations. |
 | Prepared date | 2026-11-30 |
