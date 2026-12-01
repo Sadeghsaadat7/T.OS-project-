@@ -207,7 +207,7 @@ The following source documents were fetched from repository `main` for this reco
 
 The SHAs above identify the reviewed Git blobs; they are not file-system SHA-256 digests. RCP-001 and CAS-001 were read from `main`. No repository write or change was performed in preparing this record.
 
-## ## 11. Human Authority Review and Acceptance
+## 11. Human Authority Review and Acceptance
 
 The Human Authority has reviewed and formally accepted this result record.
 
