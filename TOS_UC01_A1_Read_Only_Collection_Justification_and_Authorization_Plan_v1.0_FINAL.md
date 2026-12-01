@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-RCP-001  
 **Version:** 1.0  
-**Document Status:** FINAL — READY FOR PUBLICATION; PENDING HUMAN AUTHORITY ACCEPTANCE  
+**Document Status:** FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE  
 **Workstream:** Integration Security — UC-01 / A1  
 **Related Assessment:** TOS-INTSEC-UC01-A1-ROA-001  
 **Assessment Subject:** Existing E1 candidate capability and one proposed local test environment  
@@ -312,7 +312,7 @@ The SHA values above are baseline references supplied by the verified project wo
 |---|---|
 | Document ID | TOS-INTSEC-UC01-A1-RCP-001 |
 | Version | 1.0 |
-| Document Status | FINAL — READY FOR PUBLICATION; PENDING HUMAN AUTHORITY ACCEPTANCE |
+| Document Status | FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE |
 | Scope | Justification and proposed exact scope for limited live read-only metadata collection |
 | Execution Authorization | NOT GRANTED |
 | Synthetic Test Execution Authorization | NOT GRANTED |
