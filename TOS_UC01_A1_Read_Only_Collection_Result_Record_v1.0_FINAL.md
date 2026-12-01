@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-RCR-001  
 **Version:** 1.0  
-**Document Status:** FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE  
+**Document Status:** FINAL — ACCEPTED  
 **Collection Outcome:** PARTIAL  
 **Workstream:** Integration Security — UC-01 / A1  
 **Assessment Label:** `E1-ENV-01`  
@@ -207,21 +207,18 @@ The following source documents were fetched from repository `main` for this reco
 
 The SHAs above identify the reviewed Git blobs; they are not file-system SHA-256 digests. RCP-001 and CAS-001 were read from `main`. No repository write or change was performed in preparing this record.
 
-## 11. Human Authority Review and Acceptance
+## ## 11. Human Authority Review and Acceptance
 
-Human Authority review should confirm that:
+The Human Authority has reviewed and formally accepted this result record.
 
-- the operator attestations are recorded accurately;
-- the sanitized values match the output the operator intended to submit;
-- the three PowerShell metadata fields remain `UNKNOWN`;
-- the collection outcome remains `PARTIAL`; and
-- the limits and non-authorizations in this record are preserved.
+**Human Authority decision:** ACCEPTED
 
-**Human Authority decision:** PENDING  
-**Acceptance statement:** `I formally accept TOS-INTSEC-UC01-A1-RCR-001, Version 1.0.`  
-**Acceptance date/time:** To be recorded upon explicit acceptance.
+Acceptance Statement:
+“I hereby formally accept document TOS-INTSEC-UC01-A1-RCR-001, Version 1.0.”
+**Acceptance date:** 2026-12-01  
+**Acceptance time:** NOT RECORDED
 
-Acceptance of this result record acknowledges the accuracy and handling of the recorded evidence. It does not authorize any further collection, test, A1 execution, system change, integration, or production activity.
+Acceptance acknowledges the accuracy and handling of the recorded evidence. It does not authorize any further collection, test, A1 execution, system change, integration, or production activity.
 
 ## 12. Document Control and Version Record
 
@@ -229,14 +226,14 @@ Acceptance of this result record acknowledges the accuracy and handling of the r
 |---|---|
 | Document ID | TOS-INTSEC-UC01-A1-RCR-001 |
 | Version | 1.0 |
-| Document Status | FINAL — READY FOR HUMAN AUTHORITY REVIEW AND ACCEPTANCE |
+| Document Status | FINAL — ACCEPTED|
 | Collection Outcome | PARTIAL |
 | Parent authorization | TOS-INTSEC-UC01-A1-CAS-001 v1.0 |
 | Parent collection plan | TOS-INTSEC-UC01-A1-RCP-001 v1.0 |
 | Scope | Sanitized record of one-time, limited read-only metadata collection and operator attestations |
 | Change Summary | Initial result record; captures the submitted command inventory and platform metadata, records missing PowerShell session values as UNKNOWN, classifies the collection PARTIAL, and preserves all downstream authorization boundaries. |
 | Repository publication | PUBLISHED — main |
-| Human Authority acceptance | PENDING |
+| Human Authority acceptance | ACCEPTED — 2026-12-01 |
 | Additional collection authorization | NOT GRANTED |
 | Synthetic E1 test authorization | NOT GRANTED |
 | Actual A1 execution authorization | NOT GRANTED |
