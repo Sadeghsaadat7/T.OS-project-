@@ -5,16 +5,16 @@
 | Document ID | TOS-PSWC-001 |
 | Version | 1.0 |
 | Report date | 2026-12-01 |
-| Verification timestamp | 2026-12-01 15:58 Asia/Tehran (UTC+03:30) |
-| Document status | FINAL — PREPARED; CANONICAL GITHUB PUBLICATION PENDING |
+| Verification timestamp | 2026-12-01 — post-publication correction; exact correction timestamp is recorded in the GitHub commit metadata |
+| Document status | FINAL — PUBLISHED; HUMAN AUTHORITY ACCEPTANCE PENDING |
 | Project | TOS — Trading Operations System |
 | Decision authority | TOS Human Authority / System Owner |
 | Prepared by | Project Designer / System Architect |
 | Canonical repository | [Sadeghsaadat7/T.OS-project-](https://github.com/Sadeghsaadat7/T.OS-project-) |
 | Verified branch | `main` |
-| Verified repository HEAD | `bc65042c933d89cb6eef2d21f421a09e11aa5d67` |
-| HEAD commit message | `Record DER-001 formal acceptance` |
-| HEAD commit time | 2026-12-01 10:54:56 UTC |
+| Pre-correction `main` HEAD | `16afa187c533a4e8996ca6e2ba8384d834bb2b91` |
+| Pre-correction HEAD commit message | `TOS_Project_Status_and_Workflow_Continuity_Report` |
+| Pre-correction HEAD commit time | 2026-12-01 12:40:14 UTC |
 | Production authorization | NOT GRANTED |
 
 ---
@@ -23,7 +23,7 @@
 
 TOS remains the active project. It has a mature, frozen architecture for its currently approved scope, a designed five-Agent Educational Agent workflow with documented task and handoff contracts, a 115-record Core Content source registry, and several rounds of controlled synthetic and execution-environment feasibility work. These accomplishments must not be conflated with complete educational coverage, independent Agent deployment, final runtime selection, or production readiness.
 
-The latest active workstream is **Integration Security / UC-01 / A1**. The latest repository commit publishes the final accepted status of `TOS-INTSEC-UC01-A1-DER-001 v1.0`. Its result is deliberately conservative: an existing A1-specific E1 executor and a suitable test environment have not been sufficiently evidenced; CP-02 remains blocked; synthetic E1 testing is no-go and not authorized; actual A1 execution has not occurred; G1 has not been decided; and production authorization remains not granted.
+The latest active workstream is **Integration Security / UC-01 / A1**. The latest accepted UC-01/A1 milestone is `TOS-INTSEC-UC01-A1-DER-001 v1.0`, whose acceptance status was recorded in the repository before this report was published. Its result is deliberately conservative: an existing A1-specific E1 executor and a suitable test environment have not been sufficiently evidenced; CP-02 remains blocked; synthetic E1 testing is no-go and not authorized; actual A1 execution has not occurred; G1 has not been decided; and production authorization remains not granted.
 
 The A1 documentary chain contains a material authorization-record inconsistency: the current RCP-001 and CAS-001 files show execution authorization as not granted, while the accepted RCR-001 result records that the bounded commands were run once under CAS-001. This must be reconciled without changing the historical evidence or silently retro-authorizing activity. A separate ID-15 document-control discrepancy also remains: the repository's DCR-001 header says pending human acceptance, while the current Notion checkpoint records an explicit user acceptance statement.
 
@@ -47,13 +47,13 @@ This report consolidates the current TOS state using:
 
 - Repository: `Sadeghsaadat7/T.OS-project-`
 - Default branch: `main`
-- Verified `main` HEAD: `bc65042c933d89cb6eef2d21f421a09e11aa5d67`
-- HEAD commit: `Record DER-001 formal acceptance`
-- Commit timestamp: `2026-12-01T10:54:56Z`
-- Tree SHA: `c95e28e644c60cee459b12f1d6e472bda57759d7`
-- Latest repository activity returned by the branch endpoint matched the HEAD commit timestamp.
+- Pre-correction `main` HEAD: `16afa187c533a4e8996ca6e2ba8384d834bb2b91`
+- Pre-correction HEAD commit: `TOS_Project_Status_and_Workflow_Continuity_Report`
+- Pre-correction HEAD timestamp: `2026-12-01T12:40:14Z`
+- The GitHub connector did not expose the tree SHA in this verification; no tree identity is asserted here.
+- This snapshot identifies the repository state immediately before the controlled in-place correction of this report. The correction commit itself becomes the new `main` HEAD.
 
-Recent commit history shows that the most recent work focused on the A1 documentary process and acceptance records: creation and acceptance of RCR-001, creation of DER-001, and the final DER-001 acceptance-status correction. The current report uses the branch HEAD above as its repository snapshot. Any subsequent commit supersedes this snapshot and must be rechecked at the start of the next session.
+Immediately before this report's correction, recent history included the initial publication of this report (`16afa187c533a4e8996ca6e2ba8384d834bb2b91`) after the A1 documentary process and DER-001 acceptance updates. The repository snapshot above is the base state for this correction. The correction commit becomes the new branch HEAD; any later commit must be rechecked at the start of the next session.
 
 A **commit SHA** identifies a commit in repository history. A **blob SHA** identifies the contents of one file. They are different identities and must not be interchanged.
 
@@ -483,18 +483,19 @@ The following paths and blob SHAs were fetched from the verified `main` branch f
 
 ## 13. Publication and Handoff Status
 
-This report was prepared against the repository snapshot identified in Section 2. It has **not** been published to GitHub. An attempted GitHub create-file operation was rejected by the connected GitHub integration with HTTP 403 `Resource not accessible by integration`. Therefore:
+This report was initially published to the canonical GitHub path on `main` by commit `16afa187c533a4e8996ca6e2ba8384d834bb2b91`. That first publication contained stale publication-status and repository-snapshot statements. The current revision corrects those statements in place; it does not create a second report or change the document ID/version.
 
-- The local Markdown report is prepared and available for Human Authority review.
-- The canonical repository upload remains pending.
-- No GitHub commit was created by this report.
-- No Notion page is to be treated as a replacement for the canonical repository artifact.
-- The existing TOS Current Checkpoint should point to this report and preserve the current handoff until the user uploads the Markdown file to the canonical path or explicitly authorizes a different publishing method.
+- Canonical publication: **VERIFIED** — the report exists at the path below on `main`.
+- Initial publication commit: `16afa187c533a4e8996ca6e2ba8384d834bb2b91`.
+- Initial publication blob SHA: `757f1a9b0f4d6df266e908360c0d6f1c12870ebb`.
+- This correction is committed directly to `main`; its exact commit SHA, timestamp, and resulting blob SHA are recorded in GitHub commit/file metadata and the updated TOS Current Checkpoint.
+- Formal Human Authority acceptance of TOS-PSWC-001 v1.0: **PENDING**. Authorization to correct and publish this revision is not acceptance of the report itself.
+- No Notion page is a replacement for the canonical repository artifact.
 
-Proposed canonical GitHub path:
+Canonical GitHub path:
 
 `TOS_External_Memory/TOS_Project_Status_and_Workflow_Continuity_Report_v1.0_FINAL.md`
 
-After a successful upload, verify the exact file on `main`, record its blob SHA and upload commit SHA, obtain explicit Human Authority acceptance, and only then mark the report accepted in the Notion checkpoint.
+The corrected publication must be independently re-fetched from `main` and checked for the intended status, snapshot references, and Section 13 wording. Only after that verification should the Human Authority review the report and issue a separate formal acceptance statement.
 
 **End of Report — TOS-PSWC-001 v1.0**
