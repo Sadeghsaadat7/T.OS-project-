@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-DER-001  
 **Version:** v1.0  
-**Document Status:** FINAL — PREPARED FOR HUMAN AUTHORITY REVIEW AND ACCEPTANCE  
+**Document Status:** FINAL — ACCEPTED
 **Assessment Date:** 2026-12-01  
 **Authority:** TOS Human Authority / System Owner  
 **Prepared by:** Project Designer / System Architect  
@@ -244,11 +244,11 @@ The report records no technical failure of the proposed E1 concept. It records t
 |---|---|
 | Document ID | TOS-INTSEC-UC01-A1-DER-001 |
 | Version | 1.0 |
-| Document Status | FINAL — PREPARED FOR HUMAN AUTHORITY REVIEW AND ACCEPTANCE |
+| Document Status |FINAL — ACCEPTED |
 | Assessment Date | 2026-12-01 |
 | Scope | Documentary reassessment of E1 candidate evidence, all 16 E1-CAP requirements, environment evidence and CP-02 readiness |
-| Repository publication | NOT YET PUBLISHED |
-| Human Authority acceptance | PENDING |
+| Repository publication |	PUBLISHED — main |
+| Human Authority acceptance | 	ACCEPTED — 2026-12-01 |
 | Live host inspection / command execution | NOT PERFORMED |
 | Synthetic E1 test authorization | NOT GRANTED |
 | Actual A1 execution authorization | NOT GRANTED |
