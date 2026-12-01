@@ -6,7 +6,7 @@
 | Version | 1.0 |
 | Report date | 2026-12-01 |
 | Verification timestamp | 2026-12-01 — post-publication correction; exact correction timestamp is recorded in the GitHub commit metadata |
-| Document status | FINAL — PUBLISHED; HUMAN AUTHORITY ACCEPTANCE PENDING |
+| Document status | FINAL — ACCEPTED BY HUMAN AUTHORITY |
 | Project | TOS — Trading Operations System |
 | Decision authority | TOS Human Authority / System Owner |
 | Prepared by | Project Designer / System Architect |
@@ -489,13 +489,14 @@ This report was initially published to the canonical GitHub path on `main` by co
 - Initial publication commit: `16afa187c533a4e8996ca6e2ba8384d834bb2b91`.
 - Initial publication blob SHA: `757f1a9b0f4d6df266e908360c0d6f1c12870ebb`.
 - This correction is committed directly to `main`; its exact commit SHA, timestamp, and resulting blob SHA are recorded in GitHub commit/file metadata and the updated TOS Current Checkpoint.
-- Formal Human Authority acceptance of TOS-PSWC-001 v1.0: **PENDING**. Authorization to correct and publish this revision is not acceptance of the report itself.
+- Formal Human Authority acceptance of TOS-PSWC-001 v1.0: **ACCEPTED** by the Human Authority in the ChatGPT project session on 2026-12-01. The user's explicit confirmation followed review of the corrected report.
+- Acceptance statement: **“I formally accept TOS-PSWC-001 v1.0.”**
 - No Notion page is a replacement for the canonical repository artifact.
 
 Canonical GitHub path:
 
 `TOS_External_Memory/TOS_Project_Status_and_Workflow_Continuity_Report_v1.0_FINAL.md`
 
-The corrected publication must be independently re-fetched from `main` and checked for the intended status, snapshot references, and Section 13 wording. Only after that verification should the Human Authority review the report and issue a separate formal acceptance statement.
+The corrected report was reviewed by the Human Authority, who explicitly confirmed acceptance on 2026-12-01. This acceptance is recorded here as a separate governance event from the prior authorization to correct and publish the report.
 
 **End of Report — TOS-PSWC-001 v1.0**
