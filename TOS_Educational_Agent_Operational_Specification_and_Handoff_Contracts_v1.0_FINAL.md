@@ -444,7 +444,7 @@ Stage 8 may be considered complete only after:
 3. The approved final file is uploaded to the TOS GitHub repository.
 4. The user confirms the upload.
 
-Until all four conditions are met, the status remains **OPEN**. No next stage is initiated automatically.
+The final review below records Human Authority acceptance and verified publication on main; Stage 8 document control is CLOSED. This does not authorize Agent execution, implementation or a subsequent stage.
 
 ---
 
@@ -462,4 +462,4 @@ This finalized Stage 8 document was accepted by Human Authority on 2026-12-02 an
 
 ---
 
-**End of Final Document — Human Authority Approval and GitHub Upload Pending**
+**End of Final Document — Human Authority Acceptance and GitHub Publication Verified**
