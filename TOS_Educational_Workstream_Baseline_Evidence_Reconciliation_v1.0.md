@@ -447,11 +447,9 @@ established.
 
 **Next Stage:** NOT STARTED.
 
-**This document:** FINAL --- AWAITING GITHUB UPLOAD.
+**This document:** FINAL — ACCEPTED BY HUMAN AUTHORITY; PUBLISHED AND VERIFIED ON MAIN.
 
-The Human Authority has approved this report. The document must now be
-uploaded to GitHub, and the Human Authority must explicitly confirm the
-upload. Only then may the next bounded activity be determined.
+The Human Authority accepted this report and the file is published and verified on main. Document-control closure does not establish complete source coverage or authorize a new educational research cycle; any next activity requires separate approval.
 
 This report does not authorize the start of a new educational research
 cycle.
