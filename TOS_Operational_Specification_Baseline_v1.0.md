@@ -1,6 +1,6 @@
 # TOS — Operational Specification Baseline
 ## Integrated Operational Specifications OP-01 to OP-13
-**Document status:** FINALIZATION CANDIDATE  
+**Document status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); BASIC OPERATIONAL CONTRACT SCOPE ONLY  
 **Version:** v1.0  
 **Workstream:** Architecture-to-Execution Transition  
 **Scope:** Operational specification; not architecture redesign, software implementation, or proof of trading validity.
@@ -569,8 +569,15 @@ Domain-specific validation, detailed operational requirements where genuinely ne
 
 ## 7. Next workflow boundary
 
-This document is a finalization candidate for the current operational specification workstream. The required project workflow remains:
+This v1.0 operational specification baseline is FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02) for the basic OP-01 through OP-13 contract scope documented here.
 
-**CURRENT STAGE → FINALIZE DOCUMENT → GITHUB UPLOAD → USER CONFIRMS UPLOAD → NEXT STAGE**
+The generic workflow below records the ordinary stage gate. The current Human Authority hold takes precedence: acceptance and publication of this document do not start the next project stage. The project remains on HOLD until the unfinished prerequisites for the next intended product stage are closed or explicitly classified as non-blocking/report-only.
 
-No next stage begins before the user confirms the GitHub upload. No frozen architecture stage is reopened without a proven Architectural Reason.
+No frozen architecture stage is reopened without a proven Architectural Reason. This document-level acceptance does not establish implementation, test results, trading validity, or runtime readiness.
+
+
+## 8. Human Authority Acceptance Record
+
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN.
+
+Acceptance is limited to the basic operational contract baseline OP-01 through OP-13 and its stated boundaries. It does not establish that an implementation exists or that the operations have passed technical verification. The project hold remains active while prerequisite document and technical evidence items are reviewed.
