@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-CAS-001\
 **Version:** 1.1\
-**Document Status:** FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE\
+**Document Status:** FINAL — PUBLISHED — ACCEPTED BY HUMAN AUTHORITY (2026-12-02)\
 **Workstream:** Integration Security — UC-01 / A1\
 **Parent Plan:** TOS-INTSEC-UC01-A1-RCP-001, Version 1.0\
 **Parent Plan Git Blob SHA:** `32d1f4f1e028285099631696b026231f692a3712`\
@@ -309,7 +309,7 @@ Any future collection or test requires a separate Human Authority decision.
 
 | Activity | Current status |
 |---|---|
-| Prepare and publish CAS-001 v1.1 | PUBLISHED — 2026-12-02; PENDING HUMAN AUTHORITY ACCEPTANCE |
+| Prepare and publish CAS-001 v1.1 | PUBLISHED — 2026-12-02; ACCEPTED BY HUMAN AUTHORITY — 2026-12-02 |
 | CAS-001 v1.0 document acceptance | ACCEPTED — 2026-12-01 |
 | One-time RCP-001 §7.1–§7.4 collection | AUTHORIZED ONCE — 2026-12-01 |
 | Reported one-time execution | RECORDED IN RCR-001 — OPERATOR-ATTESTED |
@@ -340,7 +340,7 @@ Any future collection or test requires a separate Human Authority decision.
 |---|---|
 | Document ID | TOS-INTSEC-UC01-A1-CAS-001 |
 | Version | 1.1 |
-| Document Status | FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE |
+| Document Status | FINAL — PUBLISHED — ACCEPTED BY HUMAN AUTHORITY (2026-12-02) |
 | Historical Version | v1.0 preserved unchanged |
 | Scope | Historical authorization boundary and recovered one-time authorization evidence |
 | One-time collection authorization | GRANTED — 2026-12-01; EXHAUSTED |
