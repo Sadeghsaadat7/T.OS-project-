@@ -48,7 +48,7 @@ The user remains the engineer, project owner, architect and final monitor. Agent
 
 ## Current Project State — 2026-12-02
 
-For current phase, accepted documents, blockers and the project hold, use [TOS Project Status & Workflow Continuity Report v1.2](TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md) and the existing Notion [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The earlier overview pages below are high-level project memory, not the canonical detailed architecture or current execution status.
+For current phase, accepted documents, blockers and the project hold, use [TOS Project Status & Workflow Continuity Report v1.2](TOS_Project_Status_and_Workflow_Continuity_Report_v1.2_FINAL.md) and the existing Notion [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The earlier overview pages below are high-level project memory, not the canonical detailed architecture or current execution status.
 
 
 ## Current project state — 2026-12-02

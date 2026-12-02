@@ -50,6 +50,6 @@ The user remains the engineer, project owner, architect and final monitor. Agent
 
 ## Current Project State — 2026-12-02
 
-- **Current continuity report:** [TOS Project Status & Workflow Continuity Report v1.2](TOS_External_Memory/TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md).
+- **Current continuity report:** [TOS Project Status & Workflow Continuity Report v1.2](TOS_External_Memory/TOS_Project_Status_and_Workflow_Continuity_Report_v1.2_FINAL.md).
 - **Current hold plan:** see the existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
 - **Status:** HOLD before the next stage while required prior document and evidence items are closed or classified. CP-02 remains BLOCKED; no E1 implementation or execution is established by the design documents.

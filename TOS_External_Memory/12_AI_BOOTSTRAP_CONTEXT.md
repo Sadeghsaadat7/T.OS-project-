@@ -10,7 +10,7 @@ Do not jump directly into final trading-agent design. Build an **ICT Knowledge A
 ## Current Project Posture — 2026-12-02
 **HOLD before the next project stage.** Continue the documentary closure review until required unfinished prerequisites are completed or explicitly classified as non-blocking/report-only. Do not treat a design document as an implementation or an unperformed test as PASS.
 
-- Current continuity source: [TOS Project Status & Workflow Continuity Report v1.1](TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md).
+- Current continuity source: [TOS Project Status & Workflow Continuity Report v1.1](TOS_Project_Status_and_Workflow_Continuity_Report_v1.2_FINAL.md).
 - Current detailed backlog: existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
 - ACR-001 v1.2 closes document control; execution remains operator-attested without independent verification.
 - EIS-001 v0.1 is accepted as a specification; no executable E1 implementation is established.
