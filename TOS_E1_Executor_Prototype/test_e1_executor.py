@@ -152,6 +152,28 @@ class ExecutorTests(unittest.TestCase):
         with self.assertRaisesRegex(e1.ExecutorError, "must not be populated"):
             e1.classify_metadata_field(state="UNVERIFIED", value="guessed", rationale="Guess")
 
+    def test_exact_field_reconciliation_preserves_matches_conflicts_and_missing(self) -> None:
+        mappings = [
+            {"field_id": "TITLE", "candidate_key": "title", "registry_key": "Original Title",
+             "candidate_evidence": "SYN-CAND-01", "registry_evidence": "SYN-REG-01"},
+            {"field_id": "URL", "candidate_key": "url", "registry_key": "Direct Video URL",
+             "candidate_evidence": "SYN-CAND-02", "registry_evidence": "SYN-REG-02"},
+            {"field_id": "DURATION", "candidate_key": "duration", "registry_key": "Duration",
+             "candidate_evidence": "SYN-CAND-03", "registry_evidence": "SYN-REG-03"},
+        ]
+        results = e1.reconcile_exact_fields(
+            {"title": "Exact title", "url": "https://example.invalid/a"},
+            {"Original Title": "Exact title", "Direct Video URL": "https://example.invalid/b"},
+            mappings,
+        )
+        self.assertEqual([r["state"] for r in results], ["MATCH", "CONFLICT", "MISSING"])
+        discrepancy = e1.make_discrepancy_record(results[1], discrepancy_id="SYN-DISC-01")
+        self.assertEqual(discrepancy["competing_values"][0]["value"], "https://example.invalid/a")
+        self.assertEqual(discrepancy["competing_values"][1]["value"], "https://example.invalid/b")
+        self.assertEqual(discrepancy["status"], "UNRESOLVED")
+        with self.assertRaisesRegex(e1.ExecutorError, "requires a conflicting"):
+            e1.make_discrepancy_record(results[0], discrepancy_id="SYN-DISC-02")
+
     def test_observer_record_requires_exact_url_timezone_and_allowed_scope(self) -> None:
         supplied = {
             "url": "https://example.invalid/synthetic", "observer_id": "SYN-OBSERVER-01",
