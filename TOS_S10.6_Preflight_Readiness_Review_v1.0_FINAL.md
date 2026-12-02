@@ -6,7 +6,7 @@
 | Project | TOS — Trading Operations System |
 | Stage | S10.6 — Preflight Readiness Review |
 | Version | 1.0 |
-| Status | FINAL — SUBMITTED FOR HUMAN AUTHORITY REVIEW |
+| Status | FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN |
 | Governing Branch | `main` |
 | Review Type | Documentary and isolated-environment readiness review |
 | Execution Status | NOT STARTED / NOT AUTHORIZED |

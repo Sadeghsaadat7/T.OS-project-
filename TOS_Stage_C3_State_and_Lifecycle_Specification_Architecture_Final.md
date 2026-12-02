@@ -1,7 +1,7 @@
 # TOS — Stage C3
 # State & Lifecycle Specification — Architecture Final
 # Version: 1.0
-# Status: FINAL / APPROVED FOR GITHUB UPLOAD
+# Status: FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN
 
 ## 1. Purpose
 

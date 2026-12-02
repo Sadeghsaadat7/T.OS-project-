@@ -6,7 +6,7 @@
 **Workstream:** Prompt Engineering — Core Control Layer  
 **Document status:** FINAL — STAGE ARTIFACT
 **Core prompt validation status:** NOT YET TESTED / NOT VALIDATED
-**GitHub status:** PENDING USER UPLOAD AND CONFIRMATION  
+**GitHub status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Authority:** Human Authority / System Owner  
 **Architecture status:** C1–C7 and D0–D14 remain FINAL / FROZEN / CLOSED  
 **Supersedes:** v1.0 draft only; v1.0 is not treated as approved or deployed.

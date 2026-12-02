@@ -4,7 +4,7 @@
 **Document ID:** TOS-EWS-PIRV-001  
 **Version:** v1.0  
 **Stage:** Stage 9 — Educational Agent Pre-Implementation Readiness Verification  
-**Document Status:** FINAL — PENDING GITHUB UPLOAD  
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Authority:** Human Authority / System Owner  
 **Prepared by:** Project Designer / System Architect  
 **Assessment Boundary:** Educational Agent system readiness only
@@ -262,8 +262,8 @@ The Stage 9 assessment work is finalized. Administrative closure remains subject
 
 Until the upload is confirmed, the stage status is:
 
-**FINAL — PENDING GITHUB UPLOAD**  
-**Stage 9: OPEN — AWAITING HUMAN AUTHORITY UPLOAD CONFIRMATION**
+**FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN**  
+**Stage 9 document control: CLOSED — ACCEPTED AND PUBLISHED ON MAIN (2026-12-02)**
 
 ---
 

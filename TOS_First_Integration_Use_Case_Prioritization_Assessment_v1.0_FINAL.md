@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC-001  
 **Version:** v1.0  
-**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE  
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Date:** 2026-11-30  
 **Authority:** TOS Human Authority / System Owner  
 **Scope:** Prioritization and bounded definition of the first Integration Security use-case candidate  
@@ -285,7 +285,7 @@ Provider comparison/selection, real connectivity, source disclosure, practical t
 
 ## 13. Governance, Acceptance, and Version Record
 
-This document is final for the current prioritization scope, published in the main repository, and pending Human Authority acceptance.
+This document is final for the current prioritization scope and was accepted by Human Authority on 2026-12-02; publication on main was verified. Acceptance does not approve a provider or authorize integration execution.
 
 Acceptance means that the relative priority and the bounded UC-01 definition direction are accepted. It does not mean that a remote Model Provider is required, selected, trusted, or approved; that an Integration Profile is approved; that source material may be disclosed; that controls are implemented or tested; or that a test or Agent execution is authorized.
 

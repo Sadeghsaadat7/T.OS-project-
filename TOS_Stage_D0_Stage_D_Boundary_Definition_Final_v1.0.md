@@ -1,7 +1,7 @@
 # TOS — Stage D0: Stage D Boundary Definition
 
 **Document:** TOS_Stage_D0_Stage_D_Boundary_Definition_Final_v1.0.md  
-**Status:** FINAL / READY FOR GITHUB UPLOAD  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Architectural Layer:** Stage D — Operational System Architecture  
 **Predecessor:** Stage C — Architectural Closure  
 **Baseline:** C1–C7 Frozen Architectural Baseline

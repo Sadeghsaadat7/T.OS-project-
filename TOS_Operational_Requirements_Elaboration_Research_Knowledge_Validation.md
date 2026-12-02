@@ -3,7 +3,7 @@
 ### Version 1.0
 
 **Document ID:** TOS-ORE-RKV-001  
-**Status:** FINAL — READY FOR GITHUB UPLOAD  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Document Type:** Non-Architectural Operational Requirements  
 **Workstream:** Operational Requirements Elaboration — Minimum Necessary Detail  
 **Scope Priority:** Research & Knowledge Validation First  
@@ -381,7 +381,7 @@ This document does not authorize reopening C1–C7, Architectural Closure, or D0
 
 ## 15. Final Disposition
 
-**Document status: FINAL — READY FOR GITHUB UPLOAD**
+**Document status: FINAL — ACCEPTED BY HUMAN AUTHORITY; PUBLISHED AND VERIFIED ON MAIN (2026-12-02)**
 
 The bounded operational requirements elaboration for **Research & Knowledge Validation First** is complete for the requirements identified in this workstream, subject to the explicit limitations above.
 

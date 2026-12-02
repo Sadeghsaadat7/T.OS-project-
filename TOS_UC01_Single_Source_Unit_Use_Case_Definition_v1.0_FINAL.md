@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-DEF-001  
 **Version:** v1.0  
-**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE  
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Date:** 2026-11-30  
 **Authority:** TOS Human Authority / System Owner  
 **Prepared by:** Project Designer / System Architect  
@@ -429,7 +429,7 @@ The source inventory and completion audit documents explicitly state that curren
 
 ## 15. Governance, Acceptance, and Version Record
 
-This document is final for the bounded definition scope, published in the main repository, and pending Human Authority acceptance.
+This document is final for the bounded definition scope, accepted by Human Authority on 2026-12-02, and published and verified on main.
 
 Acceptance applies only to the UC-01 definition, operation-to-criterion mapping, preliminary execution-mode positions, and the metadata-only lead-candidate recommendation as stated. It does not constitute selection of the operational Source Unit, authorization to access the source, an A1 assignment, G1 acceptance, provider approval, Integration Profile approval, or execution authorization.
 

@@ -3,7 +3,7 @@
 **Document ID:** TOS-EAS-S8-OPS-SPEC-001  
 **Version:** 1.0 — Final  
 **Stage:** Stage 8 — Educational Agent Operational Specification & Handoff Contract Definition  
-**Status:** FINAL DOCUMENT — PENDING HUMAN AUTHORITY APPROVAL, GITHUB UPLOAD, AND USER CONFIRMATION  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Date:** 2026-11-05
 
 ---
@@ -458,7 +458,7 @@ The final consistency review confirms that this specification:
 - preserves the Stage 7 readiness boundary and all known source/corpus limitations;
 - does not authorize prompts, implementation, operational execution, or a subsequent stage.
 
-This is the finalized Stage 8 document prepared for Human Authority review. **Document finalization is not equivalent to Human Authority approval, GitHub upload, or Stage 8 closure.** Those remain pending until explicitly completed and confirmed.
+This finalized Stage 8 document was accepted by Human Authority on 2026-12-02 and its publication on main was verified. Stage 8 document control is closed; its acceptance does not authorize operational execution or implementation.
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-S10.3-TLAC  
 **Version:** 1.0  
-**Status:** FINAL — READY FOR GITHUB UPLOAD  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Stage:** 10.3 — Task-Level Acceptance Criteria  
 **Predecessor:** Stage 10.2 — Representative Input Package v1.0  
 **Next authorized stage:** S10.4 — Canonical Document-Version Consistency  
@@ -541,7 +541,7 @@ No Agent, Quality Gate, or architectural layer is added or changed.
 No actual Agent execution or educational corpus acceptance is claimed.
 
 **Document status:** FINAL — READY FOR GITHUB UPLOAD.  
-**Stage status:** AWAITING GITHUB UPLOAD AND EXPLICIT HUMAN AUTHORITY CONFIRMATION.  
+**Stage status:** CLOSED — DOCUMENT ACCEPTED, PUBLISHED, AND VERIFIED ON MAIN (2026-12-02).  
 **Next stage:** S10.4 — Canonical Document-Version Consistency, only after S10.3 closure is confirmed.
 
 ---

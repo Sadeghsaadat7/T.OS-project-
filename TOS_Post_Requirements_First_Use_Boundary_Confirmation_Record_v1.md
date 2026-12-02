@@ -6,7 +6,7 @@
 **Version:** 1.0  
 **Document Type:** Non-Architectural Governance / Boundary Confirmation Record  
 **Workstream:** Post-Requirements First-Use Boundary Confirmation  
-**Status:** FINAL — READY FOR GITHUB UPLOAD  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Decision Authority:** Human Authority / System Owner  
 **Governing Readiness Document:** `TOS_Post_Requirements_First_Use_Readiness_Determination_v1.0.md`
 
@@ -126,7 +126,7 @@ The required workflow remains:
 ## 10. Final Status
 
 **Boundary Decision:** APPROVED WITHIN THE DEFINED SCOPE  
-**Boundary Record:** FINAL — READY FOR GITHUB UPLOAD  
+**Boundary Record:** FINAL — ACCEPTED BY HUMAN AUTHORITY; PUBLISHED AND VERIFIED ON MAIN (2026-12-02)  
 **First-Use Execution:** NOT STARTED — ON HOLD  
 **Architecture:** UNCHANGED; C1–C7 and D0–D14 remain FINAL / FROZEN / CLOSED
 

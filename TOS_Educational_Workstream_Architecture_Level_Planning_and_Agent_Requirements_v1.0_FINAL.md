@@ -1,6 +1,6 @@
 # TOS — Educational Workstream Architecture-Level Planning and Agent Requirements v1.0
 
-**Status:** FINAL — READY FOR GITHUB UPLOAD  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Finalization review date:** 2026-10-29  
 **Workstream:** Educational Workstream — Architecture-Level Planning and Agent Requirements  
 **Authority:** Human Authority / System Owner  

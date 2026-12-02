@@ -4,7 +4,7 @@
 
 **Document ID:** TOS-Stage-C4-Architecture\
 **Version:** 1.0\
-**Status:** FINAL --- READY FOR GITHUB UPLOAD\
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN
 **Stage:** C4 --- Gate Specifications\
 **Predecessors:** Stage B, C1, C2, C3\
 **Next Stage:** C5 --- Evidence & Truth Specification

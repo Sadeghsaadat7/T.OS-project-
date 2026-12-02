@@ -1,7 +1,6 @@
 # TOS --- Prior Educational Work Artifact Reconciliation v1.0
 
-**Status:** FINAL DOCUMENT --- AWAITING HUMAN AUTHORITY REVIEW AND
-GITHUB UPLOAD\
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN
 **Review date:** 2026-10-26\
 **Workstream:** Educational Workstream --- Prior-Work Evidence
 Reconciliation\

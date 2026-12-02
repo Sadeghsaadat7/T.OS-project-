@@ -6,7 +6,7 @@
 **Stage:** D8
 **Architecture Domain:** Identity & Correlation
 **Prerequisites:** C1–C7 FINAL / FROZEN / CLOSED; D0–D7 FINAL / FROZEN / CLOSED
-**Architectural Status:** FINAL / READY FOR GITHUB UPLOAD
+**Architectural Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN
 
 ---
 

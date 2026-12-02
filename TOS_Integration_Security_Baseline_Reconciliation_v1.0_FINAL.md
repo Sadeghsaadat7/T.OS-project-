@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-BR-001  
 **Version:** v1.0  
-**Document Status:** FINAL — REQUIREMENTS BASELINE DEFINED; PENDING HUMAN AUTHORITY ACCEPTANCE
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN
 **Date:** 2026-11-30  
 **Scope:** Architecture ownership reconciliation, integration-security requirements, and design-level acceptance criteria  
 **Authority:** TOS Human Authority / System Owner  
@@ -636,7 +636,7 @@ These are not unresolved defects in the generic requirements baseline. They are 
 
 ## 14. Governance, Status, and Authorization Boundaries
 
-This document is final for the current Integration Security baseline definition and is submitted for Human Authority acceptance and repository publication.
+This document is final for the current Integration Security baseline definition, accepted by Human Authority on 2026-12-02, and published and verified on main. Acceptance does not approve any Integration Profile, provider, or execution activity.
 
 Its acceptance, once granted, will mean that the requirements baseline and ownership reconciliation are accepted. It will not mean that an integration provider or endpoint is approved, that any security control is implemented, that any test has passed, or that external connectivity is authorized.
 

@@ -2,7 +2,7 @@
 
 **Document:** TOS_Stage_B_Architecture_Final_v1.1.md  
 **Stage:** B — ICT Research, Knowledge Acquisition & Control Architecture  
-**Status:** FINAL — READY FOR GITHUB UPLOAD  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Version:** 1.1
 
 ## 1. Stage B Mission
