@@ -19,11 +19,12 @@ Run with Python 3.13 or later and the standard library only:
 python -m unittest -v test_e1_executor.py
 ```
 
-The unit tests use temporary synthetic Markdown and OOXML workbook inputs. They do not exercise the 15 accepted SYN-A1 scenarios, the actual Registry workbook, or an approved CP-02 environment.
+The unit tests use temporary synthetic Markdown and OOXML workbook inputs. They do not exercise the 15 accepted SYN-A1 scenarios, the actual Registry row, or an approved CP-02 environment.
 
 ## Security and readiness limits
 
 The Python audit hook is application-level defense in depth, not an OS-enforced network boundary. This prototype does not demonstrate isolated filesystem mounts, secret exclusion, offline egress denial, process-user isolation, or the exact environment's security configuration. It is not safe to use with actual A1 inputs until CP-02 is separately assessed and approved and all controlling execution gates are satisfied.
 
-The actual Registry workbook was not supplied to this local prototype. Its sheet name, header row, identifier column, and parsing compatibility remain unverified. Do not fill the mapping by guessing.
+## Structure-only workbook check (2026-12-02)
 
+The canonical workbook was retrieved read-only from GitHub `main`; the returned Git Blob SHA `ea6a6bbbfa2098e749b0f46dfd041b3d37cd15f7` was independently reproduced from the 24,968-byte file. Its SHA-256 was `90e8ff5c496fbf193f05147266c2c4f35d42eeaf8a7b6c0ec1666e9f4ebc5e83`. The `Registry` worksheet has header row 1 and identifier column `Record Number`. The real Record 57 row was not read, and this prototype was not run against the actual workbook; the mapping and parser compatibility are not CP-02 evidence.
