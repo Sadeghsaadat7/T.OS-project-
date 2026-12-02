@@ -1,0 +1,147 @@
+from __future__ import annotations
+
+import hashlib
+import contextlib
+import io
+import json
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+import e1_executor as e1
+
+
+def make_xlsx(path: Path, rows: list[list[str]]) -> None:
+    def cell(col: int, row: int, value: str) -> str:
+        letter = chr(64 + col)
+        return f'<c r="{letter}{row}" t="inlineStr"><is><t>{value}</t></is></c>'
+
+    sheet_rows = []
+    for i, values in enumerate(rows, 1):
+        cells = "".join(cell(j, i, value) for j, value in enumerate(values, 1))
+        sheet_rows.append(f'<row r="{i}">{cells}</row>')
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("[Content_Types].xml", '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"/>')
+        archive.writestr("xl/workbook.xml", '''<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Registry" sheetId="1" r:id="rId1"/></sheets></workbook>''')
+        archive.writestr("xl/_rels/workbook.xml.rels", '''<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>''')
+        archive.writestr("xl/worksheets/sheet1.xml", '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>' + "".join(sheet_rows) + "</sheetData></worksheet>")
+
+
+def git_blob_sha(data: bytes) -> str:
+    return hashlib.sha1(f"blob {len(data)}\0".encode("ascii") + data).hexdigest()
+
+
+class ExecutorTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        self.inputs = self.root / "inputs"
+        self.outputs = self.root / "outputs"
+        self.inputs.mkdir()
+        self.outputs.mkdir()
+        make_xlsx(self.inputs / "registry.xlsx", [["Record", "Title", "URL"], ["57", "Synthetic title", "https://invalid.example/synthetic"]])
+        refs = []
+        for i in range(1, 12):
+            rid = f"R{i:02}"
+            rel = "registry.xlsx" if i == 8 else f"{rid}.md"
+            path = self.inputs / rel
+            if i != 8:
+                path.write_text(f"# Synthetic source {rid}\nVersion: 1.0\nStatus: ACCEPTED\n", encoding="utf-8")
+            data = path.read_bytes()
+            refs.append({
+                "reference_id": rid,
+                "path": rel,
+                "expected_version": "1.0",
+                "expected_sha256": hashlib.sha256(data).hexdigest(),
+                "expected_git_blob_sha": git_blob_sha(data),
+                **({"version_marker": "Version: 1.0", "status_marker": "Status: ACCEPTED"} if i != 8 else {}),
+            })
+        self.manifest = {
+            "task": {"task_id": "TOS-INTSEC-UC01-A1-SR-001", "version": "1.0", "scope": "SYNTHETIC TEST ONLY"},
+            "references": refs,
+            "registry_workbook": {"sheet_name": "Registry", "header_row": 1, "record_id_column": "Record", "record_id": "57"},
+        }
+        (self.inputs / "manifest.json").write_text(json.dumps(self.manifest), encoding="utf-8")
+
+    def tearDown(self) -> None:
+        self.temp.cleanup()
+
+    def test_preflight_requires_exactly_eleven_unique_references(self) -> None:
+        self.manifest["references"].pop()
+        with self.assertRaisesRegex(e1.ExecutorError, "exactly R01 through R11"):
+            e1.verify_references(self.manifest, self.inputs)
+
+    def test_preflight_checks_both_sha_identities(self) -> None:
+        self.manifest["references"][0]["expected_sha256"] = "0" * 64
+        with self.assertRaisesRegex(e1.ExecutorError, "content identity mismatch"):
+            e1.verify_references(self.manifest, self.inputs)
+
+    def test_registry_reader_extracts_one_exact_row(self) -> None:
+        row = e1.read_registry_record(self.inputs / "registry.xlsx", sheet_name="Registry", header_row=1,
+                                      record_id_column="Record", record_id="57")
+        self.assertEqual(row, {"Record": "57", "Title": "Synthetic title", "URL": "https://invalid.example/synthetic"})
+
+    def test_registry_reader_fails_closed_on_duplicate_record(self) -> None:
+        path = self.inputs / "duplicate.xlsx"
+        make_xlsx(path, [["Record", "Title"], ["57", "A"], ["57", "B"]])
+        with self.assertRaisesRegex(e1.ExecutorError, "found 2"):
+            e1.read_registry_record(path, sheet_name="Registry", header_row=1, record_id_column="Record", record_id="57")
+
+    def test_registry_reader_rejects_formula_cells(self) -> None:
+        path = self.inputs / "formula.xlsx"
+        with zipfile.ZipFile(path, "w") as archive:
+            archive.writestr("xl/workbook.xml", '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Registry" sheetId="1" r:id="rId1"/></sheets></workbook>')
+            archive.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Target="worksheets/sheet1.xml"/></Relationships>')
+            archive.writestr("xl/worksheets/sheet1.xml", '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData><row r="1"><c r="A1" t="inlineStr"><is><t>Record</t></is></c></row><row r="2"><c r="A2"><f>1+1</f><v>2</v></c></row></sheetData></worksheet>')
+        with self.assertRaisesRegex(e1.ExecutorError, "formula cell"):
+            e1.read_registry_record(path, sheet_name="Registry", header_row=1, record_id_column="Record", record_id="2")
+
+    def test_registry_reader_rejects_external_relationships(self) -> None:
+        path = self.inputs / "external.xlsx"
+        with zipfile.ZipFile(path, "w") as archive:
+            archive.writestr("xl/workbook.xml", '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Registry" sheetId="1" r:id="rId1"/></sheets></workbook>')
+            archive.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Target="https://example.invalid/sheet.xml" TargetMode="External"/></Relationships>')
+        with self.assertRaisesRegex(e1.ExecutorError, "external OOXML relationships"):
+            e1.read_registry_record(path, sheet_name="Registry", header_row=1, record_id_column="Record", record_id="57")
+
+    def test_synthetic_run_writes_incomplete_record_and_preserves_inputs(self) -> None:
+        before = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in self.inputs.iterdir() if p.is_file()}
+        output = e1.execute_synthetic(self.inputs / "manifest.json", self.inputs, self.outputs)
+        record = json.loads(output.read_text(encoding="utf-8"))
+        after = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in self.inputs.iterdir() if p.is_file()}
+        self.assertEqual(before, after)
+        self.assertEqual(record["task_acceptance_result"], "INCOMPLETE")
+        self.assertEqual(record["eligibility_disposition"], "REQUIRES HUMAN DECISION")
+        self.assertEqual(len(record["criteria_result_ledger"]), 24)
+        self.assertEqual(record["candidate"]["registry_metadata"]["Record"], "57")
+        self.assertEqual(record["source_observations"]["page_accessibility"], "UNVERIFIED")
+        self.assertEqual(record["handoff_disposition"], "NOT SENT / PENDING HUMAN AUTHORITY")
+
+    def test_refuses_overwrite(self) -> None:
+        output = self.outputs / "synthetic_contract_sample.json"
+        output.write_text("owned", encoding="utf-8")
+        with self.assertRaisesRegex(e1.ExecutorError, "refusing to overwrite"):
+            e1.write_output(self.outputs, {"ok": True})
+        self.assertEqual(output.read_text(encoding="utf-8"), "owned")
+
+    def test_path_traversal_is_rejected(self) -> None:
+        self.manifest["references"][0]["path"] = "../outside.md"
+        with self.assertRaisesRegex(e1.ExecutorError, "escapes"):
+            e1.verify_references(self.manifest, self.inputs)
+
+    def test_only_synthetic_mode_is_exposed(self) -> None:
+        with contextlib.redirect_stderr(io.StringIO()):
+            with self.assertRaises(SystemExit):
+                e1.main(["--mode", "actual", "--manifest", "manifest.json", "--input-root", ".", "--output-root", "."])
+
+    def test_python_network_creation_is_blocked_by_process_guard(self) -> None:
+        e1._install_process_guards()
+        import socket
+        with self.assertRaisesRegex(PermissionError, "blocked operation"):
+            socket.socket()
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
+
