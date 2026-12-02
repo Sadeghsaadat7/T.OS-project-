@@ -29,6 +29,8 @@ ELIGIBILITY_VALUES = (
 TASK_RESULTS = ("PASS", "FAIL", "INCOMPLETE", "BLOCKED")
 COM_CRITERIA = tuple(f"COM-{i:02}" for i in range(1, 14))
 A1_CRITERIA = tuple(f"A1-AC-{i:02}" for i in range(1, 12))
+METADATA_STATES = ("PRESENT", "MISSING", "UNKNOWN", "UNVERIFIED", "CONFLICTING")
+CRITERION_RESULTS = ("PASS", "FAIL", "INCOMPLETE", "BLOCKED", "NOT APPLICABLE")
 
 
 class ExecutorError(Exception):
@@ -333,6 +335,133 @@ def build_synthetic_record(
     }
 
 
+def classify_metadata_field(
+    *, state: str, value: Any = None, evidence_reference: str | None = None, rationale: str
+) -> dict[str, Any]:
+    """Preserve an explicit metadata state without inferring missing values."""
+
+    if state not in METADATA_STATES:
+        raise ExecutorError(f"metadata state must be one of {', '.join(METADATA_STATES)}")
+    if not isinstance(rationale, str) or not rationale.strip():
+        raise ExecutorError("metadata field rationale is required")
+    if state in ("MISSING", "UNKNOWN", "UNVERIFIED") and value is not None:
+        raise ExecutorError(f"{state} metadata must not be populated with an inferred value")
+    if state == "PRESENT" and value is None:
+        raise ExecutorError("PRESENT metadata requires an observed value")
+    if state == "CONFLICTING" and (not isinstance(value, list) or len(value) < 2):
+        raise ExecutorError("CONFLICTING metadata requires at least two separately preserved values")
+    return {
+        "state": state,
+        "value": value,
+        "evidence_reference": evidence_reference,
+        "rationale": rationale.strip(),
+    }
+
+
+def validate_observer_record(record: Any, *, authorized_url: str) -> dict[str, Any]:
+    """Validate supplied observer metadata only; never accesses the URL."""
+
+    required = ("url", "observer_id", "observed_at", "method", "visible_result", "evidence_reference")
+    if not isinstance(record, dict):
+        raise ExecutorError("observer record must be an object")
+    missing = [key for key in required if not isinstance(record.get(key), str) or not record[key].strip()]
+    if missing:
+        raise ExecutorError("observer record missing required fields: " + ", ".join(missing))
+    if record["url"] != authorized_url:
+        raise ExecutorError("observer record URL does not exactly match the authorized URL")
+    try:
+        observed_at = datetime.fromisoformat(record["observed_at"].replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ExecutorError("observer timestamp must be ISO-8601") from exc
+    if observed_at.tzinfo is None or observed_at.utcoffset() is None:
+        raise ExecutorError("observer timestamp must include a timezone offset")
+    if record.get("performed_prohibited_activity") is True or record.get("contains_lesson_content_claim") is True:
+        raise ExecutorError("observer record contains prohibited activity/content claims; reject and escalate")
+    result = dict(record)
+    result["page_accessibility"] = record.get("page_accessibility", "UNVERIFIED")
+    result["media_playback"] = record.get("media_playback", "UNVERIFIED")
+    if result["page_accessibility"] not in ("ACCESSIBLE", "INACCESSIBLE", "UNVERIFIED"):
+        raise ExecutorError("page_accessibility must be ACCESSIBLE, INACCESSIBLE, or UNVERIFIED")
+    if result["media_playback"] not in ("AVAILABLE", "UNAVAILABLE", "UNVERIFIED"):
+        raise ExecutorError("media_playback must be AVAILABLE, UNAVAILABLE, or UNVERIFIED")
+    return result
+
+
+def validate_criteria_ledger(ledger: Any) -> list[dict[str, Any]]:
+    """Require one traceable result for every existing COM and A1 criterion."""
+
+    expected = set((*COM_CRITERIA, *A1_CRITERIA))
+    if not isinstance(ledger, list):
+        raise ExecutorError("criteria_result_ledger must be a list")
+    ids = [item.get("criterion_id") for item in ledger if isinstance(item, dict)]
+    if (len(ids) != len(ledger) or not all(isinstance(value, str) for value in ids)
+            or len(ids) != len(expected) or set(ids) != expected):
+        raise ExecutorError("criteria ledger must contain every COM-01..13 and A1-AC-01..11 exactly once")
+    for item in ledger:
+        result = item.get("result")
+        if result not in CRITERION_RESULTS:
+            raise ExecutorError(f"invalid criterion result for {item['criterion_id']}")
+        if not isinstance(item.get("rationale"), str) or not item["rationale"].strip():
+            raise ExecutorError(f"criterion rationale is required for {item['criterion_id']}")
+        evidence = item.get("evidence_reference")
+        if result in ("PASS", "FAIL") and not evidence:
+            raise ExecutorError(f"evidence reference is required for {result} result {item['criterion_id']}")
+        if result == "NOT APPLICABLE" and not (isinstance(item.get("not_applicable_reason"), str) and item["not_applicable_reason"].strip()):
+            raise ExecutorError(f"scope-based N/A reason is required for {item['criterion_id']}")
+    return ledger
+
+
+def validate_synthetic_output(record: Any) -> dict[str, Any]:
+    """Validate contract completeness and prevent status conflation in a sample."""
+
+    if not isinstance(record, dict):
+        raise ExecutorError("output record must be an object")
+    required = (
+        "schema", "run_mode", "task", "candidate", "preflight", "source_observations",
+        "eligibility_disposition", "eligibility_rationale", "task_acceptance_result",
+        "operational_status", "handoff_disposition", "criteria_result_ledger", "g1_decision",
+        "a2_transfer", "production_authorization",
+    )
+    missing = [key for key in required if key not in record]
+    if missing:
+        raise ExecutorError("output is missing required fields: " + ", ".join(missing))
+    if record["run_mode"] != "SYNTHETIC_CONTRACT_SAMPLE":
+        raise ExecutorError("this validator accepts synthetic contract samples only")
+    if record["eligibility_disposition"] not in ELIGIBILITY_VALUES:
+        raise ExecutorError("eligibility disposition is outside the existing allowed vocabulary")
+    if record["eligibility_disposition"] == record["task_acceptance_result"]:
+        raise ExecutorError("eligibility disposition and Task Acceptance Result must remain separate")
+    if record["task_acceptance_result"] not in TASK_RESULTS:
+        raise ExecutorError("Task Acceptance Result is outside the existing S10.3 vocabulary")
+    if record["g1_decision"] != "NOT MADE":
+        raise ExecutorError("synthetic sample cannot make a G1 decision")
+    validate_criteria_ledger(record["criteria_result_ledger"])
+    observations = record["source_observations"]
+    if not isinstance(observations, dict) or any(key not in observations for key in
+            ("page_accessibility", "media_playback", "media_integrity", "human_observer_evidence")):
+        raise ExecutorError("source observations must keep page, playback, integrity, and observer evidence separate")
+    if observations["page_accessibility"] not in ("ACCESSIBLE", "INACCESSIBLE", "UNVERIFIED"):
+        raise ExecutorError("invalid page accessibility state")
+    if observations["media_playback"] not in ("AVAILABLE", "UNAVAILABLE", "UNVERIFIED"):
+        raise ExecutorError("invalid media playback state")
+    if observations["media_integrity"] not in ("VERIFIED", "NOT VERIFIED", "UNVERIFIED"):
+        raise ExecutorError("invalid media integrity state")
+    if record["handoff_disposition"] != "NOT SENT / PENDING HUMAN AUTHORITY":
+        raise ExecutorError("synthetic output must remain local and not sent")
+    return record
+
+
+def reproducibility_payload(record: dict[str, Any]) -> bytes:
+    """Canonicalize a run while excluding only declared variable run identifiers."""
+
+    stable = json.loads(json.dumps(record, ensure_ascii=False))
+    run = stable.get("run")
+    if isinstance(run, dict):
+        run.pop("run_id", None)
+        run.pop("created_at_utc", None)
+    return _canonical_json(stable)
+
+
 def write_output(output_root: Path, record: dict[str, Any]) -> Path:
     if output_root.is_symlink():
         raise ExecutorError("output root must not be a symlink")
@@ -386,10 +515,11 @@ def execute_synthetic(manifest_path: Path, input_root: Path, output_root: Path) 
         record_id=mapping.get("record_id", "57"),
     )
     record = build_synthetic_record(manifest, references, row)
+    validate_synthetic_output(record)
     record["run"] = {
         "run_id": hashlib.sha256(os.urandom(32)).hexdigest()[:16],
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
-        "executor": "TOS-E1-Prototype/0.1",
+        "executor": "TOS-E1-Prototype/0.2",
         "runtime": f"Python {sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}",
         "limitations": [
             "Application-level network/process guards are not OS-enforced egress controls.",
