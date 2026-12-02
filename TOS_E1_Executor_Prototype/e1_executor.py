@@ -296,7 +296,7 @@ def _require_synthetic_identity(manifest: dict[str, Any]) -> dict[str, str]:
         raise ExecutorError("explicit synthetic_identity mapping is required")
     for field, prefix in required.items():
         value = identity.get(field)
-        if not isinstance(value, str) or not value.startswith(prefix) or len(value) <= len(prefix):
+        if not isinstance(value, str) or not re.fullmatch(re.escape(prefix) + r"[A-Z0-9][A-Z0-9_-]*", value):
             raise ExecutorError(f"synthetic_identity.{field} must use the {prefix} namespace")
     return {field: identity[field] for field in required}
 
@@ -527,7 +527,7 @@ def validate_synthetic_output(record: Any) -> dict[str, Any]:
         (candidate.get("candidate_reference") if isinstance(candidate, dict) else None, "SYN-CAND-"),
         (candidate.get("registry_record") if isinstance(candidate, dict) else None, "SYN-REC-"),
     )
-    if any(not isinstance(value, str) or not value.startswith(prefix) or len(value) <= len(prefix)
+    if any(not isinstance(value, str) or not re.fullmatch(re.escape(prefix) + r"[A-Z0-9][A-Z0-9_-]*", value)
            for value, prefix in synthetic_ids):
         raise ExecutorError("synthetic output identities must use the reserved SYN-* namespaces")
     if record["eligibility_disposition"] not in ELIGIBILITY_VALUES:
