@@ -1,9 +1,14 @@
 project: TOS
 name: Trading Operations System
 purpose: portable_external_ai_memory
-version: 1.0
-current_phase: ICT_Knowledge_Acquisition
+version: 1.1
+current_phase: CONTROLLED_DESIGN_AND_READINESS_HOLD
+project_posture: HOLD_BEFORE_NEXT_FORWARD_STAGE
 human_role: engineer_owner_final_monitor
+canonical_repository: Sadeghsaadat7/T.OS-project-
+canonical_branch: main
+latest_verified_main_commit: 799f7448df73beda4de2c96b1775cfedca009aec
+current_checkpoint: https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406
 layers:
   - ANALYSIS
   - RISK
@@ -15,6 +20,42 @@ analysis_axes:
   - PRICE_ALIGNMENT
   - MULTI_TIMEFRAME
   - MODELS_SETUPS
+educational_agents:
+  - A1_Source_Inventory_and_Reconciliation
+  - A2_Educational_Review_and_Extraction
+  - A3_Evidence_and_Knowledge_Validation
+  - A4_Independent_QC_and_Coverage
+  - A5_Knowledge_Integration_and_Learning_Record
+gates:
+  - G1_Source_Readiness
+  - G2_Educational_Record_and_Validation_Readiness
+  - G3_Independent_QC_and_Coverage_Acceptance
+  - G4_Controlled_Knowledge_Integration
+accepted_baseline:
+  stage_b_architecture: FINAL_FROZEN_CLOSED
+  c1_c7: FINAL_FROZEN_CLOSED
+  d0_d14: FINAL_FROZEN_CLOSED
+  d11_v1_0: ACCEPTED_FROZEN_CLOSED
+  op_01_op_13_v1_0: ACCEPTED_BASIC_OPERATIONAL_CONTRACT_SCOPE
+  educational_agent_system_design_v1_0: ACCEPTED
+  s10_5_prompt_design_v1_0: APPROVED
+  s10_6_validation_design_v1_0: APPROVED_TEST_PACKAGE_PREPARED
+readiness_limits:
+  educational_source_coverage: NOT_ESTABLISHED
+  educational_agent_implementation_readiness: NOT_ESTABLISHED
+  practical_prompt_validation: NOT_AUTHORIZED
+  production_readiness: NOT_ESTABLISHED
+workstreams:
+  uc01_a1_e1_cp02:
+    status: BLOCKED
+    e1_v0_3_branch: fix/e1-v0.3-synthetic-identities
+    e1_v0_3_head: 5554da14e3bff42c997914b79587435c2e7efeb8
+    component_unit_tests: 19
+    test_authorization: GRANTED
+    test_execution: NOT_RUN_WORK_LIMIT_PAUSE
+  id15_runtime_readiness:
+    status: OPEN
+    document_control: CLOSED
 prompt_framework:
   base: GCAO+V
   components:
@@ -43,7 +84,7 @@ status_values:
   - INTERPRETATION
   - CONFLICT
   - UNKNOWN
-research_team:
+legacy_research_team:
   - ICT_Source_Scout
   - ICT_Curriculum_Researcher
   - ICT_Concept_Researcher
