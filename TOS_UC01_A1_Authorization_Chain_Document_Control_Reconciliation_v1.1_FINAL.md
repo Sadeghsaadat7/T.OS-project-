@@ -51,7 +51,7 @@ The latest repository state rechecked for this reconciliation is:
 
 - Repository: `Sadeghsaadat7/T.OS-project-`
 - Branch: `main`
-- Latest commit: `c78d2c0c7ce8a4bea0e4f968c503d92732c20203`
+- Latest commit at the time of source review: `c78d2c0c7ce8a4bea0e4f968c503d92732c20203`
 - Commit message: `Record ACR-001 formal acceptance`
 - Commit timestamp: `2026-12-02T03:24:32Z`
 
@@ -217,15 +217,14 @@ The direct one-time authorization is evidenced, but the canonical v1.0 documents
 
 The remaining controlled document work is:
 
-- publish an accepted CAS-001 v1.1 that records the later direct one-time authorization;
-- publish an accepted ACR-001 v1.1 that records the partially reconciled determination;
+- obtain formal Human Authority acceptance of the published CAS-001 v1.1 and ACR-001 v1.1;
 - retain all v1.0 historical artifacts unchanged;
-- verify both v1.1 files and their commit identity on `main`;
+- verify both published v1.1 files and their commit identity on `main`;
 - update the existing Notion TOS Current Checkpoint in place after GitHub publication and verification.
 
 The current Notion checkpoint still carries the historical ACR-001 v1.0 UNRESOLVED snapshot. Its verification metadata is `unverified`; this must not be described as formal Notion verification.
 
-No Notion write has been performed as part of this draft.
+No Notion write has been performed as part of this publication.
 
 ## 12. Downstream Authorization and Status
 
