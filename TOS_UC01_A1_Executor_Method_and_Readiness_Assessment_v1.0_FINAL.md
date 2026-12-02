@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-EXR-001  \
 **Version:** v1.0  \
-**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE  \
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY  \
 **Date:** 2026-11-30  \
 **Authority:** TOS Human Authority / System Owner  \
 **Prepared by:** Project Designer / System Architect  \
@@ -254,7 +254,7 @@ This assessment does not authorize:
 
 **Assessment conclusion:** E1 — deterministic/structured A1 execution without a new model-provider integration is the preferred first feasibility path, because the accepted UC-01 model-inference assessment specifies no model for A1 by default. The actual executor mechanism and its ability to satisfy the complete A1 output contract remain unproven.
 
-**This document:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE.  
+**This document:** FINAL — ACCEPTED BY HUMAN AUTHORITY.  
 **Next work item:** Prepare the Local A1 Structured Executor Feasibility Plan.  
 **Executor selection:** NOT PERFORMED.  
 **A1 executor preflight:** NOT PERFORMED.  
@@ -265,7 +265,7 @@ This assessment does not authorize:
 **A2 authorization:** NOT GRANTED.  
 **Production Authorization:** NOT GRANTED.
 
-The assessment stage remains open pending Human Authority acceptance of this published document. It will close only after that acceptance is explicitly declared.
+The assessment stage is CLOSED — ACCEPTED BY HUMAN AUTHORITY following explicit acceptance of the published v1.0 document.
 
 ## 10. Source Baseline Reviewed
 
@@ -288,7 +288,7 @@ The UC-01 definition is the controlling source for the preliminary operation-to-
 
 | Version | Date | Change | Status |
 |---|---|---|---|
-| v1.0 | 2026-11-30 | Finalized the A1 execution-method assessment; corrected the initial model-first recommendation to the UC-01 no-model-by-default position for A1; compared E1/E2/E3 and human-support boundaries; recorded current readiness, non-authorizations, and the next feasibility deliverable. | Final — Published; Pending Human Authority Acceptance |
+| v1.0 | 2026-11-30 | Finalized the A1 execution-method assessment; corrected the initial model-first recommendation to the UC-01 no-model-by-default position for A1; compared E1/E2/E3 and human-support boundaries; recorded current readiness, non-authorizations, and the next feasibility deliverable. | Final — Published; Accepted by Human Authority |
 
 ---
 

@@ -4,7 +4,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-EIS-001\
 **Version:** v0.1\
-**Status:** DRAFT — READY FOR HUMAN AUTHORITY REVIEW\
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY\
 **Workstream:** Integration Security — UC-01 / A1 / E1\
 **Parent Documents:** EXR-001 v1.0; FP-001 v1.0; PKG-001 v1.0; STP-001 v1.0\
 **Target:** One bounded, deterministic, local A1 execution path\
@@ -376,7 +376,7 @@ This specification may be accepted as a technical design only when Human Authori
 8. No new Agent, Gate, policy, or workflow layer is introduced.
 9. Implementation, testing, actual A1, and Production remain separately authorized activities.
 
-**Final status:** DRAFT — READY FOR HUMAN AUTHORITY REVIEW.
+**Final status:** FINAL — ACCEPTED BY HUMAN AUTHORITY.
 
 No implementation, installation, host inspection, fixture creation, test execution, actual A1, Gate decision, or Production activity is authorized by this specification.
 
