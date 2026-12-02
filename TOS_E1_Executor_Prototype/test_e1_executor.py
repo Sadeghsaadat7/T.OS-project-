@@ -40,7 +40,7 @@ class ExecutorTests(unittest.TestCase):
         self.outputs = self.root / "outputs"
         self.inputs.mkdir()
         self.outputs.mkdir()
-        make_xlsx(self.inputs / "registry.xlsx", [["Record", "Title", "URL"], ["57", "Synthetic title", "https://invalid.example/synthetic"]])
+        make_xlsx(self.inputs / "registry.xlsx", [["Record", "Title", "URL"], ["SYN-REC-001", "Synthetic title", "https://invalid.example/synthetic"]])
         refs = []
         for i in range(1, 12):
             rid = f"R{i:02}"
@@ -59,8 +59,13 @@ class ExecutorTests(unittest.TestCase):
             })
         self.manifest = {
             "task": {"task_id": "TOS-INTSEC-UC01-A1-SR-001", "version": "1.0", "scope": "SYNTHETIC TEST ONLY"},
+            "synthetic_identity": {
+                "task_id": "SYN-TASK-001",
+                "candidate_reference": "SYN-CAND-001",
+                "registry_record": "SYN-REC-001",
+            },
             "references": refs,
-            "registry_workbook": {"sheet_name": "Registry", "header_row": 1, "record_id_column": "Record", "record_id": "57"},
+            "registry_workbook": {"sheet_name": "Registry", "header_row": 1, "record_id_column": "Record"},
         }
         (self.inputs / "manifest.json").write_text(json.dumps(self.manifest), encoding="utf-8")
 
@@ -79,14 +84,37 @@ class ExecutorTests(unittest.TestCase):
 
     def test_registry_reader_extracts_one_exact_row(self) -> None:
         row = e1.read_registry_record(self.inputs / "registry.xlsx", sheet_name="Registry", header_row=1,
-                                      record_id_column="Record", record_id="57")
-        self.assertEqual(row, {"Record": "57", "Title": "Synthetic title", "URL": "https://invalid.example/synthetic"})
+                                      record_id_column="Record", record_id="SYN-REC-001")
+        self.assertEqual(row, {"Record": "SYN-REC-001", "Title": "Synthetic title", "URL": "https://invalid.example/synthetic"})
+
+    def test_synthetic_output_uses_explicit_fixture_identities(self) -> None:
+        refs = e1.verify_references(self.manifest, self.inputs)
+        row = e1.read_registry_record(self.inputs / "registry.xlsx", sheet_name="Registry", header_row=1,
+                                      record_id_column="Record", record_id="SYN-REC-001")
+        sample = e1.build_synthetic_record(self.manifest, refs, row)
+        self.assertEqual(sample["task"]["task_id"], "SYN-TASK-001")
+        self.assertEqual(sample["candidate"]["candidate_reference"], "SYN-CAND-001")
+        self.assertEqual(sample["candidate"]["registry_record"], "SYN-REC-001")
+
+    def test_synthetic_identity_is_required_and_namespaced(self) -> None:
+        refs = e1.verify_references(self.manifest, self.inputs)
+        row = e1.read_registry_record(self.inputs / "registry.xlsx", sheet_name="Registry", header_row=1,
+                                      record_id_column="Record", record_id="SYN-REC-001")
+        missing = dict(self.manifest)
+        missing.pop("synthetic_identity")
+        with self.assertRaisesRegex(e1.ExecutorError, "explicit synthetic_identity"):
+            e1.build_synthetic_record(missing, refs, row)
+        invalid = {**self.manifest, "synthetic_identity": {
+            **self.manifest["synthetic_identity"], "registry_record": "REG-0001"
+        }}
+        with self.assertRaisesRegex(e1.ExecutorError, "SYN-REC-"):
+            e1.build_synthetic_record(invalid, refs, row)
 
     def test_registry_reader_fails_closed_on_duplicate_record(self) -> None:
         path = self.inputs / "duplicate.xlsx"
-        make_xlsx(path, [["Record", "Title"], ["57", "A"], ["57", "B"]])
+        make_xlsx(path, [["Record", "Title"], ["SYN-REC-001", "A"], ["SYN-REC-001", "B"]])
         with self.assertRaisesRegex(e1.ExecutorError, "found 2"):
-            e1.read_registry_record(path, sheet_name="Registry", header_row=1, record_id_column="Record", record_id="57")
+            e1.read_registry_record(path, sheet_name="Registry", header_row=1, record_id_column="Record", record_id="SYN-REC-001")
 
     def test_registry_reader_rejects_formula_cells(self) -> None:
         path = self.inputs / "formula.xlsx"
@@ -103,7 +131,7 @@ class ExecutorTests(unittest.TestCase):
             archive.writestr("xl/workbook.xml", '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Registry" sheetId="1" r:id="rId1"/></sheets></workbook>')
             archive.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Target="https://example.invalid/sheet.xml" TargetMode="External"/></Relationships>')
         with self.assertRaisesRegex(e1.ExecutorError, "external OOXML relationships"):
-            e1.read_registry_record(path, sheet_name="Registry", header_row=1, record_id_column="Record", record_id="57")
+            e1.read_registry_record(path, sheet_name="Registry", header_row=1, record_id_column="Record", record_id="SYN-REC-001")
 
     def test_synthetic_run_writes_incomplete_record_and_preserves_inputs(self) -> None:
         before = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in self.inputs.iterdir() if p.is_file()}
@@ -114,7 +142,11 @@ class ExecutorTests(unittest.TestCase):
         self.assertEqual(record["task_acceptance_result"], "INCOMPLETE")
         self.assertEqual(record["eligibility_disposition"], "REQUIRES HUMAN DECISION")
         self.assertEqual(len(record["criteria_result_ledger"]), 24)
-        self.assertEqual(record["candidate"]["registry_metadata"]["Record"], "57")
+        self.assertEqual(record["task"]["task_id"], "SYN-TASK-001")
+        self.assertEqual(record["candidate"]["candidate_reference"], "SYN-CAND-001")
+        self.assertEqual(record["candidate"]["registry_record"], "SYN-REC-001")
+        self.assertEqual(record["candidate"]["registry_metadata"]["Record"], "SYN-REC-001")
+        self.assertEqual(record["run"]["executor"], "TOS-E1-Prototype/0.3")
         self.assertEqual(record["source_observations"]["page_accessibility"], "UNVERIFIED")
         self.assertEqual(record["handoff_disposition"], "NOT SENT / PENDING HUMAN AUTHORITY")
 
@@ -206,7 +238,7 @@ class ExecutorTests(unittest.TestCase):
     def test_output_contract_detects_missing_fields_and_status_conflation(self) -> None:
         refs = e1.verify_references(self.manifest, self.inputs)
         row = e1.read_registry_record(self.inputs / "registry.xlsx", sheet_name="Registry", header_row=1,
-                                      record_id_column="Record", record_id="57")
+                                      record_id_column="Record", record_id="SYN-REC-001")
         sample = e1.build_synthetic_record(self.manifest, refs, row)
         self.assertIs(e1.validate_synthetic_output(sample), sample)
         with self.assertRaisesRegex(e1.ExecutorError, "missing required fields"):
