@@ -19,7 +19,7 @@ The Stage A–I sequence below is a historical high-level planning model. It is 
 
 TOS remains on HOLD before any unapproved forward stage. The next stage is not inferred from a completed design artifact.
 
-Outstanding readiness items include comprehensive educational-source inventory/provenance/coverage, implementation readiness, and separately authorized practical validation. The UC-01 / A1 / E1 integration-security track is distinct: CP-02 remains BLOCKED, E1 v0.3 is branch-only, and the authorized 19-test component suite has not been executed because Work is currently unavailable. ID-15 technical runtime readiness remains OPEN.
+Outstanding readiness items include comprehensive educational-source inventory/provenance/coverage, implementation readiness, and separately authorized practical validation. The UC-01 / A1 / E1 integration-security track is distinct: CP-02 remains BLOCKED, E1 v0.3 is branch-only, and its 19 authorized component tests remain NOT RUN while a bounded Claude handoff awaits raw evidence. ID-15 technical runtime readiness remains OPEN.
 
 ## Historical Stage A–I planning model
 

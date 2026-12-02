@@ -53,7 +53,7 @@ workstreams:
     e1_v0_3_merged: false
     component_unit_tests: 19
     test_authorization: GRANTED
-    test_execution: NOT_RUN_WORK_LIMIT_PAUSE
+    test_execution: NOT_RUN_AWAITING_CLAUDE_RAW_EVIDENCE
   id15_runtime_readiness:
     status: OPEN
     document_control: CLOSED

@@ -44,11 +44,11 @@ Orchestration remains a TOS-level control mechanism, not a sixth Agent. Acceptan
 
 The External Memory entry-point refresh was published to GitHub `main` on 2026-12-03. This overview is a summary, not a pinned commit snapshot; verify the live main HEAD before action.
 
-- Current continuity report: [PSWC-001 v1.8](TOS_Project_Status_and_Workflow_Continuity_Report_v1.8_FINAL.md), FINAL / PUBLISHED; acceptance of this revision is not claimed. The live status and next action are maintained in the existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
+- Current continuity report: [PSWC-001 v1.9](TOS_Project_Status_and_Workflow_Continuity_Report_v1.9_FINAL.md), FINAL / PUBLISHED; acceptance of this revision is not claimed. The live status and next action are maintained in the existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
 - D11 v1.0 is accepted and FROZEN / CLOSED; OP-01–OP-13 baseline v1.0 is accepted within its basic operational-contract scope.
 - Educational Agent System Design v1.0 is accepted. Source inventory/evidence readiness is PARTIAL; comprehensive source coverage is NOT ESTABLISHED. Educational Agent implementation readiness is NOT ESTABLISHED.
 - S10.5 prompt design is approved; S10.6 practical-validation design and test-package preparation are complete. Practical prompt execution remains NOT AUTHORIZED.
-- UC-01 / A1 / E1 CP-02 remains BLOCKED. E1 v0.3 is on a separate branch, not merged or accepted. Its 19 unit tests are explicitly authorized but not yet run; execution is temporarily suspended because Work is unavailable.
+- UC-01 / A1 / E1 CP-02 remains BLOCKED. E1 v0.3 is on a separate branch, not merged or accepted. Exactly 19 component unit tests are authorized but NOT RUN; a bounded Claude handoff is prepared and raw evidence is pending independent review. Work remains unavailable.
 - Actual A1 has NOT been performed; G1 is NOT DECIDED; Production is NOT GRANTED.
 - ID-15 document control is CLOSED; technical runtime readiness remains OPEN.
 

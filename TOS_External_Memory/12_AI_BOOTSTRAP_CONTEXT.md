@@ -15,7 +15,7 @@ You are assisting with **TOS — Trading Operations System**, a controlled, evid
 
 **Canonical repository:** `Sadeghsaadat7/T.OS-project-`  
 **Default branch:** `main`  
-**Current continuity report:** [PSWC-001 v1.8](TOS_Project_Status_and_Workflow_Continuity_Report_v1.8_FINAL.md) — FINAL / PUBLISHED; acceptance of this revision is not claimed.  
+**Current continuity report:** [PSWC-001 v1.9](TOS_Project_Status_and_Workflow_Continuity_Report_v1.9_FINAL.md) — FINAL / PUBLISHED; acceptance of this revision is not claimed.  
 **Current live checkpoint:** [TOS Current Checkpoint in Notion](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
 
 The 2026-12-03 External Memory refresh was based on the then-current main commit `d6ed924eedeb9c26b3805ffb3c07ba61c571f153`. The refresh itself was subsequently published through additional commits on `main`. This bootstrap is not a pinned repository snapshot: always verify the live main HEAD and relevant branch heads before taking action.
@@ -36,7 +36,7 @@ The 2026-12-03 External Memory refresh was based on the then-current main commit
 - CP-02 remains **BLOCKED**. Actual A1 has NOT been performed; G1 is NOT DECIDED; Production is NOT GRANTED.
 - E1 v0.3 is a candidate-safety remediation on separate branch [`fix/e1-v0.3-synthetic-identities`](https://github.com/Sadeghsaadat7/T.OS-project-/tree/fix/e1-v0.3-synthetic-identities), HEAD `5554da14e3bff42c997914b79587435c2e7efeb8`. It is not merged and is not accepted as the CP-02 candidate.
 - The v0.3 suite defines 19 component unit tests. The Human Authority explicitly authorized exactly these tests using temporary synthetic fixtures, but they have NOT been executed.
-- Test execution is temporarily suspended because the Work environment reported a usage limit. Resume only when another AI/runtime provides the exact command, environment details and raw reproducible output for these 19 tests, or Work access is restored.
+- A bounded Claude handoff has been prepared for exactly these 19 tests. Execution remains NOT RUN until Claude returns the exact command, environment/version details, full raw output, test summary and exit code. Work mode remains unavailable; do not expand the authorization.
 - This limited test authorization does not authorize formal CP-02 fixtures, SYN-A1-01..15, actual E1/A1 execution, host/WSL/Podman/network changes, G1, A2–A5 or Production.
 
 ## 3. Project Posture and Next Work

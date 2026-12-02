@@ -29,13 +29,13 @@ The accepted educational Agent system contains A1–A5. D11 is accepted and froz
 
 ## Current technical blockers
 
-- UC-01 / A1 / E1: CP-02 remains BLOCKED. E1 v0.3 is an unmerged candidate on a separate branch. Its 19 component unit tests are authorized but not executed; execution is temporarily suspended because the Work environment reports a usage limit.
+- UC-01 / A1 / E1: CP-02 remains BLOCKED. E1 v0.3 is an unmerged, unaccepted branch candidate. Exactly 19 component unit tests are authorized but NOT RUN; a bounded Claude handoff is prepared and raw reproducible evidence is pending independent review. Work mode remains unavailable.
 - Actual A1 has not been performed; G1 is not decided; Production is not granted.
 - ID-15 document control is closed; technical runtime readiness remains open.
 
 ## Source of truth
 
-For the current project status, branch state, exact blockers and one next authorized action, use the existing [TOS Current Checkpoint in Notion](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The current published continuity baseline is [PSWC-001 v1.8](TOS_Project_Status_and_Workflow_Continuity_Report_v1.8_FINAL.md); its revision acceptance is not claimed.
+For the current project status, branch state, exact blockers and one next authorized action, use the existing [TOS Current Checkpoint in Notion](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The current published continuity baseline is [PSWC-001 v1.9](TOS_Project_Status_and_Workflow_Continuity_Report_v1.9_FINAL.md); acceptance of this revision is not claimed.
 
 GitHub is canonical for code, versioned specifications, final reports and acceptance records. Notion is the continuity layer for project memory, registry, decisions, checkpoints, blockers and handoffs. The latest user direction and approvals govern authority and scope.
 

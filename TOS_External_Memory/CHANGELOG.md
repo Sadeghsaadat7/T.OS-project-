@@ -81,3 +81,11 @@
 - Replaced the stale immediate-priority description in the External Memory README and roadmap with the current controlled design/readiness posture.
 - Updated the machine-readable manifest with the current phase, accepted baseline, active workstreams and E1 v0.3 test-authorization state.
 - Preserved the historical Stage A–I roadmap as context rather than treating it as the current stage register.
+
+## v1.10 — PSWC-001 v1.9 and bounded E1 v0.3 continuity (2026-12-03)
+
+- Published PSWC-001 v1.9 with the current E1 v0.3 branch identity, 19-test authorization state, component-test coverage limits, CP-02 blockers, and ID-15 runtime/document-control status.
+- Updated the README, project overview, bootstrap context, roadmap, and manifest to reference the current continuity report and the bounded Claude evidence handoff.
+- Clarified that the latest published CP-02 matrix remains v1.8 and describes the earlier E1 v0.2 / 17-test baseline; it is not a v0.3 test report.
+- Preserved the distinction between the authorized 19 component unit tests and the separately controlled 15 formal SYN-A1 scenarios.
+- No code, branch integration, test execution, host/runtime change, or production activity was performed.
