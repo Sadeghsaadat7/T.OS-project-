@@ -358,6 +358,70 @@ def classify_metadata_field(
     }
 
 
+def reconcile_exact_fields(
+    candidate: dict[str, Any], registry: dict[str, Any], field_map: list[dict[str, str]]
+) -> list[dict[str, Any]]:
+    """Compare mapped values exactly and preserve each side and its provenance."""
+
+    if not isinstance(candidate, dict) or not isinstance(registry, dict) or not isinstance(field_map, list):
+        raise ExecutorError("candidate, Registry and field map must be structured objects")
+    results: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    required = ("field_id", "candidate_key", "registry_key", "candidate_evidence", "registry_evidence")
+    for spec in field_map:
+        if not isinstance(spec, dict) or any(not isinstance(spec.get(key), str) or not spec[key].strip() for key in required):
+            raise ExecutorError("each field map entry requires field ID, both keys and both evidence references")
+        field_id = spec["field_id"]
+        if field_id in seen:
+            raise ExecutorError(f"duplicate field map ID: {field_id}")
+        seen.add(field_id)
+        ck, rk = spec["candidate_key"], spec["registry_key"]
+        candidate_present, registry_present = ck in candidate, rk in registry
+        candidate_value = candidate.get(ck)
+        registry_value = registry.get(rk)
+        if not candidate_present or not registry_present:
+            state = "MISSING"
+        elif candidate_value is None or registry_value is None:
+            state = "UNKNOWN"
+        elif candidate_value == registry_value:
+            state = "MATCH"
+        else:
+            state = "CONFLICT"
+        results.append({
+            "field_id": field_id,
+            "state": state,
+            "candidate_value": candidate_value,
+            "candidate_present": candidate_present,
+            "candidate_evidence": spec["candidate_evidence"],
+            "registry_value": registry_value,
+            "registry_present": registry_present,
+            "registry_evidence": spec["registry_evidence"],
+            "resolution": "UNRESOLVED" if state == "CONFLICT" else "NOT REQUIRED",
+        })
+    return results
+
+
+def make_discrepancy_record(field_result: dict[str, Any], *, discrepancy_id: str) -> dict[str, Any]:
+    """Preserve conflicting values and route resolution to an authorized reviewer."""
+
+    if not isinstance(field_result, dict) or field_result.get("state") != "CONFLICT":
+        raise ExecutorError("a discrepancy record requires a conflicting field result")
+    if not isinstance(discrepancy_id, str) or not discrepancy_id.strip():
+        raise ExecutorError("discrepancy ID is required")
+    return {
+        "discrepancy_id": discrepancy_id,
+        "field_id": field_result.get("field_id"),
+        "status": "UNRESOLVED",
+        "competing_values": [
+            {"value": field_result.get("candidate_value"), "evidence_reference": field_result.get("candidate_evidence")},
+            {"value": field_result.get("registry_value"), "evidence_reference": field_result.get("registry_evidence")},
+        ],
+        "impact": "UNASSESSED",
+        "resolution_authority": "HUMAN AUTHORITY",
+        "next_action": "ESCALATE FOR REVIEW; DO NOT SELECT A VALUE",
+    }
+
+
 def validate_observer_record(record: Any, *, authorized_url: str) -> dict[str, Any]:
     """Validate supplied observer metadata only; never accesses the URL."""
 
