@@ -669,8 +669,7 @@ S10.2 is considered closed only after all of the following occur:
 4.  Human Authority explicitly confirms the upload.
 
 **Current document status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN.\
-**Current stage status:** AWAITING GITHUB UPLOAD AND EXPLICIT HUMAN
-AUTHORITY CONFIRMATION.
+**Current stage status:** DOCUMENT CONTROL CLOSED — ACCEPTED AND PUBLISHED ON MAIN (2026-12-02).
 
 ------------------------------------------------------------------------
 
