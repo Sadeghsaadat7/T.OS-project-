@@ -16,14 +16,7 @@ The problem is not simply lack of knowledge. A human may know many concepts and 
 
 ## Core architecture orientation
 
-TOS has four major responsibility layers:
-
-1. Analysis
-2. Risk Measurement
-3. Timing / Scheduling
-4. Monitoring
-
-This is a high-level orientation only. The detailed accepted architecture and operational contracts are in the versioned Stage B, C1–C7, D0–D14, D11 and OP-01–OP-13 artifacts. Their accepted/frozen boundaries must not be redesigned without a demonstrated architectural reason and Human Authority approval.
+TOS has four major responsibility layers: Analysis, Risk Measurement, Timing / Scheduling and Monitoring. This is a high-level orientation only. The detailed accepted architecture and operational contracts are in the versioned Stage B, C1–C7, D0–D14, D11 and OP-01–OP-13 artifacts. Their accepted/frozen boundaries must not be redesigned without a demonstrated architectural reason and Human Authority approval.
 
 ## Analysis dimensions
 
@@ -49,7 +42,8 @@ Orchestration remains a TOS-level control mechanism, not a sixth Agent. Acceptan
 
 ## Current project state — 2026-12-03
 
-- Canonical GitHub `main` HEAD: `799f7448df73beda4de2c96b1775cfedca009aec` after the External Memory bootstrap refresh.
+The External Memory entry-point refresh was published to GitHub `main` on 2026-12-03. This overview is a summary, not a pinned commit snapshot; verify the live main HEAD before action.
+
 - Current continuity report: [PSWC-001 v1.8](TOS_Project_Status_and_Workflow_Continuity_Report_v1.8_FINAL.md), FINAL / PUBLISHED; acceptance of this revision is not claimed. The live status and next action are maintained in the existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
 - D11 v1.0 is accepted and FROZEN / CLOSED; OP-01–OP-13 baseline v1.0 is accepted within its basic operational-contract scope.
 - Educational Agent System Design v1.0 is accepted. Source inventory/evidence readiness is PARTIAL; comprehensive source coverage is NOT ESTABLISHED. Educational Agent implementation readiness is NOT ESTABLISHED.
