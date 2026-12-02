@@ -5,7 +5,7 @@
 | Document ID | `TOS-ID-15-DCR-001` |
 | Version | `1.0` |
 | Prepared | `2026-11-30` |
-| Status | **FINAL — ACCEPTED BY HUMAN AUTHORITY; UPLOADED AND VERIFIED ON MAIN** |
+| Status | **FINAL — ACCEPTED BY HUMAN AUTHORITY; DOCUMENT-CONTROL ITEM CLOSED** |
 | Assessment Track | `ID-15 — Independent Execution Environment Feasibility Assessment` |
 | Decision Authority | TOS Human Authority / System Owner |
 | Recommended Repository Path | `TOS_ID-15_Parent_Track_Document_Control_Reconciliation_v1.0.md` |
@@ -217,7 +217,7 @@ The following repository records support this reconciliation. Blob SHA values id
 | Current source blob SHAs | RECONCILED — listed in Section 4 |
 | Formal acceptance of ID-15M and ID-15N documents | ACCEPTED BY HUMAN AUTHORITY / SYSTEM OWNER — 2026-11-30 |
 | Progress Report v1.1 | HISTORICAL SNAPSHOT — ACCEPTED AND CLOSED; preserved unchanged |
-| Document-control reconciliation represented by this record | ACCEPTED BY HUMAN AUTHORITY — UPLOADED, USER-CONFIRMED, AND VERIFIED ON MAIN |
+| Document-control reconciliation represented by this record | CLOSED — ACCEPTED BY HUMAN AUTHORITY; UPLOADED, USER-CONFIRMED, AND VERIFIED ON MAIN |
 | Broader technical ID-15 assessment | OPEN |
 | Runtime selection | NOT FINALIZED |
 | Production authorization | NOT GRANTED |
