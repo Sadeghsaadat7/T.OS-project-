@@ -773,21 +773,15 @@ All criteria are satisfied.
 
 **Architectural Reason for Revision: NONE**
 
-**Document State: FINAL — awaiting GitHub Upload and User Confirmation**
+**Document State: FINAL — PUBLISHED ON MAIN; D13 FROZEN / CLOSED AS RECORDED BY D14 v1.0**
 
 ---
 
 # 31. Frozen-Stage Rule
 
-This document becomes **FROZEN / CLOSED** only after:
+**Closure evidence:** [D14 Architectural Gap Analysis & Stage Closure v1.0](TOS_D14_Architectural_Gap_Analysis_Stage_Closure_v1.0.md), Git Blob SHA `9106577ece132256b5a59959c6941861cf872ef6`, records D13 as FINAL / FROZEN / CLOSED and confirms that D14 found no architectural reason to reopen D13 or create another architecture stage.
 
-1. Final document preparation.
-2. GitHub upload.
-3. Explicit user confirmation of successful upload.
-
-Until that confirmation, D13 remains the current stage under the permanent TOS workflow.
-
-No D14 work begins before the required upload confirmation.
+This correction reconciles document-control metadata only. D13's architectural findings and technical content are unchanged. D13 remains FROZEN / CLOSED; no D13 reopening or new architecture stage is authorized.
 
 ---
 
