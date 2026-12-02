@@ -68,7 +68,9 @@ These records still identify unfinished substance and remain classified as draft
 - `TOS_Limited_Core_Prompt_Validation_Report_v1.0.md` — draft for human review; its limited test result does not generally validate the prompt.
 - `TOS_Operational_Specification_Baseline_v1.0.md` — finalization candidate.
 - `TOS_Stage_D11_Operational_Knowledge_Governance_Evolution_Architecture.md` — final candidate.
-- `TOS_UC01_A1_E1_Structured_Executor_Technical_Implementation_Specification_v0.1_DRAFT.md` — draft implementation specification.
+
+
+- `TOS_UC01_A1_E1_Structured_Executor_Technical_Implementation_Specification_v0.1_DRAFT.md` — EIS-001 v0.1 is **FINAL — ACCEPTED BY HUMAN AUTHORITY** as a specification. The filename retains `DRAFT`; the accepted document does not mean code exists, a runtime/candidate/environment is selected, or tests/execution are authorized.
 
 The user's acceptance is recorded for completed artifacts, not as a false claim that these incomplete documents are final. No technical requirement was invented to make a draft appear complete.
 
