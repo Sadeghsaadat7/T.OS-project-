@@ -32,3 +32,10 @@ Time Alignment and Price Alignment are deliberately distinct analytical responsi
 
 ## Current strategic decision
 Do **not** finalize the complete TOS agent inventory yet. First reconstruct ICT accurately from primary teaching; then derive the final agent decomposition from the resulting knowledge structure. This prevents the architecture from being limited by one person's current mental representation of ICT.
+
+
+## Current Project Status and Source of Truth — 2026-12-02
+
+The project is on **HOLD** before its next stage while required prior items are closed or classified. The architecture-level memory above is an orientation summary; the canonical architecture, accepted artifacts, and current workstream status are defined in [TOS Project Status & Workflow Continuity Report v1.1](TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md) and the versioned stage artifacts. The existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406) gives the current backlog order.
+
+UC-01/A1/E1: ACR document control is closed; EIS-001 v0.1 is an accepted specification, not implementation; CP-02 remains BLOCKED pending exact candidate and environment evidence. Synthetic E1 is not authorized; actual A1 is unperformed; G1 and Production remain undecided/not granted as recorded in the canonical artifacts.

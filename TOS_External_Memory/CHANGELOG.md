@@ -21,3 +21,11 @@
 - Added new-AI entry checklist.
 - Clarified Time Alignment / Price Alignment separation.
 - Clarified the distinction between research, evidence, interpretation, and assumption.
+
+
+## v1.1 — Current TOS Continuity and Hold Baseline (2026-12-02)
+
+- Added the accepted successor Project Status & Workflow Continuity Report v1.1.
+- Reconciled the External Memory entry points with current main and the Human Authority project hold.
+- Corrected the root AI guide filename reference.
+- Preserved the original v1.0 package and historical reports.

@@ -4,7 +4,7 @@
 Portable external memory for the TOS (Trading Operations System) project, designed to let different AI systems reconstruct the project's context, architecture, prompt standards, research methodology and roadmap without relying on one chat history.
 
 ## Repository map
-- `AI_GUIDE.md` — mandatory entry point and operating guide for AI systems
+- `AI_GUIDE .md` — mandatory entry point and operating guide for AI systems
 - `TOS_External_Memory/` — structured external project memory
 - `01_PROJECT_OVERVIEW.md` — project identity, objective and philosophy
 - `02_TOS_ARCHITECTURE.md` — layers and separation of responsibilities
@@ -46,3 +46,10 @@ Third-party interpretations must never be presented as ICT doctrine.
 
 ## Human role
 The user remains the engineer, project owner, architect and final monitor. Agents are specialized components with bounded responsibilities.
+
+
+## Current Project State — 2026-12-02
+
+- **Current continuity report:** [TOS Project Status & Workflow Continuity Report v1.1](TOS_External_Memory/TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md).
+- **Current hold plan:** see the existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
+- **Status:** HOLD before the next stage while required prior document and evidence items are closed or classified. CP-02 remains BLOCKED; no E1 implementation or execution is established by the design documents.

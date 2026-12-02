@@ -38,3 +38,8 @@ Agents must not absorb another agent's function merely because they can perform 
 4. Orchestration
 5. Operational testing
 6. Production governance
+
+
+## Architecture Source-of-Truth Note — 2026-12-02
+
+The four-layer diagram above is a high-level orientation, not the complete current architecture specification. The canonical detailed baseline is Stage B and C1–C7 / D0–D14 in the root TOS artifacts; Stage D11 is now accepted, FROZEN / CLOSED. Current project hold and implementation gates are in [PSWC-001 v1.1](TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md) and the current Notion checkpoint. This note does not change the architecture design.
