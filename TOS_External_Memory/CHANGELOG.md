@@ -73,3 +73,11 @@
 - Expanded the temporary-fixture component suite to 16 passing tests; these do not constitute the accepted SYN-A1-01..15 run or CP-02 approval.
 - Published PSWC-001 v1.7 and CP-02 Evidence Gap Matrix v1.3.
 - Preserved the hold: exact candidate/environment controls and independent scenario evidence remain unresolved.
+
+
+## v1.8 — Exact field reconciliation and refreshed blocker evidence (2026-12-02)
+
+- Added a synthetic exact-field reconciler and unresolved discrepancy record generator to the E1 v0.2 prototype.
+- Expanded the isolated temporary-fixture suite to 17 passing unit tests; the accepted 15-scenario plan remains unexecuted.
+- Published PSWC-001 v1.8 and CP-02 Evidence Gap Matrix v1.4.
+- CP-02 remains blocked on approved candidate/environment evidence, enforced boundaries and independent scenario review.
