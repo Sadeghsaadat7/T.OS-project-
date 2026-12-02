@@ -353,7 +353,7 @@ The executor must preserve partial evidence and the exact reason for stopping. I
 
 | Checkpoint | Required action                                                     | Current status |
 | ---------- | ------------------------------------------------------------------- | -------------- |
-| CP-01      | Reconcile governing document-control status and versions            | OPEN           |
+| CP-01      | Reconcile governing document-control status and versions            | CLOSED         |
 | CP-02      | Identify and approve exact executor candidate and environment       | BLOCKED        |
 | CP-03      | Obtain separate authorization for synthetic E1 execution            | NOT AUTHORIZED |
 | SYN-A1     | Execute the 15 synthetic feasibility scenarios                      | NOT EXECUTED   |
