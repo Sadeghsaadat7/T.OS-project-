@@ -22,7 +22,6 @@
 - Clarified Time Alignment / Price Alignment separation.
 - Clarified the distinction between research, evidence, interpretation, and assumption.
 
-
 ## v1.1 — Current TOS Continuity and Hold Baseline (2026-12-02)
 
 - Added the accepted successor Project Status & Workflow Continuity Report v1.1.
@@ -30,13 +29,11 @@
 - Corrected the root AI guide filename reference.
 - Preserved the original v1.0 package and historical reports.
 
-
 ## v1.2 — Full review hold baseline (2026-12-02)
 
 - Added the superseding PSWC-001 v1.2 after bounded educational design/readiness records were accepted.
 - Clarified that these acceptances do not establish source coverage, implementation readiness or general prompt validity.
 - Kept the project on HOLD; CP-02 and ID-15 technical runtime readiness remain open.
-
 
 ## v1.3 — Current document-control reconciliation (2026-12-02)
 
@@ -44,20 +41,17 @@
 - Reconciled 18 completed-document acceptance/status records and the remaining DEF-001 metadata mismatch.
 - Classified preserved historical status wording separately from genuine technical/runtime open items.
 
-
 ## v1.4 — CP-02 documentary evidence gap matrix (2026-12-02)
 
 - Added PSWC-001 v1.4 and the supplemental CP-02 Evidence Gap Matrix v1.1.
 - Consolidated the existing DER-001, ROA-001, EIS-001 and ID-15 findings; no new technical evidence or execution is claimed.
 - Confirmed HOLD, CP-02 BLOCKED, and the separate authorization boundary for technical activities.
 
-
 ## v1.5 — E1 prototype and session execution findings (2026-12-02)
 
 - Added the synthetic-only E1 contract-sample prototype and 11 unit tests.
 - Published PSWC-001 v1.5 and CP-02 Evidence Gap Matrix v1.1.
 - Recorded that unit tests do not pass CP-02; WSL/Podman host access remains denied in the managed session.
-
 
 ## v1.6 — CP-02 follow-up and workbook structure verification (2026-12-02)
 
@@ -66,7 +60,6 @@
 - Re-ran prototype compile check and 11/11 synthetic unit tests; these do not establish SYN-A1-01..15 or CP-02.
 - Kept TOS on HOLD for actual A1 and forward-stage work pending target-environment controls and independent review.
 
-
 ## v1.7 — Synthetic contract validators and refreshed CP-02 evidence (2026-12-02)
 
 - Extended the synthetic-only E1 prototype with explicit metadata-state, observer-record, criterion-ledger, output/status-separation, and reproducibility validators.
@@ -74,10 +67,17 @@
 - Published PSWC-001 v1.7 and CP-02 Evidence Gap Matrix v1.3.
 - Preserved the hold: exact candidate/environment controls and independent scenario evidence remain unresolved.
 
-
 ## v1.8 — Exact field reconciliation and refreshed blocker evidence (2026-12-02)
 
 - Added a synthetic exact-field reconciler and unresolved discrepancy record generator to the E1 v0.2 prototype.
 - Expanded the isolated temporary-fixture suite to 17 passing unit tests; the accepted 15-scenario plan remains unexecuted.
 - Published PSWC-001 v1.8 and CP-02 Evidence Gap Matrix v1.4.
 - CP-02 remains blocked on approved candidate/environment evidence, enforced boundaries and independent scenario review.
+
+## v1.9 — Current design baseline and AI continuity refresh (2026-12-03)
+
+- Refreshed the AI bootstrap context to reflect the current accepted architecture, educational design, S10.5/S10.6 status, and live technical blockers.
+- Reconciled the project overview and architecture summaries with the accepted five-Agent / four-Gate educational design and frozen architecture boundaries.
+- Replaced the stale immediate-priority description in the External Memory README and roadmap with the current controlled design/readiness posture.
+- Updated the machine-readable manifest with the current phase, accepted baseline, active workstreams and E1 v0.3 test-authorization state.
+- Preserved the historical Stage A–I roadmap as context rather than treating it as the current stage register.
