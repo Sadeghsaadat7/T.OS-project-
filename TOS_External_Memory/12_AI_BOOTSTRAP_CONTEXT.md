@@ -15,9 +15,10 @@ You are assisting with **TOS — Trading Operations System**, a controlled, evid
 
 **Canonical repository:** `Sadeghsaadat7/T.OS-project-`  
 **Default branch:** `main`  
-**Latest verified main HEAD:** `d6ed924eedeb9c26b3805ffb3c07ba61c571f153`  
 **Current continuity report:** [PSWC-001 v1.8](TOS_Project_Status_and_Workflow_Continuity_Report_v1.8_FINAL.md) — FINAL / PUBLISHED; acceptance of this revision is not claimed.  
 **Current live checkpoint:** [TOS Current Checkpoint in Notion](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
+
+The 2026-12-03 External Memory refresh was based on the then-current main commit `d6ed924eedeb9c26b3805ffb3c07ba61c571f153`. The refresh itself was subsequently published through additional commits on `main`. This bootstrap is not a pinned repository snapshot: always verify the live main HEAD and relevant branch heads before taking action.
 
 ### Accepted architecture and design baseline
 
@@ -33,7 +34,7 @@ You are assisting with **TOS — Trading Operations System**, a controlled, evid
 ### UC-01 / A1 / E1 — separate technical blocker
 
 - CP-02 remains **BLOCKED**. Actual A1 has NOT been performed; G1 is NOT DECIDED; Production is NOT GRANTED.
-- E1 v0.3 is a candidate-safety remediation on separate branch [`fix/e1-v0.3-synthetic-identities`](https://github.com/Sadeghsaadat7/T.OS-project-/tree/fix/e1-v0.3-synthetic-identities), HEAD `5554da14e3bff42c997914b79587435c2e7efeb8`; it is 5 commits ahead and 0 behind main. It is not merged and is not accepted as the CP-02 candidate.
+- E1 v0.3 is a candidate-safety remediation on separate branch [`fix/e1-v0.3-synthetic-identities`](https://github.com/Sadeghsaadat7/T.OS-project-/tree/fix/e1-v0.3-synthetic-identities), HEAD `5554da14e3bff42c997914b79587435c2e7efeb8`. It is not merged and is not accepted as the CP-02 candidate.
 - The v0.3 suite defines 19 component unit tests. The Human Authority explicitly authorized exactly these tests using temporary synthetic fixtures, but they have NOT been executed.
 - Test execution is temporarily suspended because the Work environment reported a usage limit. Resume only when another AI/runtime provides the exact command, environment details and raw reproducible output for these 19 tests, or Work access is restored.
 - This limited test authorization does not authorize formal CP-02 fixtures, SYN-A1-01..15, actual E1/A1 execution, host/WSL/Podman/network changes, G1, A2–A5 or Production.
@@ -46,14 +47,7 @@ The current documentary backlog includes reconciling the legacy External Memory 
 
 ## 4. Architecture Orientation
 
-TOS retains four major responsibility layers:
-
-1. Analysis
-2. Risk Measurement
-3. Timing / Scheduling
-4. Monitoring
-
-Within Analysis, preserve Context / Content, Time Alignment, Price Alignment, Multi-timeframe / Macro Review, and Models / Setups as distinct responsibilities unless an accepted architecture decision changes them. The four-layer summary is not a substitute for the detailed frozen architecture and operational contracts.
+TOS retains four major responsibility layers: Analysis; Risk Measurement; Timing / Scheduling; Monitoring. Within Analysis, preserve Context / Content, Time Alignment, Price Alignment, Multi-timeframe / Macro Review, and Models / Setups as distinct responsibilities unless an accepted architecture decision changes them. The four-layer summary is not a substitute for the detailed frozen architecture and operational contracts.
 
 ## 5. ICT Source Policy
 
