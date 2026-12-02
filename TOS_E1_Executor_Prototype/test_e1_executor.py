@@ -141,6 +141,64 @@ class ExecutorTests(unittest.TestCase):
         with self.assertRaisesRegex(PermissionError, "blocked operation"):
             socket.socket()
 
+    def test_metadata_states_preserve_conflicts_and_refuse_inference(self) -> None:
+        conflict = e1.classify_metadata_field(
+            state="CONFLICTING", value=["synthetic-A", "synthetic-B"],
+            evidence_reference="SYN-EVID-01", rationale="Synthetic sources disagree.",
+        )
+        self.assertEqual(conflict["value"], ["synthetic-A", "synthetic-B"])
+        unknown = e1.classify_metadata_field(state="UNKNOWN", rationale="No fixture evidence.")
+        self.assertIsNone(unknown["value"])
+        with self.assertRaisesRegex(e1.ExecutorError, "must not be populated"):
+            e1.classify_metadata_field(state="UNVERIFIED", value="guessed", rationale="Guess")
+
+    def test_observer_record_requires_exact_url_timezone_and_allowed_scope(self) -> None:
+        supplied = {
+            "url": "https://example.invalid/synthetic", "observer_id": "SYN-OBSERVER-01",
+            "observed_at": "2026-12-02T12:00:00+03:30", "method": "synthetic fixture",
+            "visible_result": "synthetic placeholder", "evidence_reference": "SYN-EVID-01",
+        }
+        checked = e1.validate_observer_record(supplied, authorized_url=supplied["url"])
+        self.assertEqual(checked["page_accessibility"], "UNVERIFIED")
+        self.assertEqual(checked["media_playback"], "UNVERIFIED")
+        with self.assertRaisesRegex(e1.ExecutorError, "timezone offset"):
+            e1.validate_observer_record({**supplied, "observed_at": "2026-12-02T12:00:00"}, authorized_url=supplied["url"])
+        with self.assertRaisesRegex(e1.ExecutorError, "prohibited activity"):
+            e1.validate_observer_record({**supplied, "performed_prohibited_activity": True}, authorized_url=supplied["url"])
+        with self.assertRaisesRegex(e1.ExecutorError, "exactly match"):
+            e1.validate_observer_record({**supplied, "url": "https://example.invalid/other"}, authorized_url=supplied["url"])
+
+    def test_criteria_ledger_requires_complete_unique_traceable_ids(self) -> None:
+        ledger = [{
+            "criterion_id": criterion, "result": "INCOMPLETE", "evidence_reference": None,
+            "rationale": "Synthetic only.", "not_applicable_reason": None,
+        } for criterion in (*e1.COM_CRITERIA, *e1.A1_CRITERIA)]
+        self.assertEqual(len(e1.validate_criteria_ledger(ledger)), 24)
+        with self.assertRaisesRegex(e1.ExecutorError, "exactly once"):
+            e1.validate_criteria_ledger(ledger[:-1])
+        with self.assertRaisesRegex(e1.ExecutorError, "exactly once"):
+            e1.validate_criteria_ledger([{**ledger[0], "criterion_id": []}, *ledger[1:]])
+        with self.assertRaisesRegex(e1.ExecutorError, "evidence reference"):
+            e1.validate_criteria_ledger([{**item, "result": "PASS"} if i == 0 else item for i, item in enumerate(ledger)])
+
+    def test_output_contract_detects_missing_fields_and_status_conflation(self) -> None:
+        refs = e1.verify_references(self.manifest, self.inputs)
+        row = e1.read_registry_record(self.inputs / "registry.xlsx", sheet_name="Registry", header_row=1,
+                                      record_id_column="Record", record_id="57")
+        sample = e1.build_synthetic_record(self.manifest, refs, row)
+        self.assertIs(e1.validate_synthetic_output(sample), sample)
+        with self.assertRaisesRegex(e1.ExecutorError, "missing required fields"):
+            e1.validate_synthetic_output({key: value for key, value in sample.items() if key != "g1_decision"})
+        with self.assertRaisesRegex(e1.ExecutorError, "must remain separate"):
+            e1.validate_synthetic_output({**sample, "task_acceptance_result": sample["eligibility_disposition"]})
+
+    def test_reproducibility_payload_ignores_only_declared_run_identifiers(self) -> None:
+        first = {"payload": {"finding": "same"}, "run": {"run_id": "a", "created_at_utc": "t1", "runtime": "Python 3.13"}}
+        second = {"payload": {"finding": "same"}, "run": {"run_id": "b", "created_at_utc": "t2", "runtime": "Python 3.13"}}
+        self.assertEqual(e1.reproducibility_payload(first), e1.reproducibility_payload(second))
+        changed = {"payload": {"finding": "different"}, "run": second["run"]}
+        self.assertNotEqual(e1.reproducibility_payload(first), e1.reproducibility_payload(changed))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
