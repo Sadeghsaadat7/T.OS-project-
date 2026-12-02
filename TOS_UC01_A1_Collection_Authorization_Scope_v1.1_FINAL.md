@@ -309,7 +309,7 @@ Any future collection or test requires a separate Human Authority decision.
 
 | Activity | Current status |
 |---|---|
-| Prepare and publish CAS-001 v1.1 | PUBLICATION AUTHORIZED BY HUMAN AUTHORITY — 2026-12-02; PENDING PUBLICATION |
+| Prepare and publish CAS-001 v1.1 | PUBLISHED — 2026-12-02; PENDING HUMAN AUTHORITY ACCEPTANCE |
 | CAS-001 v1.0 document acceptance | ACCEPTED — 2026-12-01 |
 | One-time RCP-001 §7.1–§7.4 collection | AUTHORIZED ONCE — 2026-12-01 |
 | Reported one-time execution | RECORDED IN RCR-001 — OPERATOR-ATTESTED |
@@ -357,7 +357,7 @@ Any future collection or test requires a separate Human Authority decision.
 | Version | Date | Description |
 |---|---|---|
 | 1.0 | 2026-12-01 | Original one-session, one-pass collection authorization scope proposal and decision record. |
-| 1.1 | 2026-12-02 | Proposed controlled supplement recording recovered direct one-time Human Authority approval and its evidence limitations. |
+| 1.1 | 2026-12-02 | Published controlled supplement recording recovered direct one-time Human Authority approval and its evidence limitations. |
 
 ---
 
