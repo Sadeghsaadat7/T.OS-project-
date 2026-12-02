@@ -681,16 +681,14 @@ Therefore:
 **Over-design:** NOT DETECTED  
 **GitHub publication:** VERIFIED ON MAIN; ACCEPTED BY HUMAN AUTHORITY (2026-12-02)
 
-**Important:** D12 is not yet marked FINAL / FROZEN / CLOSED until the finalized document is uploaded to GitHub and the Human Authority confirms the upload.
+**Current status:** D12 v1.0 is FINAL / FROZEN / CLOSED as part of the Stage D baseline, as recorded by D14 v1.0 (Git Blob SHA `9106577ece132256b5a59959c6941861cf872ef6`). This is a document-control reconciliation only; D12's architectural content and findings are unchanged.
 
 ---
 
 # 26. Governance Rule
 
-After GitHub upload and explicit Human Authority confirmation:
+D12 is already **FINAL / FROZEN / CLOSED** within the accepted Stage D baseline.
 
-**D12 → FINAL / FROZEN / CLOSED**
-
-Thereafter, D12 must not be reopened unless a real and proven Architectural Reason is identified.
+D12 must not be reopened unless a real and proven Architectural Reason is identified and approved by Human Authority.
 
 Any future stage must consume D12 as frozen architecture and must not silently modify its ownership, boundaries, invariants, or principles.
