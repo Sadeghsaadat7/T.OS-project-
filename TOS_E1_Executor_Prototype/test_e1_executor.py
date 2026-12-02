@@ -109,6 +109,11 @@ class ExecutorTests(unittest.TestCase):
         }}
         with self.assertRaisesRegex(e1.ExecutorError, "SYN-REC-"):
             e1.build_synthetic_record(invalid, refs, row)
+        mismatched = {**self.manifest, "synthetic_identity": {
+            **self.manifest["synthetic_identity"], "registry_record": "SYN-REC-999"
+        }}
+        with self.assertRaisesRegex(e1.ExecutorError, "does not match synthetic_identity"):
+            e1.build_synthetic_record(mismatched, refs, row)
 
     def test_registry_reader_fails_closed_on_duplicate_record(self) -> None:
         path = self.inputs / "duplicate.xlsx"
