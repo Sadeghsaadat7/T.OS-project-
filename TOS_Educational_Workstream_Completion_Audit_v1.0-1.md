@@ -181,7 +181,7 @@ The audit may be complete while the educational workstream remains incomplete.
 
 ## 8. Recommended Next-Stage Decision — Not Started
 
-**Recommendation:** Approve and close this audit first. Only after GitHub upload and explicit user confirmation should the next bounded activity be selected.
+**Document-control status:** CLOSED — accepted by Human Authority and published/verified on main (2026-12-02). The educational workstream remains INCOMPLETE / COVERAGE NOT ESTABLISHED; any next bounded activity requires a separate Human Authority decision.
 
 The recommended direction for that later decision is to establish the prior-work baseline and educational coverage evidence before beginning any new content research. This is a recommendation, not authorization to begin the next stage.
 
@@ -196,7 +196,7 @@ This report does not select or design the first specialized Agent and does not a
 - A latest-publication cutoff for the official channel and complete subsequent-video coverage have not been conclusively established.
 - Corpus-wide educational validation, independent QC, and complete knowledge integration are not evidenced.
 
-Human Authority review is required for acceptance of this report and for any later authorization to begin the next bounded activity.
+Human Authority acceptance of this report is recorded in the document header. Any later bounded activity still requires separate authorization.
 
 ## 10. Final Audit Determination
 
@@ -205,10 +205,10 @@ Human Authority review is required for acceptance of this report and for any lat
 - **Core Content Education:** PARTIAL / NOT VALIDATED AS A COMPLETE CORPUS.
 - **Mentorships:** UNVERIFIED.
 - **Latest Official-Channel Videos:** UNVERIFIED.
-- **This Audit Artifact:** FINAL — AWAITING GITHUB UPLOAD.
+- **This Audit Artifact:** FINAL — ACCEPTED BY HUMAN AUTHORITY; PUBLISHED AND VERIFIED ON MAIN.
 - **Architecture:** C1–C7 and D0–D14 remain FINAL / FROZEN / CLOSED; no D15 is created.
 - **Next Stage:** NOT STARTED.
 
-**Required gate:** GitHub upload → explicit user confirmation → only then determine the next stage.
+**Next-stage boundary:** NOT STARTED. The audit's document-control closure does not authorize educational research, Agent execution, implementation or a new stage.
 
 End of report.
