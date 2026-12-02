@@ -97,4 +97,3 @@ The prototype remains synthetic-only. This review did not access the source URL,
 - ID-15N Runtime Feasibility Results v1.0 — blob `17a3b6741f484285d2c2469874a8ef459e690012`.
 
 No actual A1 or SYN-A1 scenario is claimed. The disposable bare-container smoke check is environment evidence only, not an E1 or CP-02 test.
-
