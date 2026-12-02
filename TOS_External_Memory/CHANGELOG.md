@@ -65,3 +65,11 @@
 - Verified the canonical Registry workbook byte identity and structure: `Registry` sheet, header row 1, and `Record Number` identifier column; did not read Record 57 values.
 - Re-ran prototype compile check and 11/11 synthetic unit tests; these do not establish SYN-A1-01..15 or CP-02.
 - Kept TOS on HOLD for actual A1 and forward-stage work pending target-environment controls and independent review.
+
+
+## v1.7 — Synthetic contract validators and refreshed CP-02 evidence (2026-12-02)
+
+- Extended the synthetic-only E1 prototype with explicit metadata-state, observer-record, criterion-ledger, output/status-separation, and reproducibility validators.
+- Expanded the temporary-fixture component suite to 16 passing tests; these do not constitute the accepted SYN-A1-01..15 run or CP-02 approval.
+- Published PSWC-001 v1.7 and CP-02 Evidence Gap Matrix v1.3.
+- Preserved the hold: exact candidate/environment controls and independent scenario evidence remain unresolved.
