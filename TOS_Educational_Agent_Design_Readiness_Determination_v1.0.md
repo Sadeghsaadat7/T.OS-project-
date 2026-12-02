@@ -164,14 +164,10 @@ Stage 5 will only be considered formally closed after:
 
 Only after that confirmation may the next stage be initiated.
 
-**Document status:** FINAL --- APPROVED BY HUMAN AUTHORITY --- READY FOR
-GITHUB UPLOAD.
-
-**GitHub upload:** PENDING.
-
-**User upload confirmation:** PENDING.
-
-**Stage closure:** PENDING.
+**Document status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN.
+**GitHub publication:** VERIFIED ON MAIN.
+**Stage 5 document-control status:** CLOSED.
+**Readiness result:** CONDITIONALLY READY FOR BOUNDED EDUCATIONAL AGENT DESIGN; this is not execution readiness.
 
 ------------------------------------------------------------------------
 
