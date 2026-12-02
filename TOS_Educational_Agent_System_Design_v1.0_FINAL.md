@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-EWS-ASD-001\
 **Version:** 1.0\
-**Status:** DRAFT --- FOR HUMAN AUTHORITY REVIEW\
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN\
 **Workstream:** Educational Workstream\
 **Stage:** Stage 6 --- Educational Agent System Design\
 **Authority:** Human Authority / System Owner\
@@ -615,11 +615,11 @@ satisfied:
     educational-workstream dimensions.
 9.  Consistency with Stage 5 readiness findings and known source
     limitations is confirmed.
-10. The final document is reviewed and approved by Human Authority.
-11. The approved document is uploaded to the TOS GitHub repository.
-12. Human Authority explicitly confirms the upload.
+10. The final document was reviewed and accepted by Human Authority on 2026-12-02.
+11. The accepted document is published on the canonical TOS GitHub `main` branch.
+12. Human Authority's project-wide acceptance and upload confirmation was received on 2026-12-02.
 
-Until the final three conditions are met, Stage 6 remains open.
+Stage 6 document control is CLOSED. This is acceptance of the architecture-level design only; it does not establish educational source coverage, implementation, prompt validation, or operational readiness.
 
 ## 16. Out of Scope for the Next Stage Decision
 
@@ -647,6 +647,10 @@ controls, and retained Human Authority.
 No additional Agent is currently justified. No architectural change to
 frozen TOS components is proposed.
 
-**Stage 6 status:** DRAFT --- FOR HUMAN AUTHORITY REVIEW\
-**Finalization condition:** Human Authority review and approval,
-followed by GitHub upload and explicit upload confirmation.
+**Stage 6 status:** DOCUMENT-CONTROL CLOSED — ACCEPTED AND PUBLISHED ON MAIN (2026-12-02)\
+**Finalization condition:** COMPLETE — accepted by Human Authority and published on main (2026-12-02).
+
+
+## Human Authority Acceptance Record — 2026-12-02
+
+The Human Authority accepts this Stage 6 architecture-level design document. Its defined five-Agent responsibilities, handoffs, gates and boundaries are accepted as written. Acceptance does not claim that source coverage is complete, agents are implemented, or the design has passed practical prompt validation. The project remains on HOLD before the next stage.
