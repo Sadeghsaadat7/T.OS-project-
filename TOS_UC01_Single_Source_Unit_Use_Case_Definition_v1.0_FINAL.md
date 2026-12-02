@@ -398,7 +398,7 @@ This document does not authorize:
 - changes to the official Registry or Knowledge Base; or
 - Production Authorization.
 
-**Current definition status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE. 
+**Current definition status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN. 
 **Source candidate:** SU-CAND-01 / Registry Record 57 — PROVISIONAL LEAD ONLY; NOT SELECTED.  
 **A1 assignment / source assessment:** NOT AUTHORIZED.  
 **Provider / model / execution mode:** NOT SELECTED.  
@@ -440,6 +440,6 @@ Any change to the candidate record, scope, operation inventory, execution mode, 
 | v0.1 | 2026-11-30 | Working draft | Initial source-neutral UC-01 definition and Agent operation inventory. |
 | v0.2 | 2026-11-30 | Working draft | Expanded operation-to-criterion mapping, execution-mode alternatives, security preconditions, and A4 independence treatment. |
 | v0.3 | 2026-11-30 | Working draft | Added Source Unit candidate criteria and open-decision register. |
-| v1.0 | 2026-11-30 | Final — Pending Human Authority Acceptance | Completed final review; screened the exact 115-record Registry workbook; identified Record 57 as a provisional lead only; recorded candidate-level evidence/limitations; clarified E1 non-provider boundary, next A1 authorization gate, source references, and non-authorizations. |
+| v1.0 | 2026-11-30 | Final — Accepted by Human Authority (2026-12-02); Published and Verified on Main | Completed final review; screened the exact 115-record Registry workbook; identified Record 57 as a provisional lead only; recorded candidate-level evidence/limitations; clarified E1 non-provider boundary, next A1 authorization gate, source references, and non-authorizations. |
 
 **End of Document — TOS-INTSEC-UC01-DEF-001 v1.0**

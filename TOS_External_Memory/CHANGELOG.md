@@ -36,3 +36,10 @@
 - Added the superseding PSWC-001 v1.2 after bounded educational design/readiness records were accepted.
 - Clarified that these acceptances do not establish source coverage, implementation readiness or general prompt validity.
 - Kept the project on HOLD; CP-02 and ID-15 technical runtime readiness remain open.
+
+
+## v1.3 — Current document-control reconciliation (2026-12-02)
+
+- Added PSWC-001 v1.3 with current pending-artifact classification and readiness hold.
+- Reconciled 18 completed-document acceptance/status records and the remaining DEF-001 metadata mismatch.
+- Classified preserved historical status wording separately from genuine technical/runtime open items.
