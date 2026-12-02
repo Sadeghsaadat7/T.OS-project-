@@ -57,3 +57,11 @@
 - Added the synthetic-only E1 contract-sample prototype and 11 unit tests.
 - Published PSWC-001 v1.5 and CP-02 Evidence Gap Matrix v1.1.
 - Recorded that unit tests do not pass CP-02; WSL/Podman host access remains denied in the managed session.
+
+
+## v1.6 — CP-02 follow-up and workbook structure verification (2026-12-02)
+
+- Published PSWC-001 v1.6 and CP-02 Evidence Gap Matrix v1.2 with the current blocked status and exact evidence limits.
+- Verified the canonical Registry workbook byte identity and structure: `Registry` sheet, header row 1, and `Record Number` identifier column; did not read Record 57 values.
+- Re-ran prototype compile check and 11/11 synthetic unit tests; these do not establish SYN-A1-01..15 or CP-02.
+- Kept TOS on HOLD for actual A1 and forward-stage work pending target-environment controls and independent review.
