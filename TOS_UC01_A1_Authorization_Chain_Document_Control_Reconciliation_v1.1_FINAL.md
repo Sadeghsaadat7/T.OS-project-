@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-ACR-001\
 **Version:** 1.1\
-**Document Status:** FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE\
+**Document Status:** FINAL — PUBLISHED — ACCEPTED BY HUMAN AUTHORITY (2026-12-02)\
 **Workstream:** Integration Security — UC-01 / A1\
 **Supersedes:** ACR-001 v1.0 for current reconciliation determination only\
 **Review Baseline:** GitHub `main`, commit `c78d2c0c7ce8a4bea0e4f968c503d92732c20203`\
@@ -217,10 +217,10 @@ The direct one-time authorization is evidenced, but the canonical v1.0 documents
 
 The remaining controlled document work is:
 
-- obtain formal Human Authority acceptance of the published CAS-001 v1.1 and ACR-001 v1.1;
+- Formal Human Authority acceptance of CAS-001 v1.1 and ACR-001 v1.1 was received on 2026-12-02 and is recorded in the current v1.1 document-control status fields.
 - retain all v1.0 historical artifacts unchanged;
-- verify both published v1.1 files and their commit identity on `main`;
-- update the existing Notion TOS Current Checkpoint in place after GitHub publication and verification.
+- verify both post-acceptance v1.1 files and their commit identity on `main`;
+- update the existing Notion TOS Current Checkpoint in place after post-acceptance GitHub publication and verification.
 
 The current Notion checkpoint still carries the historical ACR-001 v1.0 UNRESOLVED snapshot. Its verification metadata is `unverified`; this must not be described as formal Notion verification.
 
@@ -253,7 +253,7 @@ The candidate and environment findings remain INSUFFICIENT EVIDENCE. CP-02 remai
 |---|---|
 | Document ID | TOS-INTSEC-UC01-A1-ACR-001 |
 | Version | 1.1 |
-| Document Status | FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE |
+| Document Status | FINAL — PUBLISHED — ACCEPTED BY HUMAN AUTHORITY (2026-12-02) |
 | Prior accepted version | ACR-001 v1.0 |
 | Prior version determination | UNRESOLVED — DOCUMENTARY AUTHORIZATION-CHAIN INCONSISTENCY |
 | Current determination | PARTIALLY RECONCILED |
