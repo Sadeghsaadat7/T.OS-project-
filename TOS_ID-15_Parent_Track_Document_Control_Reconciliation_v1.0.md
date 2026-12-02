@@ -5,7 +5,7 @@
 | Document ID | `TOS-ID-15-DCR-001` |
 | Version | `1.0` |
 | Prepared | `2026-11-30` |
-| Status | **FINAL — UPLOADED AND VERIFIED ON MAIN; PENDING HUMAN AUTHORITY ACCEPTANCE** |
+| Status | **FINAL — ACCEPTED BY HUMAN AUTHORITY; UPLOADED AND VERIFIED ON MAIN** |
 | Assessment Track | `ID-15 — Independent Execution Environment Feasibility Assessment` |
 | Decision Authority | TOS Human Authority / System Owner |
 | Recommended Repository Path | `TOS_ID-15_Parent_Track_Document_Control_Reconciliation_v1.0.md` |
@@ -168,7 +168,7 @@ This document-control reconciliation may be marked **CLOSED** only after all of 
 3. The user confirms the upload.
 4. The actual `main` file content and blob SHA are independently re-fetched and verified.
 
-Until explicit Human Authority acceptance is provided, this document's status remains PENDING HUMAN AUTHORITY ACCEPTANCE; upload, user confirmation, and main-branch verification are complete.
+Human Authority acceptance is user-confirmed in the project conversation. This is document-control acceptance only; it does not close the broader technical ID-15 assessment or authorize tests, host changes, or Production activity.
 
 ### 9.2 Broader technical ID-15 assessment
 
@@ -217,7 +217,7 @@ The following repository records support this reconciliation. Blob SHA values id
 | Current source blob SHAs | RECONCILED — listed in Section 4 |
 | Formal acceptance of ID-15M and ID-15N documents | ACCEPTED BY HUMAN AUTHORITY / SYSTEM OWNER — 2026-11-30 |
 | Progress Report v1.1 | HISTORICAL SNAPSHOT — ACCEPTED AND CLOSED; preserved unchanged |
-| Document-control reconciliation represented by this record | PENDING HUMAN AUTHORITY ACCEPTANCE — UPLOADED, USER-CONFIRMED, AND VERIFIED ON MAIN |
+| Document-control reconciliation represented by this record | ACCEPTED BY HUMAN AUTHORITY — UPLOADED, USER-CONFIRMED, AND VERIFIED ON MAIN |
 | Broader technical ID-15 assessment | OPEN |
 | Runtime selection | NOT FINALIZED |
 | Production authorization | NOT GRANTED |

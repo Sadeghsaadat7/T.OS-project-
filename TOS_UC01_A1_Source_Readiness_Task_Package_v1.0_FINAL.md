@@ -3,7 +3,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-PKG-001  
 **Version:** v1.0  
-**Document Status:** FINAL — PENDING HUMAN AUTHORITY ACCEPTANCE  
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY  
 **Date:** 2026-11-30  
 **Authority:** TOS Human Authority / System Owner  
 **Prepared by:** Project Designer / System Architect  
@@ -230,10 +230,10 @@ Do not force an `ELIGIBLE` result to advance the workflow. An `A1` task result i
 | Registry / Knowledge Base modification | NOT AUTHORIZED |
 | Production Authorization | NOT GRANTED |
 
-This package is published in the main repository and is pending Human Authority document acceptance. After acceptance, it may be supplied to an authorized A1 executor together with the complete S10.5 Common Prompt-Control Baseline and A1-specific prompt.
+This package is published on the main repository and accepted by Human Authority. It may be supplied to an authorized A1 executor with the complete S10.5 Common Prompt-Control Baseline and A1-specific prompt; acceptance does not authorize execution beyond the separately approved task scope.
 
 ## 12. Version Record
 
 | Version | Date | Change | Status |
 |---|---|---|---|
-| v1.0 | 2026-11-30 | Initial bounded A1 task authorization and P1/P2/P3/P6 input package for SU-CAND-01 / Registry Record 57. | Final — Published; Pending Human Authority Acceptance |
+| v1.0 | 2026-11-30 | Initial bounded A1 task authorization and P1/P2/P3/P6 input package for SU-CAND-01 / Registry Record 57. | Final — Published; Accepted by Human Authority |
