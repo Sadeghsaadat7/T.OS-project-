@@ -370,3 +370,8 @@ project-controlled GitHub upload.
 ------------------------------------------------------------------------
 
 **End of TOS Stage D1 --- Operational Coordination Architecture**
+
+
+## Current document-control note — 2026-12-02
+
+This D1 architecture document is accepted by Human Authority and verified on main. The concluding “ready for upload” wording records the earlier preparation state. D1 remains an architecture specification; this acceptance does not authorize implementation, testing, or Production.

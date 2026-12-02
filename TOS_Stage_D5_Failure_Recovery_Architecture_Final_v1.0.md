@@ -1,7 +1,7 @@
 # TOS — Trading Operations System
 # Stage D5 — Failure & Recovery Architecture
 
-**Document Status:** FINAL  
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN  
 **Version:** v1.0  
 **Stage:** D5  
 **Architecture Domain:** Failure & Recovery  
@@ -542,7 +542,7 @@ And the primary boundary principle is:
 
 **Stage D5 — Failure & Recovery Architecture**
 
-**FINAL / READY FOR GITHUB UPLOAD**
+**FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN**
 
 This document contains architecture only and intentionally excludes:
 
@@ -552,6 +552,6 @@ This document contains architecture only and intentionally excludes:
 - Claude / Cowork
 - Tool-level execution design
 
-**Approval State:** Ready for GitHub Upload  
+**Approval State:** Accepted by Human Authority (2026-12-02); Published and Verified on Main  
 **Frozen State:** Not yet Frozen  
 **Closure Condition:** User confirms GitHub upload

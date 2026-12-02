@@ -509,7 +509,7 @@ surrounding TOS architecture.
 
 **TOS Stage C4 --- Gate Specifications --- Architecture Final v1.0**
 
-**STATUS: FINAL --- READY FOR GITHUB UPLOAD**
+**STATUS: FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN**
 
 The C4 architecture has completed design, Stress Tests I--III, C1/C2/C3
 reconciliation, boundary review, concurrent/conflicting evaluation

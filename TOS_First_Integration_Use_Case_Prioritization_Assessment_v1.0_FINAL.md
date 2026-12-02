@@ -294,7 +294,7 @@ Any material change to the selected use case, Source Unit scope, operation inven
 | Version | Date | Status | Change |
 |---|---|---|---|
 | v0.1 | 2026-11-30 | Working Assessment | Initial comparison of four integration use-case candidates and first prioritization recommendation. |
-| v1.0 | 2026-11-30 | Final — Pending Human Authority Acceptance | Completed final review; qualified INT-01 as conditional on proving remote-provider necessity; clarified one-Source-Unit scope, existing A1–A5/G1–G4 boundaries, prerequisites, risks, readiness limitations, and non-authorizations. |
+| v1.0 | 2026-11-30 | Final — Accepted by Human Authority (2026-12-02); Published and Verified on Main | Completed final review; qualified INT-01 as conditional on proving remote-provider necessity; clarified one-Source-Unit scope, existing A1–A5/G1–G4 boundaries, prerequisites, risks, readiness limitations, and non-authorizations. |
 
 ---
 

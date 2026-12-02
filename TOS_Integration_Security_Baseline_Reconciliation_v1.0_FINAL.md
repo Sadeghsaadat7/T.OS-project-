@@ -674,6 +674,6 @@ This document does not authorize:
 | Version | Date | Status | Change |
 |---|---|---|---|
 | v0.1 | 2026-11-30 | Working Paper | Initial source reconciliation and first-pass INT-SEC mapping. |
-| v1.0 | 2026-11-30 | Final — Pending Human Authority Acceptance | Completed source-baseline reconciliation; defined Integration Profile minimum semantics, authorization intersection, operation impact/approval baseline, INT-SEC-01..14 requirements and design-level acceptance criteria, Network Egress, Secret Boundary, Data Classification, Retention, ownership map, remaining configuration inputs, and explicit non-authorizations. |
+| v1.0 | 2026-11-30 | Final — Accepted by Human Authority (2026-12-02); Published and Verified on Main | Completed source-baseline reconciliation; defined Integration Profile minimum semantics, authorization intersection, operation impact/approval baseline, INT-SEC-01..14 requirements and design-level acceptance criteria, Network Egress, Secret Boundary, Data Classification, Retention, ownership map, remaining configuration inputs, and explicit non-authorizations. |
 
 **End of Document — TOS-INTSEC-BR-001 v1.0**

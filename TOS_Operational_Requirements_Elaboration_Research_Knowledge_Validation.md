@@ -396,7 +396,7 @@ The document:
 ### Required workflow
 
 1. Current workstream finalized.
-2. **GitHub upload — pending user action.**
+2. **GitHub upload — completed and verified on main; accepted by Human Authority (2026-12-02).**
 3. User confirms the upload.
 4. Only after confirmation may the next workstream be considered.
 

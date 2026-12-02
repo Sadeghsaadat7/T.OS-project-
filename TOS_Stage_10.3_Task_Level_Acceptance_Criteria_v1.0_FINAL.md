@@ -540,7 +540,7 @@ No Agent, Quality Gate, or architectural layer is added or changed.
 
 No actual Agent execution or educational corpus acceptance is claimed.
 
-**Document status:** FINAL — READY FOR GITHUB UPLOAD.  
+**Document status:** FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN.  
 **Stage status:** CLOSED — DOCUMENT ACCEPTED, PUBLISHED, AND VERIFIED ON MAIN (2026-12-02).  
 **Next stage:** S10.4 — Canonical Document-Version Consistency, only after S10.3 closure is confirmed.
 

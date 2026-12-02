@@ -268,3 +268,8 @@ This document is submitted for Human Authority review. No GitHub changes have be
 ---
 
 **End of Document — TOS Stage 10.4 — Canonical Document-Version Consistency v1.0**
+
+
+## Current acceptance and publication note — 2026-12-02
+
+This v1.0 document is FINAL — ACCEPTED BY HUMAN AUTHORITY and PUBLISHED AND VERIFIED ON MAIN. The audit tables above are a dated snapshot of their stated audit baseline and retain their historical findings. Later accepted records govern current status. This acceptance closes document control only; it does not authorize S10.5 or practical prompt validation.

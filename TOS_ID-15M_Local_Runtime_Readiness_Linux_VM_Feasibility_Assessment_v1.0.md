@@ -10,7 +10,7 @@
 | Verified GitHub path | `TOS_ID-15M_Local_Runtime_Readiness_Linux_VM_Feasibility_Assessment_v1.0.md` |
 | Scope | Surface Pro X local runtime readiness; Windows Sandbox and Linux ARM64 VM feasibility |
 | Decision authority | TOS Human Authority / System Owner |
-| Stage closure | **NOT CLOSED — parent ID-15 document-control reconciliation remains pending** |
+| Stage closure | **NOT CLOSED — technical ID-15 readiness remains open; parent document-control reconciliation CLOSED** |
 
 ---
 
@@ -264,7 +264,7 @@ If a later proof-of-boot test is approved, it must be limited to one VM and must
 | Runtime selection | **NOT MADE** |
 | Production authorization | **NOT GRANTED** |
 | Document | **FINAL — ACCEPTED BY USER; UPLOADED AND VERIFIED ON MAIN** |
-| Stage closure | **NOT CLOSED — parent ID-15 document-control reconciliation remains pending** |
+| Stage closure | **NOT CLOSED — technical ID-15 readiness remains open; parent document-control reconciliation CLOSED** |
 
 ## 12. References
 
@@ -290,4 +290,4 @@ The technical findings and host-state observations in this assessment remain lim
 
 Acceptance of this document does not establish practical Hyper-V readiness, demonstrate Linux VM execution, select a final TOS runtime, authorize feature activation, installation, VM creation, additional tests or system changes, or grant Production Authorization.
 
-The parent ID-15 document-control reconciliation remains open.
+The parent ID-15 document-control reconciliation was subsequently accepted and closed by DCR-001 v1.0 on main. This assessment's historical technical findings remain unchanged; broader ID-15 technical readiness remains open.

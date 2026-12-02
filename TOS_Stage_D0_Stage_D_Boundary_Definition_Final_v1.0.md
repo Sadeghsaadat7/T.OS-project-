@@ -554,7 +554,7 @@ D0 is successful when it establishes, without ambiguity:
 | Mandatory Clarifications | NONE |
 | C1–C7 Reopen Required | NO |
 
-**D0 Status: FINAL / READY FOR GITHUB UPLOAD**
+**D0 Status: FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN**
 
 **Important:** This document finalizes only the Stage D boundary definition. It does not finalize Stage D Architecture.
 

@@ -624,6 +624,6 @@ No subsequent architectural or Prompt Engineering stage should be treated as act
 
 ## FINAL STATUS
 
-**TOS Stage B Architecture v1.1 is FINAL and READY FOR GITHUB UPLOAD.**
+**TOS Stage B Architecture v1.1 is FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN.**
 
 The next stage is intentionally held until the TOS Engineer confirms that this exact version has been uploaded to the repository.

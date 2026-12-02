@@ -184,7 +184,7 @@ Finalization acceptance checklist — checked against the document content and s
 
 ## 11. Final Determination and Gate
 
-**Current planning result:** A bounded architecture-level plan and requirements baseline is defined in this document. The document has passed the content/scope acceptance checklist for this stage and is **FINAL — READY FOR GITHUB UPLOAD**.
+**Current planning result:** A bounded architecture-level plan and requirements baseline is defined in this document. The document has passed the content/scope acceptance checklist for this stage and is **FINAL — ACCEPTED BY HUMAN AUTHORITY (2026-12-02); PUBLISHED AND VERIFIED ON MAIN**.
 
 **Educational Workstream:** INCOMPLETE / COVERAGE NOT ESTABLISHED.
 
