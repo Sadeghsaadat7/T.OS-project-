@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-INTSEC-UC01-A1-ACR-001  
 **Version:** 1.0  
-**Document Status:** FINAL — PUBLISHED; PENDING HUMAN AUTHORITY ACCEPTANCE  
+**Document Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY  
 **Workstream:** Integration Security / UC-01 / A1  
 **Repository:** `Sadeghsaadat7/T.OS-project-`  
 **Branch:** `main`  
@@ -258,8 +258,23 @@ The downstream states recorded in DER-001 remain unchanged: E1 candidate and env
 | Synthetic E1 test authorization | NOT GRANTED |
 | Actual A1 execution authorization | NOT GRANTED |
 | Production Authorization | NOT GRANTED |
-| Human Authority acceptance of this document | PENDING |
+| Human Authority acceptance of this document | ACCEPTED — 2026-12-02 |
 
 **Change summary:** First final publication of the documentary reconciliation. Consolidates the current repository authorization fields, the accepted RCR-001 reported execution, evidence provenance, document-reported conversation acceptance, unresolved findings ACR-01 through ACR-09, and the decisions reserved for the Human Authority. No source document was modified and no retrospective authorization was created.
+
+## 17. Human Authority Acceptance Record
+
+**Acceptance statement (verbatim):** “I formally accept TOS-INTSEC-UC01-A1-ACR-001, Version 1.0.”
+
+| Field | Value |
+|---|---|
+| Acceptance authority | Human Authority / System Owner |
+| Acceptance date | 2026-12-02 |
+| Acceptance status | ACCEPTED |
+| Accepted document | TOS-INTSEC-UC01-A1-ACR-001 v1.0 |
+| Acceptance scope | Acceptance of this documentary reconciliation and its recorded determination only |
+| Execution authorization effect | NONE |
+
+This acceptance does not resolve the documentary authorization-chain inconsistency, alter RCP-001/CAS-001/RCR-001 historical records, create retrospective authorization, authorize further collection, testing, E1, A1, system changes, or Production activity.
 
 **End of Document — TOS-INTSEC-UC01-A1-ACR-001 v1.0**
