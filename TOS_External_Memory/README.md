@@ -48,19 +48,19 @@ The user remains the engineer, project owner, architect and final monitor. Agent
 
 ## Current Project State — 2026-12-02
 
-For current phase, accepted documents, blockers and the project hold, use [TOS Project Status & Workflow Continuity Report v1.5](TOS_Project_Status_and_Workflow_Continuity_Report_v1.5_FINAL.md) and the existing Notion [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The earlier overview pages below are high-level project memory, not the canonical detailed architecture or current execution status.
+For current phase, accepted documents, blockers and the project hold, use [TOS Project Status & Workflow Continuity Report v1.6](TOS_Project_Status_and_Workflow_Continuity_Report_v1.6_FINAL.md) and the existing Notion [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The earlier overview pages below are high-level project memory, not the canonical detailed architecture or current execution status.
 
 
 ## Current project state — 2026-12-02
 
-For the current HOLD posture and classified prerequisites, use [PSWC-001 v1.2](TOS_Project_Status_and_Workflow_Continuity_Report_v1.5_FINAL.md) and the existing Notion [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The four bounded educational design/readiness records are accepted; source coverage and implementation readiness remain unestablished.
+For the current HOLD posture and classified prerequisites, use [PSWC-001 v1.6](TOS_Project_Status_and_Workflow_Continuity_Report_v1.6_FINAL.md) and the existing Notion [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The four bounded educational design/readiness records are accepted; source coverage and implementation readiness remain unestablished.
 
 
 ## Current project state — 2026-12-02
 
-For the latest project hold, document-control classification and CP-02 evidence gaps, use [PSWC-001 v1.4](TOS_Project_Status_and_Workflow_Continuity_Report_v1.5_FINAL.md), [CP-02 Evidence Gap Matrix v1.1](TOS_UC01_A1_CP02_Evidence_Gap_Matrix_v1.1_FINAL.md), and the existing Notion checkpoint.
+For the latest project hold, document-control classification and CP-02 evidence gaps, use [PSWC-001 v1.6](TOS_Project_Status_and_Workflow_Continuity_Report_v1.6_FINAL.md), [CP-02 Evidence Gap Matrix v1.2](TOS_UC01_A1_CP02_Evidence_Gap_Matrix_v1.2_FINAL.md), and the existing Notion checkpoint.
 
 
 ## Current project state — 2026-12-02
 
-For the current prototype status and remaining CP-02/ID-15 blockers, use [PSWC-001 v1.5](TOS_Project_Status_and_Workflow_Continuity_Report_v1.5_FINAL.md), [CP-02 Evidence Gap Matrix v1.1](../TOS_UC01_A1_CP02_Evidence_Gap_Matrix_v1.1_FINAL.md), and [the synthetic-only prototype](../TOS_E1_Executor_Prototype/README.md). The project remains on HOLD for actual A1 and forward stage work.
+For the current prototype status and remaining CP-02/ID-15 blockers, use [PSWC-001 v1.6](TOS_Project_Status_and_Workflow_Continuity_Report_v1.6_FINAL.md), [CP-02 Evidence Gap Matrix v1.2](../TOS_UC01_A1_CP02_Evidence_Gap_Matrix_v1.2_FINAL.md), and [the synthetic-only prototype](../TOS_E1_Executor_Prototype/README.md). The project remains on HOLD for actual A1 and forward stage work.
