@@ -47,6 +47,13 @@
 
 ## v1.4 — CP-02 documentary evidence gap matrix (2026-12-02)
 
-- Added PSWC-001 v1.4 and the supplemental CP-02 Evidence Gap Matrix v1.0.
+- Added PSWC-001 v1.4 and the supplemental CP-02 Evidence Gap Matrix v1.1.
 - Consolidated the existing DER-001, ROA-001, EIS-001 and ID-15 findings; no new technical evidence or execution is claimed.
 - Confirmed HOLD, CP-02 BLOCKED, and the separate authorization boundary for technical activities.
+
+
+## v1.5 — E1 prototype and session execution findings (2026-12-02)
+
+- Added the synthetic-only E1 contract-sample prototype and 11 unit tests.
+- Published PSWC-001 v1.5 and CP-02 Evidence Gap Matrix v1.1.
+- Recorded that unit tests do not pass CP-02; WSL/Podman host access remains denied in the managed session.
