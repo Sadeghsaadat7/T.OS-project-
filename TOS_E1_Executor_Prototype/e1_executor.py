@@ -283,20 +283,49 @@ def _row_values(row: ET.Element, shared: list[str]) -> dict[str, str]:
     return values
 
 
+def _require_synthetic_identity(manifest: dict[str, Any]) -> dict[str, str]:
+    """Require explicit, fixture-owned identifiers in a reserved synthetic namespace."""
+
+    identity = manifest.get("synthetic_identity")
+    required = {
+        "task_id": "SYN-TASK-",
+        "candidate_reference": "SYN-CAND-",
+        "registry_record": "SYN-REC-",
+    }
+    if not isinstance(identity, dict):
+        raise ExecutorError("explicit synthetic_identity mapping is required")
+    for field, prefix in required.items():
+        value = identity.get(field)
+        if not isinstance(value, str) or not value.startswith(prefix) or len(value) <= len(prefix):
+            raise ExecutorError(f"synthetic_identity.{field} must use the {prefix} namespace")
+    return {field: identity[field] for field in required}
+
+
 def build_synthetic_record(
     manifest: dict[str, Any],
     verified_references: list[dict[str, Any]],
     registry_row: dict[str, str],
 ) -> dict[str, Any]:
-    """Build a synthetic-only sample of the required A1 result contract.
+    """Build an incomplete synthetic sample using only fixture-defined identities."""
 
-    The generated record remains INCOMPLETE and REQUIRES HUMAN DECISION. It
-    makes no source-access, playback, integrity, eligibility, G1 or handoff claim.
-    """
+    control_task = manifest.get("task")
+    if not isinstance(control_task, dict) or control_task.get("task_id") != "TOS-INTSEC-UC01-A1-SR-001":
+        raise ExecutorError("control task reference is missing or incorrect")
+    identity = _require_synthetic_identity(manifest)
+    mapping = manifest.get("registry_workbook")
+    if not isinstance(mapping, dict):
+        raise ExecutorError("registry_workbook mapping is required")
+    record_id_column = mapping.get("record_id_column")
+    if not isinstance(record_id_column, str) or not record_id_column:
+        raise ExecutorError("registry_workbook record_id_column is required")
+    if registry_row.get(record_id_column) != identity["registry_record"]:
+        raise ExecutorError("synthetic Registry row identity does not match synthetic_identity.registry_record")
 
-    task = manifest.get("task")
-    if not isinstance(task, dict) or task.get("task_id") != "TOS-INTSEC-UC01-A1-SR-001":
-        raise ExecutorError("synthetic task identity is missing or incorrect")
+    synthetic_task = {
+        "task_id": identity["task_id"],
+        "version": control_task.get("version"),
+        "scope": control_task.get("scope"),
+    }
     criteria = []
     for criterion_id in (*COM_CRITERIA, *A1_CRITERIA):
         criteria.append({
@@ -309,10 +338,10 @@ def build_synthetic_record(
     return {
         "schema": "tos.uc01.a1.source-inventory-reconciliation/0.1",
         "run_mode": "SYNTHETIC_CONTRACT_SAMPLE",
-        "task": task,
+        "task": synthetic_task,
         "candidate": {
-            "candidate_reference": "SU-CAND-01",
-            "registry_record": "57",
+            "candidate_reference": identity["candidate_reference"],
+            "registry_record": registry_row[record_id_column],
             "registry_metadata": registry_row,
             "operational_source_unit_selected": False,
         },
@@ -491,6 +520,16 @@ def validate_synthetic_output(record: Any) -> dict[str, Any]:
         raise ExecutorError("output is missing required fields: " + ", ".join(missing))
     if record["run_mode"] != "SYNTHETIC_CONTRACT_SAMPLE":
         raise ExecutorError("this validator accepts synthetic contract samples only")
+    task = record.get("task")
+    candidate = record.get("candidate")
+    synthetic_ids = (
+        (task.get("task_id") if isinstance(task, dict) else None, "SYN-TASK-"),
+        (candidate.get("candidate_reference") if isinstance(candidate, dict) else None, "SYN-CAND-"),
+        (candidate.get("registry_record") if isinstance(candidate, dict) else None, "SYN-REC-"),
+    )
+    if any(not isinstance(value, str) or not value.startswith(prefix) or len(value) <= len(prefix)
+           for value, prefix in synthetic_ids):
+        raise ExecutorError("synthetic output identities must use the reserved SYN-* namespaces")
     if record["eligibility_disposition"] not in ELIGIBILITY_VALUES:
         raise ExecutorError("eligibility disposition is outside the existing allowed vocabulary")
     if record["eligibility_disposition"] == record["task_acceptance_result"]:
@@ -571,19 +610,20 @@ def execute_synthetic(manifest_path: Path, input_root: Path, output_root: Path) 
         raise ExecutorError("registry_workbook mapping is required")
     workbook_spec = next(item for item in manifest["references"] if item["reference_id"] == "R08")
     workbook_path = _resolved_inside(in_resolved, Path(workbook_spec["path"]))
+    identity = _require_synthetic_identity(manifest)
     row = read_registry_record(
         workbook_path,
         sheet_name=mapping.get("sheet_name", ""),
         header_row=mapping.get("header_row", 0),
         record_id_column=mapping.get("record_id_column", ""),
-        record_id=mapping.get("record_id", "57"),
+        record_id=identity["registry_record"],
     )
     record = build_synthetic_record(manifest, references, row)
     validate_synthetic_output(record)
     record["run"] = {
         "run_id": hashlib.sha256(os.urandom(32)).hexdigest()[:16],
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
-        "executor": "TOS-E1-Prototype/0.2",
+        "executor": "TOS-E1-Prototype/0.3",
         "runtime": f"Python {sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}",
         "limitations": [
             "Application-level network/process guards are not OS-enforced egress controls.",
