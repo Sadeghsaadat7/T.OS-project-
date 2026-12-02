@@ -42,4 +42,9 @@ Agents must not absorb another agent's function merely because they can perform 
 
 ## Architecture Source-of-Truth Note — 2026-12-02
 
-The four-layer diagram above is a high-level orientation, not the complete current architecture specification. The canonical detailed baseline is Stage B and C1–C7 / D0–D14 in the root TOS artifacts; Stage D11 is now accepted, FROZEN / CLOSED. Current project hold and implementation gates are in [PSWC-001 v1.1](TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md) and the current Notion checkpoint. This note does not change the architecture design.
+The four-layer diagram above is a high-level orientation, not the complete current architecture specification. The canonical detailed baseline is Stage B and C1–C7 / D0–D14 in the root TOS artifacts; Stage D11 is now accepted, FROZEN / CLOSED. Current project hold and implementation gates are in [PSWC-001 v1.2](TOS_Project_Status_and_Workflow_Continuity_Report_v1.1_FINAL.md) and the current Notion checkpoint. This note does not change the architecture design.
+
+
+## Current source-of-truth note — 2026-12-02
+
+For current project posture, accepted bounded records, open prerequisites and the next authorized action, use [PSWC-001 v1.2](TOS_Project_Status_and_Workflow_Continuity_Report_v1.2_FINAL.md) and the existing Notion checkpoint. Earlier status wording in this overview is historical context. TOS remains on HOLD; accepted design and assessment documents do not prove an executable implementation or validated product.

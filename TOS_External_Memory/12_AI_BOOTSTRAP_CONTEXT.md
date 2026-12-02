@@ -42,3 +42,8 @@ Use Identity, Role, Mission/Goal, Context, Inputs, Action, Rules, Do/Don't, Sour
 
 ## Key principle
 The objective is not a clever interpretation of ICT. The objective is a traceable reconstruction of what Michael Huddleston actually taught, sufficient to derive the TOS architecture from the knowledge itself.
+
+
+## Current source-of-truth note — 2026-12-02
+
+For current project posture, accepted bounded records, open prerequisites and the next authorized action, use [PSWC-001 v1.2](TOS_Project_Status_and_Workflow_Continuity_Report_v1.2_FINAL.md) and the existing Notion checkpoint. Earlier status wording in this overview is historical context. TOS remains on HOLD; accepted design and assessment documents do not prove an executable implementation or validated product.

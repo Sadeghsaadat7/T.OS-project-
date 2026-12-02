@@ -29,3 +29,10 @@
 - Reconciled the External Memory entry points with current main and the Human Authority project hold.
 - Corrected the root AI guide filename reference.
 - Preserved the original v1.0 package and historical reports.
+
+
+## v1.2 — Full review hold baseline (2026-12-02)
+
+- Added the superseding PSWC-001 v1.2 after bounded educational design/readiness records were accepted.
+- Clarified that these acceptances do not establish source coverage, implementation readiness or general prompt validity.
+- Kept the project on HOLD; CP-02 and ID-15 technical runtime readiness remain open.
