@@ -9,7 +9,7 @@ This is a local implementation prototype for the accepted EIS-001 v0.1 design. I
 - Separate input/output roots, path containment checks, no overwrite, and a synthetic contract output.
 - Application-level Python audit guards for common socket, HTTP-client, and process-launch events.
 - Explicitly incomplete criteria ledger; `REQUIRES HUMAN DECISION` eligibility; no G1 or A2 handoff.
-- Synthetic metadata-state checks, supplied observer-record validation (without URL access), complete criterion-ID ledger checks, output/status-separation validation, and reproducibility canonicalization.
+- Synthetic exact-field reconciliation with preserved conflicts, metadata-state checks, supplied observer-record validation (without URL access), complete criterion-ID ledger checks, output/status-separation validation, and reproducibility canonicalization.
 - CLI exposes synthetic mode only. There is no actual A1 mode.
 
 ## Local verification
@@ -20,7 +20,7 @@ Run with Python 3.13 or later and the standard library only:
 python -m unittest -v test_e1_executor.py
 ```
 
-The 16 unit tests use temporary synthetic Markdown and OOXML workbook inputs. They do not exercise the 15 accepted SYN-A1 scenarios, the actual Registry row, or an approved CP-02 environment. The added validators cover isolated contract behaviors only; they are not an integrated A1 workflow.
+The 17 unit tests use temporary synthetic Markdown and OOXML workbook inputs. They do not exercise the 15 accepted SYN-A1 scenarios, the actual Registry row, or an approved CP-02 environment. The added validators cover isolated contract behaviors only; they are not an integrated A1 workflow.
 
 ## Security and readiness limits
 
