@@ -40,6 +40,13 @@
 
 ## v1.3 — Current document-control reconciliation (2026-12-02)
 
-- Added PSWC-001 v1.3 with current pending-artifact classification and readiness hold.
+- Added PSWC-001 v1.4 with current pending-artifact classification and readiness hold.
 - Reconciled 18 completed-document acceptance/status records and the remaining DEF-001 metadata mismatch.
 - Classified preserved historical status wording separately from genuine technical/runtime open items.
+
+
+## v1.4 — CP-02 documentary evidence gap matrix (2026-12-02)
+
+- Added PSWC-001 v1.4 and the supplemental CP-02 Evidence Gap Matrix v1.0.
+- Consolidated the existing DER-001, ROA-001, EIS-001 and ID-15 findings; no new technical evidence or execution is claimed.
+- Confirmed HOLD, CP-02 BLOCKED, and the separate authorization boundary for technical activities.

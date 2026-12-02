@@ -43,4 +43,9 @@ UC-01/A1/E1: ACR document control is closed; EIS-001 v0.1 is an accepted specifi
 
 ## Current source-of-truth note — 2026-12-02
 
-For current project posture, accepted bounded records, open prerequisites and the next authorized action, use [PSWC-001 v1.3](TOS_Project_Status_and_Workflow_Continuity_Report_v1.3_FINAL.md) and the existing Notion checkpoint. Earlier status wording in this overview is historical context. TOS remains on HOLD; accepted design and assessment documents do not prove an executable implementation or validated product.
+For current project posture, accepted bounded records, open prerequisites and the next authorized action, use [PSWC-001 v1.4](TOS_Project_Status_and_Workflow_Continuity_Report_v1.4_FINAL.md) and the existing Notion checkpoint. Earlier status wording in this overview is historical context. TOS remains on HOLD; accepted design and assessment documents do not prove an executable implementation or validated product.
+
+
+## Current source-of-truth note — 2026-12-02
+
+Current project posture, open prerequisites and the CP-02 evidence-gap determination are recorded in [PSWC-001 v1.4](TOS_Project_Status_and_Workflow_Continuity_Report_v1.4_FINAL.md), the [CP-02 Evidence Gap Matrix v1.0](../TOS_UC01_A1_CP02_Evidence_Gap_Matrix_v1.0_FINAL.md), and the existing Notion checkpoint. This note does not authorize technical execution.

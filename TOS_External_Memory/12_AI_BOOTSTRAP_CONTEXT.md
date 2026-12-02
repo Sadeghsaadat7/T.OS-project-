@@ -10,7 +10,7 @@ Do not jump directly into final trading-agent design. Build an **ICT Knowledge A
 ## Current Project Posture — 2026-12-02
 **HOLD before the next project stage.** Continue the documentary closure review until required unfinished prerequisites are completed or explicitly classified as non-blocking/report-only. Do not treat a design document as an implementation or an unperformed test as PASS.
 
-- Current continuity source: [TOS Project Status & Workflow Continuity Report v1.1](TOS_Project_Status_and_Workflow_Continuity_Report_v1.3_FINAL.md).
+- Current continuity source: [TOS Project Status & Workflow Continuity Report v1.1](TOS_Project_Status_and_Workflow_Continuity_Report_v1.4_FINAL.md).
 - Current detailed backlog: existing [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406).
 - ACR-001 v1.2 closes document control; execution remains operator-attested without independent verification.
 - EIS-001 v0.1 is accepted as a specification; no executable E1 implementation is established.
@@ -46,4 +46,9 @@ The objective is not a clever interpretation of ICT. The objective is a traceabl
 
 ## Current source-of-truth note — 2026-12-02
 
-For current project posture, accepted bounded records, open prerequisites and the next authorized action, use [PSWC-001 v1.3](TOS_Project_Status_and_Workflow_Continuity_Report_v1.3_FINAL.md) and the existing Notion checkpoint. Earlier status wording in this overview is historical context. TOS remains on HOLD; accepted design and assessment documents do not prove an executable implementation or validated product.
+For current project posture, accepted bounded records, open prerequisites and the next authorized action, use [PSWC-001 v1.4](TOS_Project_Status_and_Workflow_Continuity_Report_v1.4_FINAL.md) and the existing Notion checkpoint. Earlier status wording in this overview is historical context. TOS remains on HOLD; accepted design and assessment documents do not prove an executable implementation or validated product.
+
+
+## Current source-of-truth note — 2026-12-02
+
+Current project posture, open prerequisites and the CP-02 evidence-gap determination are recorded in [PSWC-001 v1.4](TOS_Project_Status_and_Workflow_Continuity_Report_v1.4_FINAL.md), the [CP-02 Evidence Gap Matrix v1.0](../TOS_UC01_A1_CP02_Evidence_Gap_Matrix_v1.0_FINAL.md), and the existing Notion checkpoint. This note does not authorize technical execution.
