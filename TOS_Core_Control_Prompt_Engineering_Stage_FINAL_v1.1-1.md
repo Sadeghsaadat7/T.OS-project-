@@ -150,8 +150,8 @@ Current status:
 - Deployment / operational use: **NOT AUTHORIZED BY THIS DOCUMENT**
 
 Required handoff:
-1. User uploads this final file to the GitHub repository.
-2. User explicitly confirms that the upload is complete.
+1. The GitHub publication of this final file is already verified on `main`.
+2. Human Authority explicitly confirms that the upload is complete.
 3. Only after confirmation may the next stage be considered: the bounded seven-case prompt validation described in Section 6.
 
 No next stage is pre-approved by this document.
