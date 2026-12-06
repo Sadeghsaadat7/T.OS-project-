@@ -59,3 +59,38 @@ Use structured XML/JSON/YAML for agent-to-agent transfer and Markdown for human-
 - Were boundaries respected?
 - Were contradictions found?
 - What remains unresolved?
+
+## Collaboration task handoff
+Used when work passes between collaborators (see `07_AGENT_SPECIFICATION.md`). A handoff is self-contained: the receiver must not need a prior chat to act on it.
+
+Compact task handoff:
+```yaml
+project:
+workstream:
+agent_chat_name:          # unique
+artifact:                 # path / document ID / version, as identified
+current_state:            # use the project's existing status terms
+completed_work_and_evidence:
+open_issues_and_blockers:
+allowed_actions:
+prohibited_actions:
+authorization:            # task-scoped: actions, targets, limits
+next_authorized_action:   # exactly one
+```
+
+Extended repository handoff (add only when repository work is involved):
+```yaml
+repository:
+branch:
+commit:                   # baseline and, if different, working commit
+artifact_identity:        # path and blob SHA, before and after
+worktree_or_path:
+review_status:
+```
+
+Rules:
+- Authorization is task-scoped. It does not transfer automatically to a receiving agent and is not inherited through handoff; the receiver acts only on authorization stated in the handoff or given afresh by Human Authority. If none is stated, treat the action as not authorized.
+- If a required source or fact cannot be verified, record `UNVERIFIED` with what was attempted; do not substitute an assumption.
+- State exactly one next authorized action.
+- Stop and report, rather than proceed, on a baseline mismatch, an unavailable source or unclear authorization.
+- GitHub is canonical for versioned artifacts. Notion is the continuity and checkpoint layer; link to repository files and do not duplicate them. Synchronization policy is kept in the Notion Agent Operating Guide, not here.

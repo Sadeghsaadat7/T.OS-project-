@@ -88,3 +88,18 @@ Prompt changes should be driven by observed failures, not random rewriting.
 
 ## 7. Prompt improver
 A prompt-improver agent may improve clarity, ordering and ambiguity while preserving project intent, scope, non-negotiable rules, output contract and source policy. It must not introduce new domain assumptions.
+
+## 8. Collaboration and governance
+Role and authority definitions are canonical in `07_AGENT_SPECIFICATION.md`; this standard does not restate them. Task setup follows `06_MASTER_PROMPT_TEMPLATE.md`; handoffs follow `08_OUTPUT_AND_HANDOFF_SCHEMA.md`.
+
+Prompts, reviews and reports must keep these states distinct. None implies the next.
+- **Recommendation:** an option is proposed.
+- **Approval:** Human Authority decides to adopt a design, proposal or content.
+- **Authorization:** Human Authority permits a defined, task-scoped action (what, target, limits).
+- **Execution:** the action is actually performed.
+- **Verification:** the result is checked against evidence or criteria.
+- **Acceptance:** Human Authority formally accepts the result.
+
+AI recommendations, reviews and verification reports are inputs. They are not Human Authority approval, execution authorization or acceptance, and a prompt must not state or imply that a later state occurred because an earlier one did.
+
+Define acceptance criteria as testable conditions, each with the evidence that will show it is met.
