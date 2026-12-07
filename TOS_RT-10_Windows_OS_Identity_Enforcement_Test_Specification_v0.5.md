@@ -68,7 +68,7 @@ Subject to separate explicit Human Authority authorization for each state-changi
 - RT-12 resource controls.
 - Treating thread impersonation checks as a substitute for RT-11.
 - Network communication, credential extraction, persistence, lateral movement, privilege escalation, or access to personal/TOS data.
-- Changes to Windows password policy, local security policy, group policy, logon rights, service configuration, firmware, or servicing state.
+- Changes to Windows password policy, local security policy, group policy, logon rights, service configuration, system features, firmware, or servicing state.
 - Enabling `SeDebugPrivilege` or any other unapproved privilege.
 - Modifying pre-existing user, system, repository, or project paths.
 - Any operation not explicitly included in the approved execution package and authorization record.
