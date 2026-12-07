@@ -305,7 +305,7 @@ Approval of this specification must not be interpreted as approval of practical 
 
 **Document status:** FINAL — HUMAN AUTHORITY APPROVED  
 **Version:** 1.0  
-**Publication status:** NOT PUBLISHED  
-**GitHub verification of this document:** NOT PERFORMED  
+**Publication status:** PUBLISHED ON MAIN  
+**GitHub verification of this document:** VERIFIED ON MAIN — exact content retrieved and matched after publication  
 **Notion checkpoint update:** NOT PERFORMED  
 **Practical execution:** NOT AUTHORIZED
