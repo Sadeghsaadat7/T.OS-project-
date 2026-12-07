@@ -2,7 +2,7 @@
 
 **Document ID:** `TOS-ID-15-RT10-TS-001`  
 **Version:** 0.5  
-**Status:** HUMAN AUTHORITY APPROVED — PENDING GITHUB PUBLICATION  
+**Status:** FINAL — ACCEPTED BY HUMAN AUTHORITY  
 **Project:** TOS — Trading Operations System  
 **Repository:** `Sadeghsaadat7/T.OS-project-`  
 **Branch:** `main`  
@@ -923,9 +923,9 @@ The final report must state that:
 
 ### 17.1 Current document status
 
-This document is RT-10 v0.5. Human Authority has approved the specification's content for publication, subject to publication and verification in the GitHub repository.
+This document is RT-10 v0.5. It has been published to the canonical GitHub repository, fetched back and verified, and is ACCEPTED BY HUMAN AUTHORITY as the final v0.5 specification.
 
-No RT-10 execution has been authorized or performed by this document.
+This acceptance closes the RT-10 v0.5 document-review and publication stage only. It does not establish technical readiness, resolve the pre-execution gates in §17.2, authorize an RT-10 run, or constitute acceptance of any execution result.
 
 ### 17.2 Pre-execution gates
 
