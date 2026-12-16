@@ -1,7 +1,7 @@
 # 05 — TOS Prompt Engineering Standard
 
 **Document ID:** TOS-EM-05  
-**Version:** External Memory package v1.2  
+**Version:** External Memory package v1.11  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
 **Updated:** 2026-12-16
 
