@@ -74,8 +74,11 @@ VALIDATION:
 OUTPUT FORMAT:
 [Exact structured output contract.]
 
+DOCUMENT CONTROL / DURABLE REGISTRATION:
+Every coherent document version produced in this task must be saved in full immediately to an authorized durable repository. No document may remain only in chat, Writing Blocks, session history, model memory or temporary workspace. Record document ID, exact title, version, lifecycle status, project/workstream, date and direct location. Read back the exact saved version and link it from the relevant Project Registry and Current Checkpoint before review, handoff, closeout or dependent work. If GitHub publication is not authorized, save the complete document in Notion Agent Documents and record GitHub publication as pending. This rule is binding even if DPCS-001 cannot be accessed; see DPCS-001 v1.1 for the detailed procedure.
+
 HANDOFF:
-Specify what downstream agent receives, authoritative fields, unresolved questions, confidence and follow-up.
+Specify what downstream agent receives, authoritative fields, unresolved questions, confidence and follow-up. Every document artifact must include its ID, title, version, status, exact durable location, and readback-verification state.
 
 ESCALATION:
 If evidence is insufficient or sources conflict: do not guess; mark the issue, provide evidence and escalate.
