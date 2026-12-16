@@ -89,3 +89,12 @@
 - Clarified that the latest published CP-02 matrix remains v1.8 and describes the earlier E1 v0.2 / 17-test baseline; it is not a v0.3 test report.
 - Preserved the distinction between the authorized 19 component unit tests and the separately controlled 15 formal SYN-A1 scenarios.
 - No code, branch integration, test execution, host/runtime change, or production activity was performed.
+
+
+## v1.11 — Mandatory document preservation and registration (2026-12-16)
+
+- Added the self-contained rule requiring immediate full durable registration of every coherent document version, including drafts, notes, review copies, rejected versions and unapproved candidates.
+- Added explicit document identity, version, lifecycle, project/workstream, date, direct location, readback verification, Registry/Checkpoint linkage and handoff requirements.
+- Updated the AI entry guide, prompt standard, master prompt template, Agent Specification, output/handoff schema, rules, bootstrap context, External Memory README and machine-readable manifest.
+- Updated the External Memory package manifest version to v1.2 and linked cross-project DPCS-001 v1.1.
+- No frozen architecture, trading logic, tests, runtime controls or technical readiness state was changed.
