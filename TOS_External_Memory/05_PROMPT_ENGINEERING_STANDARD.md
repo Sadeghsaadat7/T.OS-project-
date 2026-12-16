@@ -1,5 +1,11 @@
 # 05 — TOS Prompt Engineering Standard
 
+**Document ID:** TOS-EM-05  
+**Version:** External Memory package v1.2  
+**Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
+**Updated:** 2026-12-16
+
+
 This standard consolidates the seven-page handwritten prompt-engineering notes supplied for the project.
 
 ## 1. Core principles
