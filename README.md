@@ -3,6 +3,10 @@
 ## Purpose
 Portable external memory for the TOS (Trading Operations System) project, designed to let different AI systems reconstruct the project's context, architecture, prompt standards, research methodology and roadmap without relying on one chat history.
 
+## Mandatory document preservation
+
+Every coherent document version produced in TOS must be saved in full immediately to an authorized durable repository. No note, draft, review copy, rejected version or accepted artifact may remain only in chat, Writing Blocks, model memory or a temporary workspace. Each artifact requires a stable ID, title, version, status, project/workstream, date and direct location; verify the exact saved content and link it from Registry and Checkpoint before handoff or dependent work. When GitHub publication is not authorized, preserve the full text in Notion Agent Documents. This rule is binding even if DPCS-001 is inaccessible. Detailed procedure: [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc).
+
 ## Repository map
 - `AI_GUIDE .md` — mandatory entry point and operating guide for AI systems
 - `TOS_External_Memory/` — structured external project memory
