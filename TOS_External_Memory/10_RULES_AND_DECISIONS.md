@@ -15,3 +15,4 @@
 13. **Structured handoffs.** Downstream agents must receive predictable, auditable outputs.
 14. **Version important artifacts.** Prompts, schemas, specifications and architecture decisions need versions.
 15. **Iterate from failures.** Capture failure, classify it, fix the appropriate layer, retest and version.
+16. **Preserve every coherent document version immediately.** Save the full artifact in an authorized durable repository as soon as it exists, regardless of whether it is a note, draft, review copy, rejected version or approved output. No document may remain chat-only or depend on model memory. Assign an ID, title, version, lifecycle status, project/workstream, date and direct location; read back and verify it; link it from Registry and Checkpoint before review or handoff. If GitHub publication is not authorized, preserve the full text in Notion Agent Documents. This rule is binding even when DPCS-001 is inaccessible.
