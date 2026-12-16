@@ -1,4 +1,10 @@
 # TOS — AI GUIDE
+
+**Document ID:** TOS-GOV-AI-GUIDE  
+**Version:** 1.2  
+**Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
+**Updated:** 2026-12-16
+
 ## External AI Entry Point | Version 1.1
 
 > **Purpose:** This file is the entry point for any AI system that receives access to the TOS repository.
