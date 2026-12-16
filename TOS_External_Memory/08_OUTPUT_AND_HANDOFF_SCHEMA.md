@@ -48,6 +48,7 @@ notes:
 3. Evidence supporting the result.
 4. What the next agent is expected to do.
 5. What must not be reinterpreted without evidence.
+6. For every produced document: stable ID, exact title, version, lifecycle status, project/workstream, date, direct durable-repository location, and whether the exact saved content was read back and verified. A handoff is blocked if a coherent document remains chat-only. If GitHub publication is unauthorized, provide the full Notion Agent Documents link and record publication as pending.
 
 ## Machine vs human output
 Use structured XML/JSON/YAML for agent-to-agent transfer and Markdown for human-readable reports. Important artifacts may contain both.
@@ -68,7 +69,10 @@ Compact task handoff:
 project:
 workstream:
 agent_chat_name:          # unique
-artifact:                 # path / document ID / version, as identified
+artifact:                 # stable document ID, exact title, version, lifecycle status
+artifact_location:        # direct Notion/GitHub durable location
+artifact_readback:        # VERIFIED / NOT VERIFIED / BLOCKED
+publication_status:       # PUBLISHED / NOT AUTHORIZED / PENDING / NOT APPLICABLE
 current_state:            # use the project's existing status terms
 completed_work_and_evidence:
 open_issues_and_blockers:
