@@ -1,5 +1,11 @@
 # Changelog
 
+**Document ID:** TOS-EM-CHANGELOG  
+**Version:** 1.11 — current changelog through 2026-12-16  
+**Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
+**Updated:** 2026-12-16
+
+
 ## v1.0 — Initial External Memory Package
 
 - Consolidated TOS project architecture.
