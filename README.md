@@ -1,5 +1,11 @@
 # TOS — External AI Memory / Trading Operations System
 
+**Document ID:** TOS-REPO-README  
+**Version:** 1.1  
+**Lifecycle status:** CURRENT — REPOSITORY ENTRY POINT  
+**Updated:** 2026-12-16
+
+
 ## Purpose
 Portable external memory for the TOS (Trading Operations System) project, designed to let different AI systems reconstruct the project's context, architecture, prompt standards, research methodology and roadmap without relying on one chat history.
 
