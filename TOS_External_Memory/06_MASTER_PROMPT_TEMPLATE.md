@@ -1,5 +1,11 @@
 # 06 — Canonical TOS Master Prompt Template
 
+**Document ID:** TOS-EM-06  
+**Version:** External Memory package v1.2  
+**Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
+**Updated:** 2026-12-16
+
+
 ```text
 SYSTEM ID:
 [TOS-AGENT-NAME-VERSION]
