@@ -1,7 +1,7 @@
 project: TOS
 name: Trading Operations System
 purpose: portable_external_ai_memory
-version: 1.1
+version: 1.2
 current_phase: CONTROLLED_DESIGN_AND_READINESS_HOLD
 project_posture: HOLD_BEFORE_NEXT_FORWARD_STAGE
 human_role: engineer_owner_final_monitor
@@ -9,6 +9,14 @@ canonical_repository: Sadeghsaadat7/T.OS-project-
 canonical_branch: main
 external_memory_refresh_base_commit: d6ed924eedeb9c26b3805ffb3c07ba61c571f153
 current_checkpoint: https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406
+document_control:
+  standard_id: DPCS-001
+  version: 1.1
+  status: CURRENT_HUMAN_AUTHORITY_DIRECTIVE
+  notion_url: https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc
+  minimum_rule: IMMEDIATE_FULL_DURABLE_REGISTRATION_OF_EVERY_COHERENT_DOCUMENT_VERSION
+  chat_only_artifacts: PROHIBITED
+  verification: READBACK_REQUIRED_BEFORE_REVIEW_HANDOFF_OR_DEPENDENT_WORK
 layers:
   - ANALYSIS
   - RISK
