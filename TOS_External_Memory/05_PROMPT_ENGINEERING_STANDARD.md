@@ -92,6 +92,8 @@ A prompt-improver agent may improve clarity, ordering and ambiguity while preser
 ## 8. Collaboration and governance
 Role and authority definitions are canonical in `07_AGENT_SPECIFICATION.md`; this standard does not restate them. Task setup follows `06_MASTER_PROMPT_TEMPLATE.md`; handoffs follow `08_OUTPUT_AND_HANDOFF_SCHEMA.md`.
 
+**Mandatory document preservation:** Every coherent, identifiable document version produced by an agent—including notes, drafts, review copies, rejected versions and unapproved candidates—must be saved in full to an authorized durable repository immediately. No output may remain only in chat, a Writing Block, session history, model memory or temporary workspace. Record its stable ID, title, version, lifecycle status, project/workstream, date and direct location. Read back and verify the exact saved version, then link it from the Project Registry and Current Checkpoint before review, handoff, session closeout or dependent work. If GitHub publication is not authorized, preserve the complete text in Notion Agent Documents and mark GitHub publication pending. This rule applies even if DPCS-001 is inaccessible; its detailed procedure is [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc).
+
 Prompts, reviews and reports must keep these states distinct. None implies the next.
 - **Recommendation:** an option is proposed.
 - **Approval:** Human Authority decides to adopt a design, proposal or content.
