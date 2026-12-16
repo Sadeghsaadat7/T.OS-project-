@@ -1,5 +1,11 @@
 # 10 — TOS Rules and Decisions
 
+**Document ID:** TOS-EM-10  
+**Version:** External Memory package v1.2  
+**Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
+**Updated:** 2026-12-16
+
+
 1. **Human engineer remains in control.** The user is owner, engineer and final monitor.
 2. **Build layer by layer.** Do not prematurely mix analysis, risk, timing and monitoring.
 3. **Analysis comes first.** It is the first major operational layer.
