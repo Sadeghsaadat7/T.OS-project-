@@ -33,6 +33,10 @@ The accepted educational Agent system contains A1–A5. D11 is accepted and froz
 - Actual A1 has not been performed; G1 is not decided; Production is not granted.
 - ID-15 document control is closed; technical runtime readiness remains open.
 
+## Mandatory document preservation and registration
+
+Every coherent document version produced in TOS must be saved in full immediately to an authorized durable repository, including notes, drafts, review copies, rejected versions and unapproved candidates. No document may remain only in chat, Writing Blocks, model memory or temporary workspace. Record its ID, title, version, lifecycle status, project/workstream, date and direct location; read back and verify it; and link it from the Registry and Checkpoint before review, handoff or dependent work. If GitHub publication is not authorized, preserve the complete text in Notion Agent Documents. This requirement is self-contained and applies even when DPCS-001 cannot be accessed. See [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc) for the detailed procedure.
+
 ## Source of truth
 
 For the current project status, branch state, exact blockers and one next authorized action, use the existing [TOS Current Checkpoint in Notion](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The current published continuity baseline is [PSWC-001 v1.9](TOS_Project_Status_and_Workflow_Continuity_Report_v1.9_FINAL.md); acceptance of this revision is not claimed.
