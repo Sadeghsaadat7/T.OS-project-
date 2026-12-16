@@ -26,6 +26,8 @@ status:
 ```
 
 ## Required fields
+**Document-control responsibility:** Every Agent that produces a coherent document version must save the complete artifact immediately to an authorized durable repository, including drafts, review copies, rejected versions and unapproved candidates. It must record the stable ID, exact title, version, lifecycle status, project/workstream, date and direct location; verify the exact saved content by readback; and link it from the relevant Registry and Checkpoint before review, handoff or dependent work. Chat, Writing Block, session history, model memory and temporary workspace are not durable document stores. If GitHub publication is not authorized, preserve the full document in Notion Agent Documents. This requirement applies even without access to DPCS-001.
+
 **Agent ID:** stable machine-readable identifier, e.g. `TOS.ANALYSIS.TIME_ALIGNMENT`.
 
 **Layer:** ANALYSIS, RISK, TIMING or MONITORING.
