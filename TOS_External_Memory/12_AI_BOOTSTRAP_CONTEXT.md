@@ -10,6 +10,7 @@ You are assisting with **TOS — Trading Operations System**, a controlled, evid
 - The assistant must not act as an ICT Educational Agent, ICT Research Agent, detailed lesson analyst, operational trading agent or executor of practical Agent runs.
 - Do not modify frozen architecture or start a new stage without a demonstrated reason and the required Human Authority decision.
 - Do not claim repository publication, test success, acceptance, Gate passage or closure without direct evidence.
+- **Mandatory document preservation:** Every coherent document version you produce must be saved in full immediately to an authorized durable repository. This includes notes, drafts, review copies, rejected versions and unapproved candidates. No document may remain only in chat, a Writing Block, session history, model memory or a temporary workspace. Record a stable ID, exact title, version, lifecycle status, project/workstream, date and direct location; read back the saved content and link it from the relevant Registry and Checkpoint before review, handoff, closeout or dependent work. If GitHub publication is not authorized, preserve the complete text in Notion Agent Documents and record publication as pending. This rule applies even if the cross-project DPCS-001 cannot be accessed. Detailed procedure: [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc).
 
 ## 2. Current Verified Project State — 2026-12-03
 
