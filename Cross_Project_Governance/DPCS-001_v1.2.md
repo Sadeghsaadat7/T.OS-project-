@@ -1,6 +1,6 @@
 **Document ID:** DPCS-001
 **Version:** 1.2
-**Status:** DRAFT — SUCCESSOR PROPOSAL — NOT YET ACCEPTED
+**Status:** ACCEPTED — CURRENT GOVERNING VERSION — HUMAN AUTHORITY DECISION 2026-12-17
 **Date:** 2026-12-17
 **Predecessor:** DPCS-001 v1.1 — [DPCS-001 — Document Production & Registration Control Standard v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc)
 **Related design:** DCRW-001 v0.1 — [DCRW-001 — Document Control & Retrieval Workflow Protocol v0.1](https://app.notion.com/p/4391bbfad5e8813e9e51c934ed3f6aef)
@@ -129,7 +129,7 @@ Preserve all predecessors. Never overwrite or reconstruct an unavailable origina
 
 ## 15. Status and version history
 
-This is a successor draft only. DPCS-001 v1.1 remains current until Human Authority explicitly accepts a successor. GitHub publication, project-local amendments, pilots and tests remain separately controlled.
+DPCS-001 v1.2 was formally accepted by Human Authority on 2026-12-17 as the current governing version. DPCS-001 v1.1 is superseded and retained as historical. G2 remains PARTIAL because the original submitted source payloads are unavailable and exact source-to-Notion equivalence is unproven. This acceptance does not convert G2 to PASS or establish native Notion verification. Project-local amendments, pilots and tests remain separately controlled.
 
 - v1.0 — 2026-12-16: initial directive.
 - v1.1 — 2026-12-16: self-contained project-local rule, producer/receiver duties and immediate full-text Notion preservation.
@@ -139,5 +139,12 @@ This is a successor draft only. DPCS-001 v1.1 remains current until Human Author
 
 - Human Authority explicitly authorized GitHub publication on 2026-12-17.
 - Published to the canonical TOS repository: `Sadeghsaadat7/T.OS-project-`, branch `main`, path `Cross_Project_Governance/DPCS-001_v1.2.md`.
-- Publication does not itself constitute formal acceptance or supersede DPCS-001 v1.1; lifecycle status remains Draft pending the applicable acceptance decision.
+- Publication and formal acceptance are separate events. Human Authority formally accepted DPCS-001 v1.2 on 2026-12-17; it is the current governing version and supersedes DPCS-001 v1.1.
 - The original source payload was unavailable for byte/content equivalence comparison before publication. The complete Notion-registered version was used as the publication source; the earlier G2 source-equivalence limitation remains disclosed.
+
+## Formal acceptance record — 2026-12-17
+
+- Human Authority formally accepted DPCS-001 v1.2 as the current governing version on 2026-12-17.
+- DPCS-001 v1.1 is superseded; its historical record is preserved.
+- Evidence limitation retained: G2 PARTIAL; original submitted source payloads are unavailable, so exact source-to-Notion equivalence remains unproven. GitHub publication/readback evidence does not resolve that limitation. Native Notion verification remains unverified.
+- This update changes lifecycle/publication metadata only. No substantive policy text was changed.
