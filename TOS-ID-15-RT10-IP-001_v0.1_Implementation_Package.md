@@ -188,7 +188,13 @@ v0.4 requires numeric values but does not select them. This package proposes:
 
 Relationship: `0 < 15s < 30s <= 45s`.
 
-These are engineering proposals, not measured host timings or validated thresholds. They must not become binding until Human Authority approval and independent review. All deadlines are measured from the process-instance T0 definition in v0.4 §9; implementation must use a monotonic timing source and must not allow wall-clock adjustments to extend a deadline. No unbounded wait or automatic retry is permitted.
+These are engineering proposals, not measured host timings or validated thresholds. They must not become binding until Human Authority approval and independent review.
+
+**Clock-origin implementation proposal:** retain the actual process creation FILETIME from `GetProcessTimes` as process-instance evidence. For deadline enforcement, sample `QueryPerformanceCounter` immediately before entering `CreateProcessWithLogonW` and call this earlier sample `T0_guard`. Compute absolute monotonic deadlines from `T0_guard` and pass the Payload's non-secret deadline value in its command line. Because `T0_guard` precedes successful process creation, this is deliberately conservative: it cannot extend the permitted interval beyond the v0.4 T0-relative deadline, and a slow launch consumes part of the available budget. The actual process creation FILETIME and the QPC guard sample must both be recorded; do not compare FILETIME directly to QPC ticks or treat wall-clock time as monotonic. This proposal requires API-level and independent review before implementation.
+
+**Unresolved launch-call bound:** `CreateProcessWithLogonW` is a synchronous call. The v0.4 deadlines begin at successful process creation and do not by themselves bound a call that has not returned. No safe cancellation or thread-termination mechanism is selected here. The implementation contract must explicitly disposition a delayed/hung launch call without terminating an arbitrary thread or allowing a late, untracked process creation. Until that failure path is reviewed, launch-call boundedness remains an implementation blocker.
+
+No unbounded wait or automatic retry is permitted.
 
 ## 8. Credential handoff — blocking design decision
 
@@ -294,6 +300,7 @@ A stage does not pass by drafting alone. No stage implies permission for the nex
 | IP-07 | ARM64 build toolchain | Availability/version unknown | No host inspection/install under current scope; define approved build environment |
 | IP-08 | Servicing caveat | ID-15N records .NET rollup InstallPending; current disposition not evidenced in this package | Human Authority disposition before READY, even if C++ removes runtime dependency |
 | IP-09 | Path/effective access | No exact paths or per-account effective-access evidence | Later read-only preflight and post-provisioning checks under separate authorization |
+| IP-10 | Launch-call boundedness / deadline origin | CreateProcessWithLogonW is synchronous; no safe cancellation path selected | Review conservative QPC guard origin and delayed/hung API-call disposition before implementation |
 
 ## 14. Explicit non-claims
 
