@@ -1,6 +1,6 @@
 **Document ID:** TOS-ID-15-RT10-HD-001
 **Version:** 0.4
-**Status:** ACCEPTED — DESIGN BASELINE ONLY — NOT PUBLISHED
+**Status:** ACCEPTED — DESIGN BASELINE ONLY — PUBLISHED
 **Project / Workstream:** TOS — ID-15 / RT-10 / Gate 12
 **Prepared:** 2026-12-17
 **Prepared by:** GPT — Project Designer / System Architect
