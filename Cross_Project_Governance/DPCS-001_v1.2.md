@@ -5,7 +5,7 @@
 **Predecessor:** DPCS-001 v1.1 — [DPCS-001 — Document Production & Registration Control Standard v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc)
 **Related design:** DCRW-001 v0.1 — [DCRW-001 — Document Control & Retrieval Workflow Protocol v0.1](https://app.notion.com/p/4391bbfad5e8813e9e51c934ed3f6aef)
 **Amendment matrix:** DCRW-002 v0.1 — [DCRW-002 — Governance Amendment & Conflict Matrix v0.1](https://app.notion.com/p/4391bbfad5e881398c1dea804b591c92)
-**GitHub publication:** NOT AUTHORIZED. Complete Notion draft only.
+**GitHub publication:** AUTHORIZED AND PUBLISHED — canonical file: [DPCS-001 v1.2](https://github.com/Sadeghsaadat7/T.OS-project-/blob/main/Cross_Project_Governance/DPCS-001_v1.2.md).
 
 ## 1. Mandatory rule
 
