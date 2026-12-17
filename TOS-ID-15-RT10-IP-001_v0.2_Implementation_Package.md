@@ -8,7 +8,7 @@
 **Baseline design:** TOS-ID-15-RT10-HD-001 v0.4  
 **Controlling specifications:** RT-10 v0.5; ID-15N v1.0  
 **Repository:** Sadeghsaadat7/T.OS-project-  
-**Latest main HEAD re-verified:** b5c84fbb051da2d01c34ec889b69ac7e8a8dab83  
+**Latest main HEAD re-verified:** 438103ae1d15f04b1cf829ff6fc6196206634b36  
 **Implementation state:** NO HARNESS SOURCE CODE CREATED  
 **Execution state:** NOT EXECUTED
 **Revision basis:** Claude independent security review received 2026-12-17; findings reconciled in §16
@@ -50,7 +50,7 @@ The following sources were fetched from GitHub `main` for this package:
 
 The `main` HEAD was re-fetched for this revision and is `438103ae1d15f04b1cf829ff6fc6196206634b36`. The commit publishes AOG-001 v0.0.8 as a draft; the Registry continues to identify AOG-001 v0.0.7 as the current governing guide, so v0.0.7 was followed. The three controlling RT-10 source files were re-fetched and their blob SHAs remain unchanged: HD-001 v0.4 `d848b413d77edd178b2abc63c472c5e645329496`, RT-10 v0.5 `a716a8c1764d970512a85f6cdf6557b95a450dd4`, and ID-15N v1.0 `e457ba34a7d556526e495f2534dff6d874860f58`. The v0.1 package branch remains isolated at its previously verified HEAD `259223a03e485f3f7303943435b94943e48bf4d4`; no rebase, merge, or main-branch write was performed. This revision is a documentary successor only and contains no source implementation or RT-10/RT-11 execution evidence.
 
-The Notion Registry's Source URL property and some older checkpoint metadata still point to the prior `749fe225...` baseline, while their latest embedded RT-10 publication entry records `256053597...`. The repository is authoritative for the current branch/head. This package does not silently rewrite those historical metadata fields; the existing Registry and Checkpoint require a bounded document-control correction when this package is registered.
+The Registry, Project Memory, ID-15 Checkpoint, and TOS Current Checkpoint Source URL properties were aligned to the verified `438103ae...` main HEAD during this revision. Historical entries retain the commit identities that applied when those events occurred; they are not rewritten as current state.
 
 ## 4. Recommended implementation technology
 
@@ -317,7 +317,7 @@ A stage does not pass by drafting alone. No stage implies permission for the nex
 | IP-07 | ARM64 build toolchain | Availability/version unknown | No host inspection/install under current scope; define approved build environment |
 | IP-08 | Servicing caveat | ID-15N records .NET rollup InstallPending; current disposition not evidenced in this package | Human Authority disposition before READY, even if C++ removes runtime dependency |
 | IP-09 | Path/effective access | No exact paths or per-account effective-access evidence | Later read-only preflight and post-provisioning checks under separate authorization |
-| IP-10 | Launch-call boundedness / deadline origin | CreateProcessWithLogonW is synchronous; no safe cancellation path selected | Review conservative QPC guard origin and delayed/hung API-call disposition before implementation |
+| IP-10 | Launch-call boundedness / deadline origin | Synchronous call; T0_guard differs from v0.4 T0; late process creation and loader-init hangs remain unresolved | Independent failure-path design and explicit HA disposition; no arbitrary thread termination or automatic retry |
 
 ## 14. Explicit non-claims
 
@@ -401,4 +401,4 @@ Claude's report is not a complete review of the controlling RT-10/ID-15N source 
 8. Microsoft Learn — [Named Pipe Security and Access Rights](https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipe-security-and-access-rights).
 9. Microsoft Learn — [NetUserAdd](https://learn.microsoft.com/en-us/windows/win32/api/lmaccess/nf-lmaccess-netuseradd).
 10. Microsoft Learn — [User Functions](https://learn.microsoft.com/en-us/windows/win32/netmgmt/user-functions).
-11. Microsoft Learn — [GetExitCodeProcess](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getexitcodeprocess).
+11. Microsoft Learn — [GetExitCodeProcess](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getexitcodeprocess).\n12. Claude — Independent Security Review of Credential Handoff and Launch Failure Handling, supplied in the 2026-12-17 review session (read-only; limitations stated in §16).
