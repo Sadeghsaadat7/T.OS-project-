@@ -389,8 +389,6 @@ Claude's report is not a complete review of the controlling RT-10/ID-15N source 
 
 ## References
 
-11. Claude — Independent Security Review of Credential Handoff and Launch Failure Handling, supplied in the 2026-12-17 review session (read-only; limitations stated in §16).
-
 1. Microsoft Learn — [Windows on Arm](https://learn.microsoft.com/windows/arm/).
 2. Microsoft Learn — [Add support for Arm devices to your Windows app](https://learn.microsoft.com/en-us/windows/arm/add-arm-support).
 3. Microsoft Learn — [Configure C++ projects for ARM processors](https://learn.microsoft.com/en-us/cpp/build/configuring-programs-for-arm-processors-visual-cpp).
@@ -401,4 +399,5 @@ Claude's report is not a complete review of the controlling RT-10/ID-15N source 
 8. Microsoft Learn — [Named Pipe Security and Access Rights](https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipe-security-and-access-rights).
 9. Microsoft Learn — [NetUserAdd](https://learn.microsoft.com/en-us/windows/win32/api/lmaccess/nf-lmaccess-netuseradd).
 10. Microsoft Learn — [User Functions](https://learn.microsoft.com/en-us/windows/win32/netmgmt/user-functions).
-11. Microsoft Learn — [GetExitCodeProcess](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getexitcodeprocess).\n12. Claude — Independent Security Review of Credential Handoff and Launch Failure Handling, supplied in the 2026-12-17 review session (read-only; limitations stated in §16).
+11. Microsoft Learn — [GetExitCodeProcess](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getexitcodeprocess).
+12. Claude — Independent Security Review of Credential Handoff and Launch Failure Handling, supplied in the 2026-12-17 review session (read-only; limitations stated in §16).
