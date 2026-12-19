@@ -69,9 +69,9 @@ workstreams:
     component_unit_tests: 19
     test_authorization: GRANTED
     test_execution: RUN_ONCE_ERROR_EXIT_1_INCOMPLETE_CAPTURE
-  # 19 reported; captured transcript has 17 PASS lines + 1 ERROR line; one outcome is unaccounted.
-  retry_authorization: NOT_GRANTED
-  d01_diagnostic_authorization: NOT_GRANTED
+    # 19 reported; captured transcript has 17 PASS lines + 1 ERROR line; one outcome is unaccounted.
+    retry_authorization: NOT_GRANTED
+    d01_diagnostic_authorization: NOT_GRANTED
   id15_runtime_readiness:
     status: OPEN
     document_control: CLOSED
