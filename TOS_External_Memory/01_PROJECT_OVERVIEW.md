@@ -40,7 +40,7 @@ The accepted educational system design defines five bounded Agents:
 
 Orchestration remains a TOS-level control mechanism, not a sixth Agent. Acceptance of this design does not establish complete source coverage, implementation, practical validation or production readiness.
 
-## Current project state — 2026-12-03
+## Historical project state snapshot — 2026-12-03 (superseded by the 2026-12-19 current-state section)
 
 The External Memory entry-point refresh was published to GitHub `main` on 2026-12-03. This overview is a summary, not a pinned commit snapshot; verify the live main HEAD before action.
 
@@ -55,3 +55,12 @@ The External Memory entry-point refresh was published to GitHub `main` on 2026-1
 ## Strategic boundary
 
 Do not add new Agents, Gates, layers or architecture stages without an evidenced need. Do not infer source coverage, implementation readiness or execution permission from accepted design documents. Continue only the next action authorized in the current Notion checkpoint.
+
+## Current project state — 2026-12-19
+
+- Governing baseline: AOG-001 v0.0.8 and DPCS-001 v1.2 are accepted/current. DPCS G2 remains PARTIAL; native Notion verification remains Unverified.
+- E1 v0.3 / CP-02 remains OPEN — BLOCKED — NOT ACCEPTED. The authorized 19-test suite was run once; one Error, exit code 1; captured output is incomplete (17 PASS lines + 1 ERROR line, one outcome unaccounted). No retry or D-01 diagnostic is authorized.
+- S10.6 WP-01 Supplement v1.3 is registered as Draft and awaits Human Authority disposition; WP-02 is NOT STARTED.
+- ID-15 Gate 12 remains BLOCKED — NOT PROVEN; Collector is NOT APPROVED; RT-10/RT-11 are NOT EXECUTED.
+- Core Control Prompt v1.2 is approved/published; embedded validation remains NOT YET TESTED / NOT VALIDATED. Separate seven-test track remains 0/7 established; T1 evidence is pending and T2–T7 have not started.
+- The live source for each workstream's next action is the [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406) and its [ID-15 child checkpoint](https://app.notion.com/p/4291bbfad5e88149868deaf92694fc5d). This summary does not grant execution permission.

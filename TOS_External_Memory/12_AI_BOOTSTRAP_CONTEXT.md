@@ -1,9 +1,9 @@
 # 12 — AI Bootstrap Context
 
 **Document ID:** TOS-EM-12  
-**Version:** External Memory package v1.11  
+**Version:** External Memory package v1.12  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 You are assisting with **TOS — Trading Operations System**, a controlled, evidence-based multi-agent system for organizing financial-market analysis and trading operations. ICT / Michael Huddleston's original teaching is an important knowledge foundation, alongside broader market knowledge.
@@ -16,9 +16,26 @@ You are assisting with **TOS — Trading Operations System**, a controlled, evid
 - The assistant must not act as an ICT Educational Agent, ICT Research Agent, detailed lesson analyst, operational trading agent or executor of practical Agent runs.
 - Do not modify frozen architecture or start a new stage without a demonstrated reason and the required Human Authority decision.
 - Do not claim repository publication, test success, acceptance, Gate passage or closure without direct evidence.
-- **Mandatory document preservation:** Every coherent document version you produce must be saved in full immediately to an authorized durable repository. This includes notes, drafts, review copies, rejected versions and unapproved candidates. No document may remain only in chat, a Writing Block, session history, model memory or a temporary workspace. Record a stable ID, exact title, version, lifecycle status, project/workstream, date and direct location; read back the saved content and link it from the relevant Registry and Checkpoint before review, handoff, closeout or dependent work. If GitHub publication is not authorized, preserve the complete text in Notion Agent Documents and record publication as pending. This rule applies even if the cross-project DPCS-001 cannot be accessed. Detailed procedure: [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc).
+- **Mandatory document preservation:** Every coherent document version you produce must be saved in full immediately to an authorized durable repository. This includes notes, drafts, review copies, rejected versions and unapproved candidates. No document may remain only in chat, a Writing Block, session history, model memory or a temporary workspace. Record a stable ID, exact title, version, lifecycle status, project/workstream, date and direct location; read back the saved content and link it from the relevant Registry and Checkpoint before review, handoff, closeout or dependent work. If GitHub publication is not authorized, preserve the complete text in Notion Agent Documents and record publication as pending. This rule applies even if the cross-project DPCS-001 cannot be accessed. Detailed procedure: [DPCS-001 v1.2 — accepted/current (Notion record)](https://app.notion.com/p/4391bbfad5e88183a51fde63da63bc2f); [canonical GitHub file](https://github.com/Sadeghsaadat7/T.OS-project-/blob/main/Cross_Project_Governance/DPCS-001_v1.2.md).
 
-## 2. Current Verified Project State — 2026-12-03
+## 2. Current Verified Project State — 2026-12-19
+
+**Canonical repository:** `Sadeghsaadat7/T.OS-project-`  
+**Branch:** `main`  
+**Main HEAD at this documentation synchronization:** `21784ea529845705a68022aa4dc73e5dfba59f11` (the new documentation commit will supersede this snapshot after publication; always refetch HEAD).  
+**Current cross-project governance:** AOG-001 v0.0.8 and DPCS-001 v1.2, accepted/current. DPCS G2 remains PARTIAL; native Notion verification remains Unverified.
+
+### Current workstream states
+
+- **E1 v0.3 / CP-02:** OPEN — BLOCKED — NOT ACCEPTED. The authorized 19-test component suite ran once; one Error was reported, exit code 1. The captured transcript has 17 PASS lines and one ERROR line; one individual result remains unaccounted. The cause is not established. No retry and no D-01 diagnostic are authorized. Actual A1 has not been performed; G1 is NOT DECIDED; Production is NOT GRANTED.
+- **S10.6:** WP-01 Supplement v1.3 is durably registered in [Notion Agent Documents](https://app.notion.com/p/43b1bbfad5e881bab06ef9170b1d5c2e), status REVISED DRAFT — NOT ACCEPTED — NOT PUBLISHED. Claude reviewed v1.1 and v1.2 only; v1.3 has not been reviewed. WP-01 disposition awaits Human Authority; WP-02 is NOT STARTED; practical execution is NOT AUTHORIZED.
+- **ID-15:** ID-15N v1.0 and RT-10 v0.5 remain accepted controlling specifications; HD-001 v0.4 is accepted/published as a design baseline only. Gate 12 is BLOCKED — NOT PROVEN; Collector is NOT APPROVED; RT-10/RT-11 are NOT EXECUTED.
+- **Core Control Prompt:** v1.2 is FINAL / Human Authority amendment approved / published and read back. Embedded prompt validation is NOT YET TESTED / NOT VALIDATED. Separate seven-test track is 0/7 established; T1 awaits complete raw evidence; T2–T7 have not started.
+- **No practical execution, retry, test, account/ACL change, host/runtime modification, production activity or architecture stage transition is authorized by this status snapshot.**
+
+Use the live [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406) and [ID-15 child checkpoint](https://app.notion.com/p/4291bbfad5e88149868deaf92694fc5d) for one next authorized action per workstream.
+
+## Historical Project State Snapshot — 2026-12-03 (superseded by current state above)
 
 **Canonical repository:** `Sadeghsaadat7/T.OS-project-`  
 **Default branch:** `main`  

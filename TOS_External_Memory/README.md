@@ -1,9 +1,9 @@
 # TOS — External AI Memory / Trading Operations System
 
 **Document ID:** TOS-EM-README  
-**Version:** External Memory package v1.11  
+**Version:** External Memory package v1.12  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 ## Purpose
@@ -35,17 +35,25 @@ The accepted educational Agent system contains A1–A5. D11 is accepted and froz
 
 ## Current technical blockers
 
-- UC-01 / A1 / E1: CP-02 remains BLOCKED. E1 v0.3 is an unmerged, unaccepted branch candidate. Exactly 19 component unit tests are authorized but NOT RUN; a bounded Claude handoff is prepared and raw reproducible evidence is pending independent review. Work mode remains unavailable.
+- UC-01 / A1 / E1: CP-02 remains BLOCKED. E1 v0.3 is an unmerged, unaccepted branch candidate. The authorized 19-test component suite was run once; one Error was reported with exit code 1. Captured output contains 17 PASS lines and one ERROR line, leaving one outcome unaccounted for. The cause is not established. No retry or D-01 diagnostic is authorized. Work mode remains unavailable.
 - Actual A1 has not been performed; G1 is not decided; Production is not granted.
 - ID-15 document control is closed; technical runtime readiness remains open.
 
 ## Mandatory document preservation and registration
 
-Every coherent document version produced in TOS must be saved in full immediately to an authorized durable repository, including notes, drafts, review copies, rejected versions and unapproved candidates. No document may remain only in chat, Writing Blocks, model memory or temporary workspace. Record its ID, title, version, lifecycle status, project/workstream, date and direct location; read back and verify it; and link it from the Registry and Checkpoint before review, handoff or dependent work. If GitHub publication is not authorized, preserve the complete text in Notion Agent Documents. This requirement is self-contained and applies even when DPCS-001 cannot be accessed. See [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc) for the detailed procedure.
+Every coherent document version produced in TOS must be saved in full immediately to an authorized durable repository, including notes, drafts, review copies, rejected versions and unapproved candidates. No document may remain only in chat, Writing Blocks, model memory or temporary workspace. Record its ID, title, version, lifecycle status, project/workstream, date and direct location; read back and verify it; and link it from the Registry and Checkpoint before review, handoff or dependent work. If GitHub publication is not authorized, preserve the complete text in Notion Agent Documents. This requirement is self-contained and applies even when DPCS-001 cannot be accessed. See [DPCS-001 v1.2 — accepted/current (Notion record)](https://app.notion.com/p/4391bbfad5e88183a51fde63da63bc2f); [canonical GitHub file](https://github.com/Sadeghsaadat7/T.OS-project-/blob/main/Cross_Project_Governance/DPCS-001_v1.2.md) for the detailed procedure.
+
+## Current workstream checkpoints — 2026-12-19
+
+- [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406) is the current cross-workstream status and next-action index.
+- [ID-15 Technical Runtime Readiness Checkpoint](https://app.notion.com/p/4291bbfad5e88149868deaf92694fc5d) carries the separate Gate 12 / RT-10 workstream.
+- S10.6 WP-01 Supplement v1.3 is a registered Draft awaiting Human Authority disposition; WP-02 has not started.
+- Core Control Prompt v1.2 is approved/published, but its embedded validation remains NOT YET TESTED / NOT VALIDATED; the separate seven-test validation track remains 0/7, T1 evidence pending.
+- Historical 2026-12-03 / 2026-12-07 reports remain historical and must not replace these live checkpoints.
 
 ## Source of truth
 
-For the current project status, branch state, exact blockers and one next authorized action, use the existing [TOS Current Checkpoint in Notion](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). The current published continuity baseline is [PSWC-001 v1.9](TOS_Project_Status_and_Workflow_Continuity_Report_v1.9_FINAL.md); acceptance of this revision is not claimed.
+For the current project status, branch state, exact blockers and one next authorized action, use the existing [TOS Current Checkpoint in Notion](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406). PSWC-001 v2.0 is a published historical closeout for the 2026-12-07 reporting cutoff, not the current live checkpoint. Use the current Notion checkpoint above for later decisions and workstream status.
 
 GitHub is canonical for code, versioned specifications, final reports and acceptance records. Notion is the continuity layer for project memory, registry, decisions, checkpoints, blockers and handoffs. The latest user direction and approvals govern authority and scope.
 

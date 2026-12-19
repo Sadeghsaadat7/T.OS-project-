@@ -1,9 +1,9 @@
 # 10 — TOS Rules and Decisions
 
 **Document ID:** TOS-EM-10  
-**Version:** External Memory package v1.11  
+**Version:** External Memory package v1.12  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 1. **Human engineer remains in control.** The user is owner, engineer and final monitor.

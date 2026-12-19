@@ -271,7 +271,7 @@ For every artifact, record or preserve:
 
 The producing Agent is responsible for registering the complete artifact immediately when its first coherent version exists. Before review, RETURN, handoff, session closeout or dependent work, it must read back and verify the exact saved content/version and link it from the relevant Project Registry, Project Memory and Current Checkpoint. A receiving Agent must retrieve and read the registered artifact; it must not rely on a chat transcript or summary as the source document.
 
-If GitHub publication is not authorized or not yet appropriate, preserve the full text in Notion Agent Documents and mark GitHub publication pending/not authorized. GitHub remains canonical for versioned TOS specifications, source files, formal reports, final artifacts and accepted records under the explicit Human Authority authorization rules. This local rule is binding even if DPCS-001 is inaccessible. The detailed procedure is [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc).
+If GitHub publication is not authorized or not yet appropriate, preserve the full text in Notion Agent Documents and mark GitHub publication pending/not authorized. GitHub remains canonical for versioned TOS specifications, source files, formal reports, final artifacts and accepted records under the explicit Human Authority authorization rules. This local rule is binding even if DPCS-001 is inaccessible. The detailed procedure is [DPCS-001 v1.2 — accepted/current (Notion record)](https://app.notion.com/p/4391bbfad5e88183a51fde63da63bc2f); [canonical GitHub file](https://github.com/Sadeghsaadat7/T.OS-project-/blob/main/Cross_Project_Governance/DPCS-001_v1.2.md).
 
 If no authorized durable repository is accessible, stop review/handoff/dependent work and report the unsaved artifact as a blocker. Do not reconstruct a missing original from a summary and claim source fidelity. Draft registration is not approval; review, acceptance, publication and execution remain separate states.
 
@@ -1193,3 +1193,8 @@ CURRENT STAGE → PRODUCE COHERENT DOCUMENT VERSION → REGISTER COMPLETE ARTIFA
 | v1.1 | FINAL — HUMAN AUTHORITY AMENDMENT APPROVED (2026-12-16) | Added §4.12 requiring immediate full durable registration of every coherent Agent artifact, exact metadata, readback verification, Registry/Memory/Checkpoint linkage, Notion fallback where GitHub publication is not authorized, and a stop condition when no authorized repository is available. Preserves A1–A5 responsibilities, criteria, gates, validation and execution boundaries. |
 
 **End of Document — TOS Stage 10.5 — Individual Agent Prompt Engineering v1.1 FINAL**
+
+
+## Cross-project reference synchronization — 2026-12-19
+
+The detailed cross-project document-control reference now points to accepted/current DPCS-001 v1.2. This is a reference-pointer correction only. The TOS document's substantive requirements, original version, Human Authority acceptance scope, publication state and validation/execution boundaries are unchanged.

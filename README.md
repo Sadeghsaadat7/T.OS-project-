@@ -1,9 +1,9 @@
 # TOS — External AI Memory / Trading Operations System
 
 **Document ID:** TOS-REPO-README  
-**Version:** 1.1  
+**Version:** 1.2  
 **Lifecycle status:** CURRENT — REPOSITORY ENTRY POINT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 ## Purpose
@@ -11,7 +11,15 @@ Portable external memory for the TOS (Trading Operations System) project, design
 
 ## Mandatory document preservation
 
-Every coherent document version produced in TOS must be saved in full immediately to an authorized durable repository. No note, draft, review copy, rejected version or accepted artifact may remain only in chat, Writing Blocks, model memory or a temporary workspace. Each artifact requires a stable ID, title, version, status, project/workstream, date and direct location; verify the exact saved content and link it from Registry and Checkpoint before handoff or dependent work. When GitHub publication is not authorized, preserve the full text in Notion Agent Documents. This rule is binding even if DPCS-001 is inaccessible. Detailed procedure: [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc).
+Every coherent document version produced in TOS must be saved in full immediately to an authorized durable repository. No note, draft, review copy, rejected version or accepted artifact may remain only in chat, Writing Blocks, model memory or a temporary workspace. Each artifact requires a stable ID, title, version, status, project/workstream, date and direct location; verify the exact saved content and link it from Registry and Checkpoint before handoff or dependent work. When GitHub publication is not authorized, preserve the full text in Notion Agent Documents. This rule is binding even if DPCS-001 is inaccessible. Detailed procedure: [DPCS-001 v1.2 — accepted/current (Notion record)](https://app.notion.com/p/4391bbfad5e88183a51fde63da63bc2f); [canonical GitHub file](https://github.com/Sadeghsaadat7/T.OS-project-/blob/main/Cross_Project_Governance/DPCS-001_v1.2.md).
+
+## Current workstream control snapshot — 2026-12-19
+
+- E1 v0.3 / CP-02 remains OPEN — BLOCKED — NOT ACCEPTED. The authorized 19-test component suite was run once; one Error was reported, exit code 1, and the captured transcript remains incomplete (17 PASS lines + 1 ERROR line, one result unaccounted). No retry is authorized.
+- S10.6 WP-01 Supplement v1.3 is registered in Notion as Draft and awaits Human Authority disposition; WP-02 has not started.
+- ID-15 Gate 12 remains BLOCKED — NOT PROVEN; Collector is NOT APPROVED; RT-10/RT-11 are NOT EXECUTED.
+- Core Control Prompt v1.2 remains approved/published; embedded validation is NOT YET TESTED / NOT VALIDATED. The separate seven-test track remains 0/7 established; T1 awaits complete raw evidence and T2–T7 have not started.
+- Use the live [TOS Current Checkpoint](https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406) and [ID-15 child checkpoint](https://app.notion.com/p/4291bbfad5e88149868deaf92694fc5d) for exact next actions. This snapshot does not authorize practical execution.
 
 ## Repository map
 - `AI_GUIDE .md` — mandatory entry point and operating guide for AI systems

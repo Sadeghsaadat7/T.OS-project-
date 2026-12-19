@@ -1,9 +1,9 @@
 # 06 — Canonical TOS Master Prompt Template
 
 **Document ID:** TOS-EM-06  
-**Version:** External Memory package v1.11  
+**Version:** External Memory package v1.12  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 ```text
@@ -81,7 +81,7 @@ OUTPUT FORMAT:
 [Exact structured output contract.]
 
 DOCUMENT CONTROL / DURABLE REGISTRATION:
-Every coherent document version produced in this task must be saved in full immediately to an authorized durable repository. No document may remain only in chat, Writing Blocks, session history, model memory or temporary workspace. Record document ID, exact title, version, lifecycle status, project/workstream, date and direct location. Read back the exact saved version and link it from the relevant Project Registry and Current Checkpoint before review, handoff, closeout or dependent work. If GitHub publication is not authorized, save the complete document in Notion Agent Documents and record GitHub publication as pending. This rule is binding even if DPCS-001 cannot be accessed; see DPCS-001 v1.1 for the detailed procedure.
+Every coherent document version produced in this task must be saved in full immediately to an authorized durable repository. No document may remain only in chat, Writing Blocks, session history, model memory or temporary workspace. Record document ID, exact title, version, lifecycle status, project/workstream, date and direct location. Read back the exact saved version and link it from the relevant Project Registry and Current Checkpoint before review, handoff, closeout or dependent work. If GitHub publication is not authorized, save the complete document in Notion Agent Documents and record GitHub publication as pending. This rule is binding even if DPCS-001 cannot be accessed; see DPCS-001 v1.2 for the detailed procedure.
 
 HANDOFF:
 Specify what downstream agent receives, authoritative fields, unresolved questions, confidence and follow-up. Every document artifact must include its ID, title, version, status, exact durable location, and readback-verification state.

@@ -1,9 +1,9 @@
 # TOS — AI GUIDE
 
 **Document ID:** TOS-GOV-AI-GUIDE  
-**Version:** 1.2  
+**Version:** 1.3  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 ## External AI Entry Point | Version 1.1
 
@@ -131,7 +131,7 @@ When designing or modifying agents, also consult:
 
 ### Mandatory document preservation — cross-project and self-contained
 
-Every coherent, identifiable document version produced during TOS work must be saved in full immediately to an authorized durable repository. This applies to outlines, notes, drafts, review copies, rejected versions, unapproved candidates and accepted outputs. No document may remain only in chat, a Writing Block, conversation history, agent session, model memory or temporary workspace. Assign/preserve a stable document ID, exact title, version, lifecycle status, project/workstream, date and direct location. Read back the exact saved version and link it from the TOS Project Registry and Current Checkpoint before review, handoff, session closeout or dependent work. When GitHub publication is not authorized, save the complete text in Notion Agent Documents and record GitHub publication as pending. Stop dependent handoff if no authorized durable repository is available. This rule remains binding even if DPCS-001 cannot be accessed. Detailed procedure: [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc).
+Every coherent, identifiable document version produced during TOS work must be saved in full immediately to an authorized durable repository. This applies to outlines, notes, drafts, review copies, rejected versions, unapproved candidates and accepted outputs. No document may remain only in chat, a Writing Block, conversation history, agent session, model memory or temporary workspace. Assign/preserve a stable document ID, exact title, version, lifecycle status, project/workstream, date and direct location. Read back the exact saved version and link it from the TOS Project Registry and Current Checkpoint before review, handoff, session closeout or dependent work. When GitHub publication is not authorized, save the complete text in Notion Agent Documents and record GitHub publication as pending. Stop dependent handoff if no authorized durable repository is available. This rule remains binding even if DPCS-001 cannot be accessed. Detailed procedure: [DPCS-001 v1.2 — accepted/current (Notion record)](https://app.notion.com/p/4391bbfad5e88183a51fde63da63bc2f); [canonical GitHub file](https://github.com/Sadeghsaadat7/T.OS-project-/blob/main/Cross_Project_Governance/DPCS-001_v1.2.md).
 
 ## 5. Core Project Principle
 
@@ -469,3 +469,8 @@ https://github.com/Sadeghsaadat7/T.OS-project-
 **Version:** 1.2  
 **Status:** ACTIVE  
 **Project:** TOS — Trading Operations System
+
+
+## Cross-project governance pointer sync — 2026-12-19
+
+The current accepted cross-project governance baseline is AOG-001 v0.0.8 and DPCS-001 v1.2. Earlier AOG-001 v0.0.7 and DPCS-001 v1.1 versions are superseded historical records. This update corrects the reference pointer only; it does not alter TOS architecture, permissions, stage status or execution authorization.

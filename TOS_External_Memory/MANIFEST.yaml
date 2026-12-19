@@ -1,12 +1,12 @@
 # Document ID: TOS-EM-MANIFEST
-# Version: External Memory package v1.11
+# Version: External Memory package v1.12
 # Lifecycle status: CURRENT — GOVERNING / REFERENCE ARTIFACT
-# Updated: 2026-12-16
+# Updated: 2026-12-19
 
 project: TOS
 name: Trading Operations System
 purpose: portable_external_ai_memory
-version: 1.11
+version: 1.12
 current_phase: CONTROLLED_DESIGN_AND_READINESS_HOLD
 project_posture: HOLD_BEFORE_NEXT_FORWARD_STAGE
 human_role: engineer_owner_final_monitor
@@ -16,9 +16,11 @@ external_memory_refresh_base_commit: d6ed924eedeb9c26b3805ffb3c07ba61c571f153
 current_checkpoint: https://app.notion.com/p/4291bbfad5e8816ca0bec19060e40406
 document_control:
   standard_id: DPCS-001
-  version: 1.1
-  status: CURRENT_HUMAN_AUTHORITY_DIRECTIVE
-  notion_url: https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc
+  version: 1.2
+  status: ACCEPTED_CURRENT_HUMAN_AUTHORITY_STANDARD
+  notion_url: https://app.notion.com/p/4391bbfad5e88183a51fde63da63bc2f
+  github_path: Cross_Project_Governance/DPCS-001_v1.2.md
+  github_blob: fa8ffe9cd4616402c3dcf33fcf9b1480eda74317
   minimum_rule: IMMEDIATE_FULL_DURABLE_REGISTRATION_OF_EVERY_COHERENT_DOCUMENT_VERSION
   chat_only_artifacts: PROHIBITED
   verification: READBACK_REQUIRED_BEFORE_REVIEW_HANDOFF_OR_DEPENDENT_WORK
@@ -66,10 +68,29 @@ workstreams:
     e1_v0_3_merged: false
     component_unit_tests: 19
     test_authorization: GRANTED
-    test_execution: NOT_RUN_AWAITING_CLAUDE_RAW_EVIDENCE
+    test_execution: RUN_ONCE_ERROR_EXIT_1_INCOMPLETE_CAPTURE
+  # 19 reported; captured transcript has 17 PASS lines + 1 ERROR line; one outcome is unaccounted.
+  retry_authorization: NOT_GRANTED
+  d01_diagnostic_authorization: NOT_GRANTED
   id15_runtime_readiness:
     status: OPEN
     document_control: CLOSED
+    gate_12: BLOCKED_NOT_PROVEN
+    collector: NOT_APPROVED
+    rt10_rt11_execution: NOT_EXECUTED
+  s10_6_wp01:
+    supplement_id: TOS-S10.6-WP01-SUP-001
+    version: 1.3
+    status: DRAFT_AWAITING_HUMAN_AUTHORITY_REVIEW
+    wp02: NOT_STARTED
+    practical_execution: NOT_AUTHORIZED
+  core_control_prompt:
+    version: 1.2
+    document_status: FINAL_ACCEPTED_AND_PUBLISHED
+    embedded_validation: NOT_YET_TESTED_NOT_VALIDATED
+    separate_synthetic_test_track: 0/7_ESTABLISHED
+    t1: WAITING_FOR_COMPLETE_RAW_EVIDENCE
+    t2_t7: NOT_STARTED
 prompt_framework:
   base: GCAO+V
   components:

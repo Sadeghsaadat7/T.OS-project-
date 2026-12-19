@@ -1,9 +1,9 @@
 # Changelog
 
 **Document ID:** TOS-EM-CHANGELOG  
-**Version:** 1.11 — current changelog through 2026-12-16  
+**Version:** 1.12 — current changelog through 2026-12-19  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 ## v1.0 — Initial External Memory Package
@@ -104,3 +104,13 @@
 - Updated the AI entry guide, prompt standard, master prompt template, Agent Specification, output/handoff schema, rules, bootstrap context, External Memory README and machine-readable manifest.
 - Updated the External Memory package manifest version to v1.2 and linked cross-project DPCS-001 v1.1.
 - No frozen architecture, trading logic, tests, runtime controls or technical readiness state was changed.
+
+
+## v1.12 — Portfolio status and governance-pointer synchronization (2026-12-19)
+
+- Replaced current references to superseded DPCS-001 v1.1 with accepted/current DPCS-001 v1.2 and updated the machine-readable manifest's governance version and registration pointer.
+- Updated the external-memory README and bootstrap to distinguish the 2026-12-03 historical snapshot from the live 2026-12-19 workstream status.
+- Reconciled E1 v0.3 status: the authorized 19-test suite ran once with one Error and exit code 1; captured output is incomplete (17 PASS lines + 1 ERROR line, one result unaccounted). No retry or D-01 diagnostic is authorized.
+- Recorded current S10.6 WP-01 v1.3 draft/pending disposition, ID-15 Gate 12 BLOCKED — NOT PROVEN, and Core Control Prompt v1.2 validation still NOT YET TESTED / NOT VALIDATED.
+- Corrected cross-project DPCS references in current TOS entry documents and accepted prompt artifacts. Historical records and older dated reports remain unchanged.
+- Documentation-only synchronization. No code, branch integration, runtime, host configuration, test, practical Agent execution, Gate passage or Production state was changed.

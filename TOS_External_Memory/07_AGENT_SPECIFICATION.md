@@ -1,9 +1,9 @@
 # 07 — TOS Agent Specification Standard
 
 **Document ID:** TOS-EM-07  
-**Version:** External Memory package v1.11  
+**Version:** External Memory package v1.12  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 Before writing a final prompt, define an agent formally.

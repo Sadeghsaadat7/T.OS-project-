@@ -1,9 +1,9 @@
 # 08 — Output, Evidence and Handoff Standard
 
 **Document ID:** TOS-EM-08  
-**Version:** External Memory package v1.11  
+**Version:** External Memory package v1.12  
 **Lifecycle status:** CURRENT — GOVERNING / REFERENCE ARTIFACT  
-**Updated:** 2026-12-16
+**Updated:** 2026-12-19
 
 
 ## Recommended structured result

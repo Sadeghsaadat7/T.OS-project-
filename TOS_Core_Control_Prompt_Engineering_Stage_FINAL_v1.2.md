@@ -91,7 +91,7 @@ Where a structured Agent result is required by the applicable project contract, 
 
 Every coherent, identifiable document version produced in this workstream must be registered in full immediately in an authorized durable repository. The record must identify the stable document ID, exact title, version, lifecycle status, project/workstream, date, author/source session where known, and direct location. Preserve material revisions as traceable versions; never silently overwrite or delete prior states. Before requesting review, handing work to another agent, ending the session or starting dependent work, read back and verify the exact saved version and link it from the relevant Registry and Current Checkpoint. If GitHub publication is not authorized, store the complete artifact in Notion Agent Documents and record GitHub publication as pending. If no authorized durable repository is available, stop dependent handoff and report a blocker. A chat message or summary is not a substitute for the complete source artifact.
 
-The detailed cross-project procedure is [DPCS-001 v1.1](https://app.notion.com/p/4381bbfad5e881dcacd2fe5e437a16bc). This local rule is independently binding if the standard cannot be accessed.
+The detailed cross-project procedure is [DPCS-001 v1.2 — accepted/current (Notion record)](https://app.notion.com/p/4391bbfad5e88183a51fde63da63bc2f); [canonical GitHub file](https://github.com/Sadeghsaadat7/T.OS-project-/blob/main/Cross_Project_Governance/DPCS-001_v1.2.md). This local rule is independently binding if the standard cannot be accessed.
 
 ### Mandatory project handoff
 CURRENT STAGE → PRODUCE COHERENT VERSION → REGISTER FULL ARTIFACT IN NOTION AGENT DOCUMENTS IMMEDIATELY → READ BACK AND VERIFY → UPDATE REGISTRY / MEMORY / CHECKPOINT → GITHUB PUBLICATION WHEN AUTHORIZED → HUMAN ACCEPTANCE / NEXT STAGE ONLY AT ITS SEPARATE GATE.
@@ -172,3 +172,8 @@ No next stage is pre-approved by this document.
 | v1.2 | FINAL — HUMAN AUTHORITY AMENDMENT APPROVED (2026-12-16); core prompt not yet validated | Added self-contained, mandatory immediate full durable registration of every coherent document version; Notion Agent Documents fallback before GitHub publication is authorized; required stable metadata, readback, Registry/Memory/Checkpoint linkage and handoff stop condition. All prior authority, scope, testing, architecture and deployment boundaries remain unchanged. |
 
 **End of document — v1.2 FINAL HUMAN AUTHORITY AMENDMENT; CORE PROMPT NOT YET VALIDATED**
+
+
+## Cross-project reference synchronization — 2026-12-19
+
+The detailed cross-project document-control reference now points to accepted/current DPCS-001 v1.2. This is a reference-pointer correction only. The TOS document's substantive requirements, original version, Human Authority acceptance scope, publication state and validation/execution boundaries are unchanged.
