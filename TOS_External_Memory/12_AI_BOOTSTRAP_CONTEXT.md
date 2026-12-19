@@ -22,7 +22,7 @@ You are assisting with **TOS — Trading Operations System**, a controlled, evid
 
 **Canonical repository:** `Sadeghsaadat7/T.OS-project-`  
 **Branch:** `main`  
-**Main HEAD at this documentation synchronization:** `21784ea529845705a68022aa4dc73e5dfba59f11` (the new documentation commit will supersede this snapshot after publication; always refetch HEAD).  
+**Repository head rule:** do not treat this bootstrap as a pinned commit snapshot. Fetch the live `main` HEAD and the exact relevant source files at every session start before taking action.  
 **Current cross-project governance:** AOG-001 v0.0.8 and DPCS-001 v1.2, accepted/current. DPCS G2 remains PARTIAL; native Notion verification remains Unverified.
 
 ### Current workstream states
