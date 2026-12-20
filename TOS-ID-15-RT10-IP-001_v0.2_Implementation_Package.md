@@ -175,7 +175,7 @@ The v0.4 design requires a watchdog independent of Launcher lifetime. Claude's r
 2. Make the Launcher process the first watchdog supervision target for a hung or failed launch call. This avoids assuming that a standard-user watchdog can open or terminate a process running under a different test account.
 3. Any watchdog action requiring `PROCESS_TERMINATE` against Launcher is a separate privilege-boundary decision and is not authorized by this package. No `TerminateProcess` operation may be implemented or performed unless Human Authority separately approves the exact target, right, trigger, and failure behavior.
 4. If the launch call returns successfully, bind the returned original process handle, PID, and `GetProcessTimes` creation time to the Run record before normal Payload supervision. PID alone is never sufficient.
-5. If the call does not return by its guard deadline, record `LAUNCH_RESULT = INCONCLUSIVE (call not returned)`; do not retry and do not use `TerminateThread`.
+5. If the call does not return by its guard deadline, record `LAUNCH_RESULT = INCONCLUSIVE (call not returned)` as `LAUNCH_UNKNOWN`. Under the Human Authority decision recorded 2026-12-20, this is a terminal, non-recoverable state within the same Run ID: do not retry, perform cleanup, record PASS, or continue that Run ID. Any actual occurrence requires a separate Human Authority disposition. Do not use `TerminateThread`.
 6. A worker-thread + bounded main-thread wait is only a candidate containment structure. Terminating the worker thread is prohibited. Terminating the whole Launcher would not, on current evidence, prove cancellation of any service-side process creation; therefore it is not yet an accepted resolution.
 7. A late-created Payload might not enter its own startup code, or could remain blocked in loader initialization before checking its absolute deadline. This residual case is not proven bounded by a self-exit check.
 8. If the intended Payload process cannot be independently identified and safely supervised after a launch-call timeout, report the residual state and stop. No PID-only discovery, `SeDebugPrivilege`, `DuplicateHandle`, cross-account reopen assumption, or unreviewed launch API is allowed.
@@ -183,6 +183,19 @@ The v0.4 design requires a watchdog independent of Launcher lifetime. Claude's r
 **Current conclusion:** no complete, evidence-supported strategy has yet been established that both bounds the synchronous launch call and accounts for every possible late-created Payload. IP-10 therefore remains BLOCKED. The watchdog model above is a candidate for P1/P2 design work, not a solved design and not implementation permission.
 
 The watchdog's exact start order, ownership, rights, crash behavior, process-instance binding, and recovery target remain open. No recovery termination action is authorized.
+
+### 6.6 Human Authority disposition of `LAUNCH_UNKNOWN` — 2026-12-20
+
+Human Authority accepted **Option B — Conditional Acceptance of `LAUNCH_UNKNOWN` as a terminal INCONCLUSIVE state**, limited to documentary/flow-control classification and subject to these binding conditions:
+
+1. `LAUNCH_UNKNOWN` is terminal and non-recoverable within the same Run ID.
+2. It prohibits retry, cleanup, and PASS.
+3. It does not resolve IP-10 and contributes no evidence toward Gate 12.
+4. Any actual occurrence requires a separate Human Authority disposition.
+
+This classification does not prove that no Payload process exists or may appear later, contain uncontrolled execution, resolve synchronous launch-call boundedness, authorize continuation, or constitute a security-risk acceptance. It is not an IP-10 solution. Gate 12 remains BLOCKED — NOT PROVEN. No retry, cleanup, PASS, implementation, account operation, ACL change, process launch, test, or other technical action is authorized by this disposition.
+
+**Terminology boundary:** This Option B concerns only the classification of `LAUNCH_UNKNOWN`. It does not select or alter any credential-handoff option in §8; the temporary Option C credential-handoff blocker remains separate and unchanged.
 
 ## 7. Proposed deadline values — for Human Authority decision
 
@@ -221,7 +234,7 @@ A custom DACL on the transient pipe appears necessary for a defensible named-pip
 
 **Stop condition:** do not implement or use the named-pipe credential transport under the current authorization. Do not substitute a default-DACL pipe, file, environment variable, command line, or undocumented channel.
 
-**Current working disposition:** Option C is retained temporarily: defer the integrated Provisioner/Launcher credential path while the design is corrected. This is not a permanent rejection of Option A and does not grant an ACL exception. Human Authority has not approved any pipe DACL, principal, access mask, or ACL operation.
+**Current working disposition:** Option C is retained temporarily for the credential-handoff decision only: defer the integrated Provisioner/Launcher credential path while the design is corrected. This is not a permanent rejection of credential-handoff Option A and does not grant an ACL exception. Human Authority has not approved any pipe DACL, principal, access mask, or ACL operation. This credential-handoff Option C is distinct from the separately accepted Option B classification for `LAUNCH_UNKNOWN` in §6.6.
 
 If Option A is later considered, it requires a separate, exact Human Authority decision limited to the new transient pipe object, naming the operation, exact principal(s), individual access rights, lifetime, cleanup, and residual same-user threat boundary. It does not authorize changes to any pre-existing filesystem, Window Station, desktop, or other host ACL.
 
@@ -317,7 +330,7 @@ A stage does not pass by drafting alone. No stage implies permission for the nex
 | IP-07 | ARM64 build toolchain | Availability/version unknown | No host inspection/install under current scope; define approved build environment |
 | IP-08 | Servicing caveat | ID-15N records .NET rollup InstallPending; current disposition not evidenced in this package | Human Authority disposition before READY, even if C++ removes runtime dependency |
 | IP-09 | Path/effective access | No exact paths or per-account effective-access evidence | Later read-only preflight and post-provisioning checks under separate authorization |
-| IP-10 | Launch-call boundedness / deadline origin | Synchronous call; T0_guard differs from v0.4 T0; late process creation and loader-init hangs remain unresolved | Independent failure-path design and explicit HA disposition; no arbitrary thread termination or automatic retry |
+| IP-10 | Launch-call boundedness / deadline origin | Synchronous call; T0_guard differs from v0.4 T0; late process creation and loader-init hangs remain unresolved. `LAUNCH_UNKNOWN` is terminal INCONCLUSIVE under §6.6 but does not solve this blocker | Independent failure-path design and explicit HA disposition; no arbitrary thread termination or automatic retry |
 
 ## 14. Explicit non-claims
 
@@ -345,7 +358,7 @@ This package does not claim:
 | Resource Ledger model | Two-phase intent/outcome distinction clarified; cross-context writer and crash recovery remain open | PENDING |
 | Independent review before source implementation | Required; Claude review received, with limitations and unresolved items in §16 | PENDING |
 
-**Next authorized action:** Human Authority reviews IP-001 v0.2 and decides the next bounded documentary/design action. Until then, do not create Harness source code, perform host operations, change ACLs, execute RT-10/RT-11, or merge this draft to `main`.
+**Next authorized action:** Human Authority reviews this revised IP-001 v0.2 draft and decides its documentary disposition. This revision records the accepted `LAUNCH_UNKNOWN` classification only; it does not accept the implementation package or close IP-10/IP-02/IP-03/IP-05. Until a separate explicit authorization, do not create Harness source code, perform host operations, change ACLs, execute RT-10/RT-11, or merge/publish this draft to `main`.
 
 
 ## 16. Independent security review reconciliation — 2026-12-17
@@ -382,7 +395,7 @@ Claude's report is not a complete review of the controlling RT-10/ID-15N source 
 
 ### 16.4 Current disposition
 
-**Option C — temporary blocker retention** remains the working disposition for credential handoff. This does not permanently reject Option A and does not grant an ACL exception. IP-02, IP-05, IP-10, and the Ledger portion of IP-03 remain blockers. No source implementation, host operation, ACL change, account operation, process launch, test, or RT-10/RT-11 execution is authorized by this revision.
+**Option C — temporary blocker retention** remains the working disposition for credential handoff only. This does not permanently reject credential-handoff Option A and does not grant an ACL exception. It is separate from the Human Authority's Option B classification of `LAUNCH_UNKNOWN` recorded in §6.6. IP-02, IP-05, IP-10, and the Ledger portion of IP-03 remain blockers. No source implementation, host operation, ACL change, account operation, process launch, test, or RT-10/RT-11 execution is authorized by this revision.
 
 
 ---
