@@ -4,14 +4,14 @@
 **Version:** 0.2  
 **Status:** REVISED DRAFT — INDEPENDENT REVIEW RECONCILED — NOT AN IMPLEMENTATION AUTHORIZATION  
 **Project / Workstream:** TOS — ID-15 / RT-10 / Gate 12  
-**Prepared:** 2026-12-17  
+**Prepared:** 2026-12-17; HA decision reconciliation: 2026-12-20  
 **Baseline design:** TOS-ID-15-RT10-HD-001 v0.4  
 **Controlling specifications:** RT-10 v0.5; ID-15N v1.0  
 **Repository:** Sadeghsaadat7/T.OS-project-  
-**Latest main HEAD re-verified:** 438103ae1d15f04b1cf829ff6fc6196206634b36  
+**Latest main HEAD re-verified:** 02f720a672d77f14c49c9f8c6a0793003f8123c6 (2026-12-20)  
 **Implementation state:** NO HARNESS SOURCE CODE CREATED  
 **Execution state:** NOT EXECUTED
-**Revision basis:** Claude independent security review received 2026-12-17; findings reconciled in §16
+**Revision basis:** Claude independent security review received 2026-12-17; findings reconciled in §16; Human Authority `LAUNCH_UNKNOWN` Option B disposition recorded in §6.6 on 2026-12-20
 
 ---
 
