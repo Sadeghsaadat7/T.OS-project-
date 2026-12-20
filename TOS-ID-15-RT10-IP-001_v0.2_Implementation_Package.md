@@ -48,9 +48,9 @@ The following sources were fetched from GitHub `main` for this package:
 | RT-10 Windows OS Identity Enforcement Test Specification | v0.5 | `a716a8c1764d970512a85f6cdf6557b95a450dd4` |
 | ID-15N Minimum Runtime Isolation Test Plan | v1.0 | `e457ba34a7d556526e495f2534dff6d874860f58` |
 
-The `main` HEAD was re-fetched for this revision and is `438103ae1d15f04b1cf829ff6fc6196206634b36`. The commit publishes AOG-001 v0.0.8 as a draft; the Registry continues to identify AOG-001 v0.0.7 as the current governing guide, so v0.0.7 was followed. The three controlling RT-10 source files were re-fetched and their blob SHAs remain unchanged: HD-001 v0.4 `d848b413d77edd178b2abc63c472c5e645329496`, RT-10 v0.5 `a716a8c1764d970512a85f6cdf6557b95a450dd4`, and ID-15N v1.0 `e457ba34a7d556526e495f2534dff6d874860f58`. The v0.1 package branch remains isolated at its previously verified HEAD `259223a03e485f3f7303943435b94943e48bf4d4`; no rebase, merge, or main-branch write was performed. This revision is a documentary successor only and contains no source implementation or RT-10/RT-11 execution evidence.
+At the time of the original package preparation, the repository main HEAD was `438103ae1d15f04b1cf829ff6fc6196206634b36`; the AOG/Registry conflict described in the historical preparation record is superseded. Current reconciliation on 2026-12-20 re-fetched `main` at `02f720a672d77f14c49c9f8c6a0793003f8123c6`. AOG-001 v0.0.8 is the accepted current governing guide (blob `8b024bf078e803e72a5fae6a2a9398801d59d289`); DPCS-001 v1.2 is the accepted current cross-project standard (blob `fa8ffe9cd4616402c3dcf33fcf9b1480eda74317`). The three controlling RT-10 source files were re-fetched from current `main` and their blob SHAs remain: HD-001 v0.4 `d848b413d77edd178b2abc63c472c5e645329496`, RT-10 v0.5 `a716a8c1764d970512a85f6cdf6557b95a450dd4`, and ID-15N v1.0 `e457ba34a7d556526e495f2534dff6d874860f58`. The current IP-001 v0.2 branch HEAD before this P0 decision update was `a7df4ac3c5c78fcef9ab69d672e17e4bc8454eb8`; comparison with `main` is diverged, 11 commits ahead / 8 behind. No rebase, merge, or main-branch write was performed. This package remains documentary only and contains no source implementation or RT-10/RT-11 execution evidence.
 
-The Registry, Project Memory, ID-15 Checkpoint, and TOS Current Checkpoint Source URL properties were aligned to the verified `438103ae...` main HEAD during this revision. Historical entries retain the commit identities that applied when those events occurred; they are not rewritten as current state.
+Historical commit and policy descriptions elsewhere in this document remain time-bound records. They do not override the current source pointers above.
 
 ## 4. Recommended implementation technology
 
@@ -321,10 +321,10 @@ A stage does not pass by drafting alone. No stage implies permission for the nex
 
 | ID | Decision / blocker | Current state | Required owner/action |
 | --- | --- | --- | --- |
-| IP-01 | Language/toolchain | C++20/MSVC ARM64 recommended; not accepted or host-verified | Human Authority disposition |
+| IP-01 | Language/toolchain | C++20/MSVC ARM64 conditionally accepted as an architecture direction only; exact toolchain/SDK versions and host availability remain unverified; no installation or build authorized | Later documentary version pinning and evidence; no host inspection/install under current scope |
 | IP-02 | Credential handoff | Option C temporarily retained; default pipe is unsafe; any pipe has a descriptor; same-user threat and exact DACL remain unresolved | Human Authority decides whether to consider a precisely scoped Option A exception; no ACL action now |
 | IP-03 | Resource Ledger cross-context access and crash window | Pre-launch intent cannot contain future PID/creation time; post-launch append leaves a crash window; shared writer model/path unverified | Define durable two-phase record/recovery model and separately authorize read-only path preflight; no host changes |
-| IP-04 | Deadline values | 15s / 30s / 45s proposed; unmeasured | Human Authority approval plus independent review |
+| IP-04 | Deadline values | Proposed 15s / 30s / 45s values NOT APPROVED; unmeasured and non-binding | Retain as unapproved proposals; any future values require separate evidence and independent review |
 | IP-05 | Watchdog recovery rights / Launcher supervision | Payload-only watchdog cannot supervise a launch call that has not returned; Launcher-target model is only a candidate; exact rights and termination boundary unresolved | P1/P2 review; separate HA authorization for any termination right/action |
 | IP-06 | Account API details | NetUserAdd/NetUserDel candidates; exact flags, group baseline and cleanup semantics open | Freeze against RT-10 and SDK documentation |
 | IP-07 | ARM64 build toolchain | Availability/version unknown | No host inspection/install under current scope; define approved build environment |
@@ -346,22 +346,33 @@ This package does not claim:
 
 ## 15. Human Authority disposition record
 
-**Package status:** ACCEPTED — DOCUMENTARY PACKAGE BASELINE ONLY — Human Authority decision 2026-12-20. Acceptance confirms this version as the current documentary implementation-package baseline; it does not approve each proposal, resolve any open technical decision, establish implementation readiness, or authorize implementation.
+**Package status:** ACCEPTED — DOCUMENTARY PACKAGE BASELINE ONLY — Human Authority decision 2026-12-20. The decisions below are the Human Authority's bounded P0 dispositions recorded on 2026-12-20. They do not establish implementation readiness or authorize source implementation, host activity, or RT-10/RT-11 execution.
 
-| Item | Proposed disposition | Human Authority decision |
+| Item | Proposed disposition | Human Authority decision — 2026-12-20 |
 | --- | --- | --- |
-| C++20 / MSVC / ARM64 | Recommended | PENDING |
-| Component split in §5 | Recommended | PENDING |
-| API contracts in §6 | Candidate for detailed contract | PENDING |
-| D_inspect 15s / D_watchdog 30s / D_payload 45s | Proposed only | PENDING |
-| Credential handoff | Option C temporarily retained as the current working blocker; no permanent option selected | PENDING |
-| Resource Ledger model | Two-phase intent/outcome distinction clarified; cross-context writer and crash recovery remain open | PENDING |
-| Independent review before source implementation | Required; Claude review received, with limitations and unresolved items in §16 | PENDING |
+| C++20 / MSVC / ARM64 | Recommended | **CONDITIONALLY ACCEPTED — ARCHITECTURE DIRECTION ONLY.** This is not approval of exact compiler/SDK versions, host availability, installation, build, or execution. |
+| Component split in §5 | Recommended | **ACCEPTED AT LOGICAL ARCHITECTURE LEVEL.** Provisioner, Launcher/Inspector, Payload, and Watchdog separation is accepted as the design structure; Watchdog mechanism, authority, rights, and failure behavior remain unresolved under IP-05/IP-10. |
+| API contracts in §6 | Candidate for detailed contract | **NOT APPROVED FOR DETAILED CONTRACT FINALIZATION.** It may be considered as P1 documentary work only after the remaining blockers and dependencies are resolved and the next scope is explicitly authorized. |
+| D_inspect 15s / D_watchdog 30s / D_payload 45s | Proposed only | **NOT APPROVED.** Values remain unmeasured proposals and are not binding deadlines. |
+| Credential handoff | Option C temporarily retained as the current working blocker; no permanent option selected | **OPTION C RETAINED AS A BLOCKER.** No credential transport, pipe, DACL, ACL exception, alternative channel, or credential operation is selected or authorized. IP-02 remains OPEN / BLOCKED. |
+| Resource Ledger model | Two-phase intent/outcome distinction clarified; cross-context writer and crash recovery remain open | **CONDITIONALLY ACCEPTED AT CONCEPTUAL MODEL LEVEL ONLY.** Preserve separate pre-operation intent and post-operation outcome records. No implementation or host ledger creation is approved; cross-context writer, durable persistence, and crash recovery remain unresolved under IP-03. |
+| Independent review before source implementation | Required; Claude review received, with limitations and unresolved items in §16 | **ACCEPTED AS A MANDATORY PRE-IMPLEMENTATION GATE.** A complete independent review of the controlling design and unresolved failure/security paths is required before any source implementation authorization. Prior Claude review limitations in §16 remain applicable and must not be represented as full clearance. |
 
-**Acceptance record — 2026-12-20:** Human Authority accepts IP-001 v0.2 as the documentary implementation-package baseline only. The acceptance does not approve the proposed C++20/MSVC/ARM64 toolchain, component/API choices, timeout values, credential-handoff design, Resource Ledger model, or any other PENDING row in the table above. Those decisions remain individually PENDING. IP-02, IP-03, IP-05 and IP-10 remain open blockers; in particular, IP-10 remains BLOCKED and the §6.6 `LAUNCH_UNKNOWN` classification does not resolve it. Credential-handoff Option C remains a separate temporary blocker. Gate 12 remains BLOCKED — NOT PROVEN; Collector NOT APPROVED; RT-10/RT-11 NOT EXECUTED.
+**Decision interpretation and retained blockers — 2026-12-20:**
 
-**One next action — Human Authority:** disposition the remaining P0 decision rows in §15, beginning with the unresolved blocking decisions, before any P1 detailed API-contract work is considered. No implementation, host operation, ACL/account change, process launch, test, RT-10/RT-11 execution, merge, rebase, or publication to `main` is authorized by this documentary acceptance.
+- **IP-01:** C++20/MSVC/ARM64 is accepted only as the architecture direction. Exact toolchain selection, SDK/compiler version pinning, availability and host compatibility remain unverified.
+- **IP-02:** Credential handoff remains BLOCKED under temporary Option C. No named pipe, default/custom DACL, ACL exception, file/environment/registry/other transport, or credential handling is authorized.
+- **IP-03:** The conceptual two-phase Resource Ledger record model is accepted; cross-context access, single-writer/serialization, durable flush, and the post-launch/pre-binding crash window remain unresolved. No host ledger, directory, or evidence file may be created under this decision.
+- **IP-04:** The proposed 15/30/45-second values are not approved and must not be treated as selected deadlines.
+- **IP-05:** The logical component split is accepted, but Watchdog mechanism, process rights, supervision boundary, and recovery behavior remain unresolved. No termination right or action is authorized.
+- **IP-10:** Remains BLOCKED. The terminal `LAUNCH_UNKNOWN` classification in §6.6 is not a bounded-launch solution and provides no Gate 12 evidence.
+- **P1 boundary:** Detailed API-contract work is not approved to begin now. It may be proposed only after the remaining P0 blockers/dependencies have been resolved and a separate bounded scope is authorized.
 
+**Global non-authorization boundary:** These documentary decisions do not authorize source implementation, code changes beyond this bounded document update, build/install, host inspection or modification, ACL/account operations, credential generation/transfer, process launch, tests, cleanup, RT-10/RT-11 execution, Collector approval, Gate 12 passage, branch merge/rebase, or publication to `main`.
+
+**Current gate state:** Gate 12 remains BLOCKED — NOT PROVEN; Collector NOT APPROVED; RT-10/RT-11 NOT EXECUTED.
+
+**One next action — Project Designer / Coordinator:** prepare a bounded dependency-resolution plan for IP-02, IP-03, IP-05 and IP-10, without beginning implementation or P1 API-contract finalization. Any independent Claude review or further technical/documentary scope remains subject to Human Authority authorization.
 
 ## 16. Independent security review reconciliation — 2026-12-17
 
