@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-ID-15-RT10-IP-001  
 **Version:** 0.2  
-**Status:** REVISED DRAFT — INDEPENDENT REVIEW RECONCILED — NOT AN IMPLEMENTATION AUTHORIZATION  
+**Status:** ACCEPTED — DOCUMENTARY PACKAGE BASELINE ONLY — IMPLEMENTATION NOT AUTHORIZED  
 **Project / Workstream:** TOS — ID-15 / RT-10 / Gate 12  
 **Prepared:** 2026-12-17; HA decision reconciliation: 2026-12-20  
 **Baseline design:** TOS-ID-15-RT10-HD-001 v0.4  
@@ -346,7 +346,7 @@ This package does not claim:
 
 ## 15. Human Authority disposition record
 
-**Package status:** REVISED DRAFT — independent review findings reconciled; awaiting Human Authority review.
+**Package status:** ACCEPTED — DOCUMENTARY PACKAGE BASELINE ONLY — Human Authority decision 2026-12-20. Acceptance confirms this version as the current documentary implementation-package baseline; it does not approve each proposal, resolve any open technical decision, establish implementation readiness, or authorize implementation.
 
 | Item | Proposed disposition | Human Authority decision |
 | --- | --- | --- |
@@ -358,7 +358,9 @@ This package does not claim:
 | Resource Ledger model | Two-phase intent/outcome distinction clarified; cross-context writer and crash recovery remain open | PENDING |
 | Independent review before source implementation | Required; Claude review received, with limitations and unresolved items in §16 | PENDING |
 
-**Next authorized action:** Human Authority reviews this revised IP-001 v0.2 draft and decides its documentary disposition. This revision records the accepted `LAUNCH_UNKNOWN` classification only; it does not accept the implementation package or close IP-10/IP-02/IP-03/IP-05. Until a separate explicit authorization, do not create Harness source code, perform host operations, change ACLs, execute RT-10/RT-11, or merge/publish this draft to `main`.
+**Acceptance record — 2026-12-20:** Human Authority accepts IP-001 v0.2 as the documentary implementation-package baseline only. The acceptance does not approve the proposed C++20/MSVC/ARM64 toolchain, component/API choices, timeout values, credential-handoff design, Resource Ledger model, or any other PENDING row in the table above. Those decisions remain individually PENDING. IP-02, IP-03, IP-05 and IP-10 remain open blockers; in particular, IP-10 remains BLOCKED and the §6.6 `LAUNCH_UNKNOWN` classification does not resolve it. Credential-handoff Option C remains a separate temporary blocker. Gate 12 remains BLOCKED — NOT PROVEN; Collector NOT APPROVED; RT-10/RT-11 NOT EXECUTED.
+
+**One next action — Human Authority:** disposition the remaining P0 decision rows in §15, beginning with the unresolved blocking decisions, before any P1 detailed API-contract work is considered. No implementation, host operation, ACL/account change, process launch, test, RT-10/RT-11 execution, merge, rebase, or publication to `main` is authorized by this documentary acceptance.
 
 
 ## 16. Independent security review reconciliation — 2026-12-17
