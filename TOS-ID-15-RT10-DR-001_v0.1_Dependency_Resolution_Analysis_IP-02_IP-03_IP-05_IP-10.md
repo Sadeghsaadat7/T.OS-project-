@@ -5,9 +5,9 @@
 **Project / workstream:** TOS — ID-15 / RT-10 / Gate 12  
 **Status:** DOCUMENTARY ANALYSIS — READY FOR HUMAN AUTHORITY REVIEW; NOT AN ACCEPTANCE OR IMPLEMENTATION BASELINE  
 **Prepared by:** GPT — Project Designer / Coordinator  
-**Canonical repository:** \`Sadeghsaadat7/T.OS-project-\`  
-**Working branch:** \`docs/rt10-job-object-lifecycle-candidate-v0.1\`  
-**Controlling package:** \`TOS-ID-15-RT10-IP-001 v0.2\`, accepted as a documentary package baseline only  
+**Canonical repository:** `Sadeghsaadat7/T.OS-project-`  
+**Working branch:** `docs/rt10-job-object-lifecycle-candidate-v0.1`  
+**Controlling package:** `TOS-ID-15-RT10-IP-001 v0.2`, accepted as a documentary package baseline only  
 **Related records:** D-S1; D-J1; JR-001 v1.0; DJ-001 v0.1
 
 ---
@@ -18,21 +18,21 @@ This analysis carries out the next bounded documentary action recorded in IP-001
 
 It uses the already registered IP-001 v0.2, accepted HD-001 v0.4, accepted RT-10 v0.5, accepted ID-15N v1.0, the complete independent review JR-001 v1.0, and the D-J1 disposition. It does not introduce a new implementation proposal, select an unapproved API contract, or perform new external research.
 
-**Explicit exclusions:** no source/code change; build or installation; host inspection or operation; account or credential operation; ACL/DACL change; pipe or ledger creation; process creation, resumption or termination; test or workload; RT-10/RT-11 execution; RT-12 testing; merge, rebase or publication to \`main\`; or amendment of any controlling document.
+**Explicit exclusions:** no source/code change; build or installation; host inspection or operation; account or credential operation; ACL/DACL change; pipe or ledger creation; process creation, resumption or termination; test or workload; RT-10/RT-11 execution; RT-12 testing; merge, rebase or publication to `main`; or amendment of any controlling document.
 
 ## 2. Verified baseline and authority boundaries
 
 ### 2.1 Repository state
 
-- TOS \`main\` HEAD: \`02f720a672d77f14c49c9f8c6a0793003f8123c6\`.
-- IP-001 v0.2 branch: \`docs/rt10-implementation-package-v0.2\`; comparison with main is **DIVERGED — 12 ahead / 8 behind**. No merge or rebase is proposed.
-- IP-001 v0.2 blob: \`841336f28ddc4c9be71fffe9e78e9c076fae071b\`; branch commit verified: \`e00761c604db0d12f9717e95559cdb82e30de367\`.
-- Lifecycle documentary branch: \`docs/rt10-job-object-lifecycle-candidate-v0.1\`; comparison with main is **AHEAD — 4 / BEHIND 0** before this analysis is added. Its base is the verified main HEAD above.
-- HD-001 v0.4 blob: \`d848b413d77edd178b2abc63c472c5e645329496\`.
-- RT-10 v0.5 blob: \`a716a8c1764d970512a85f6cdf6557b95a450dd4\`.
-- ID-15N v1.0 blob: \`e457ba34a7d556526e495f2534dff6d874860f58\`.
-- JR-001 v1.0 blob: \`9431fba6fa347c24b5415e199dc8dc6e902b8b5a\`.
-- DJ-001 v0.1 blob: \`7df84e9e9eab99759aa7f2260867774209a14971\`.
+- TOS `main` HEAD: `02f720a672d77f14c49c9f8c6a0793003f8123c6`.
+- IP-001 v0.2 branch: `docs/rt10-implementation-package-v0.2`; comparison with main is **DIVERGED — 12 ahead / 8 behind**. No merge or rebase is proposed.
+- IP-001 v0.2 blob: `841336f28ddc4c9be71fffe9e78e9c076fae071b`; branch commit verified: `e00761c604db0d12f9717e95559cdb82e30de367`.
+- Lifecycle documentary branch: `docs/rt10-job-object-lifecycle-candidate-v0.1`; comparison with main is **AHEAD — 4 / BEHIND 0** before this analysis is added. Its base is the verified main HEAD above.
+- HD-001 v0.4 blob: `d848b413d77edd178b2abc63c472c5e645329496`.
+- RT-10 v0.5 blob: `a716a8c1764d970512a85f6cdf6557b95a450dd4`.
+- ID-15N v1.0 blob: `e457ba34a7d556526e495f2534dff6d874860f58`.
+- JR-001 v1.0 blob: `9431fba6fa347c24b5415e199dc8dc6e902b8b5a`.
+- DJ-001 v0.1 blob: `7df84e9e9eab99759aa7f2260867774209a14971`.
 
 ### 2.2 Binding decisions
 
@@ -40,11 +40,11 @@ It uses the already registered IP-001 v0.2, accepted HD-001 v0.4, accepted RT-10
 
 **D-J1:** Alternative A was accepted conditionally as a **Documented Design Candidate only**:
 
-\`CreateProcessWithLogonW + CREATE_SUSPENDED → AssignProcessToJobObject → establish and durably record process binding → ResumeThread\`
+`CreateProcessWithLogonW + CREATE_SUSPENDED → AssignProcessToJobObject → establish and durably record process binding → ResumeThread`
 
-D-J1 did not approve a final architecture, implementation baseline, API contract, termination policy, assignment-failure policy, pre-assignment orphan policy, T0 change, timeout change, \`LAUNCH_UNKNOWN\` change, RT-12 change, or IP-001 amendment.
+D-J1 did not approve a final architecture, implementation baseline, API contract, termination policy, assignment-failure policy, pre-assignment orphan policy, T0 change, timeout change, `LAUNCH_UNKNOWN` change, RT-12 change, or IP-001 amendment.
 
-Alternative B (\`STARTUPINFOEX\` / \`PROC_THREAD_ATTRIBUTE_JOB_LIST\` through CPWLW) remains **NOT ESTABLISHED** and is not a design basis. Alternative C (no Job Object) remains the current baseline for comparison.
+Alternative B (`STARTUPINFOEX` / `PROC_THREAD_ATTRIBUTE_JOB_LIST` through CPWLW) remains **NOT ESTABLISHED** and is not a design basis. Alternative C (no Job Object) remains the current baseline for comparison.
 
 ### 2.3 Current gate state
 
@@ -130,7 +130,7 @@ Alternative A can eliminate the **post-resume / pre-binding** window if resume i
 
 ### 5.3 Job-handle policy is not implicit
 
-The S2/S3/S4 consequences depend materially on Job-handle ownership and whether \`JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE\` is enabled. The flag's documented last-handle behavior does not itself authorize using it.
+The S2/S3/S4 consequences depend materially on Job-handle ownership and whether `JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE` is enabled. The flag's documented last-handle behavior does not itself authorize using it.
 
 Without an approved automatic or explicit termination policy, no safe cleanup or recovery action can be inferred from the fact that a process is assigned to a Job. Conversely, enabling kill-on-close would make ordinary Launcher exit and crash behavior an automatic termination trigger, including after resume; that is a material policy decision, not a neutral resource-management detail.
 
@@ -158,7 +158,7 @@ A Watchdog that receives PID and creation time only after CPWLW returns cannot s
 | Ownership model | Potential benefit | Unresolved / prohibited dependency |
 |---|---|---|
 | Launcher owns an unnamed Job | Avoids a Watchdog needing direct Payload access or a named Job DACL. | Launcher failure/exit behavior depends on a termination policy that HA has not approved. Without kill-on-close, Job association alone is not an established recovery action. |
-| Watchdog owns the Job | Watchdog could retain a control handle independently of Launcher. | Requires a supported handle-transfer/creation model. \`DuplicateHandle\` is excluded from the current baseline; a named Job with a DACL would be an ACL operation and is not authorized. |
+| Watchdog owns the Job | Watchdog could retain a control handle independently of Launcher. | Requires a supported handle-transfer/creation model. `DuplicateHandle` is excluded from the current baseline; a named Job with a DACL would be an ACL operation and is not authorized. |
 | Watchdog remains report-only | Avoids unapproved process-control rights and ACL/handle transfer. | Does not terminate, resume or recover a suspended/active Payload and cannot bound a CPWLW call. |
 
 Alternative A does not by itself select one of these models. D-J6 remains a Human Authority decision. No Watchdog termination right, Job termination right, handle transfer, named Job DACL or process-control action is approved.
@@ -179,11 +179,11 @@ IP-05 remains **OPEN / BLOCKED**. A report-only Watchdog is the only non-control
 
 ### 7.1 What Alternative A changes
 
-If CPWLW returns successfully, \`CREATE_SUSPENDED\` can conditionally keep the primary thread from executing user-mode code until a later ResumeThread call. The process handle then allows post-creation Job assignment. This may reduce the consequences of a late return by keeping the returned Payload suspended until assignment and durable binding are complete.
+If CPWLW returns successfully, `CREATE_SUSPENDED` can conditionally keep the primary thread from executing user-mode code until a later ResumeThread call. The process handle then allows post-creation Job assignment. This may reduce the consequences of a late return by keeping the returned Payload suspended until assignment and durable binding are complete.
 
 ### 7.2 What Alternative A does not change
 
-- If CPWLW has not returned, the Launcher has no returned process handle for \`AssignProcessToJobObject\`.
+- If CPWLW has not returned, the Launcher has no returned process handle for `AssignProcessToJobObject`.
 - A Job cannot be assigned through the post-creation API sequence before the call returns.
 - The pre-assignment S1 orphan window remains if the process was created but the Launcher crashes before assignment.
 - A suspended process may remain dormant indefinitely if the Launcher stalls before resume; the Job does not itself make progress or prove recovery.
@@ -191,7 +191,7 @@ If CPWLW returns successfully, \`CREATE_SUSPENDED\` can conditionally keep the p
 - The worker-thread / bounded-wait candidate does not prove cancellation of service-side process creation.
 - Alternative B's atomic JOB_LIST path through CPWLW remains NOT ESTABLISHED.
 
-Therefore, Alternative A is a partial lifecycle mitigation, not a bounded-call solution. The terminal \`LAUNCH_UNKNOWN\` classification accepted on 2026-12-20 remains terminal and non-recoverable within the same Run ID; no retry, cleanup or PASS is allowed. Whether a late return may be passively recorded is still D-J7 and is not decided here.
+Therefore, Alternative A is a partial lifecycle mitigation, not a bounded-call solution. The terminal `LAUNCH_UNKNOWN` classification accepted on 2026-12-20 remains terminal and non-recoverable within the same Run ID; no retry, cleanup or PASS is allowed. Whether a late return may be passively recorded is still D-J7 and is not decided here.
 
 ### 7.3 T0 and deadline origin
 
@@ -211,14 +211,14 @@ IP-10 cannot be closed by Job Object selection. It requires an independently rev
 3. late-created but unobserved process;
 4. loader-initialization stall before Payload self-exit logic;
 5. Launcher crash and Launcher alive-but-stuck;
-6. the terminal \`LAUNCH_UNKNOWN\` state and any separately approved late-return handling;
+6. the terminal `LAUNCH_UNKNOWN` state and any separately approved late-return handling;
 7. a valid deadline origin and measured/approved values.
 
 No current candidate meets all these conditions. IP-10 remains **BLOCKED**.
 
 ## 8. Cross-blocker dependency graph
 
-\`\`\`text
+```text
 IP-02 Credential handoff
   └─ independent upstream gate for integrated Provisioner → Launcher → CPWLW path
      └─ secondary coupling only if Watchdog/Job design adds handle transfer or a named-Job DACL
@@ -241,7 +241,7 @@ IP-05 Watchdog
 
 D-J5 RT-10 vs RT-12 scope decision
   └─ prerequisite before lifecycle Job use can be placed in an RT-10 controlling sequence
-\`\`\`
+```
 
 The graph shows design dependencies only. It does not imply permission to perform the actions described.
 
@@ -251,12 +251,12 @@ D-J1 is dispositioned. The following independent decisions remain open:
 
 | Decision | Subject | Required disposition before dependent design can be finalized |
 |---|---|---|
-| D-J2 | \`KILL_ON_JOB_CLOSE\`, \`TerminateJobObject\`, \`TerminateProcess\` | Permit, prohibit or defer each separately; state trigger, target, scope and failure behavior. No default assumption. |
+| D-J2 | `KILL_ON_JOB_CLOSE`, `TerminateJobObject`, `TerminateProcess` | Permit, prohibit or defer each separately; state trigger, target, scope and failure behavior. No default assumption. |
 | D-J3 | Assignment failure and pre-assignment orphan | Decide whether the process is left suspended or a separately authorized termination path exists; address the S1 orphan and S2 assignment/binding window. |
 | D-J4 | T0 interpretation | Preserve creation-anchored T0 or explicitly approve a different/dual anchor. No change is presumed. |
 | D-J5 | RT-10 / RT-12 boundary | Decide whether lifecycle-only Job use in RT-10 is permitted given ID-15N sequencing and the broad “Job Object test” non-authorization. No RT-12 resource control or test is implied. |
 | D-J6 | Job ownership | Decide whether Launcher-only unnamed Job remains the candidate or whether any independent Watchdog ownership is even admissible; handle transfer and DACL requirements remain unapproved. |
-| D-J7 | Late return after \`LAUNCH_UNKNOWN\` | Decide whether passive evidence recording is permitted without retry, cleanup, PASS or continuation. No such exception is assumed. |
+| D-J7 | Late return after `LAUNCH_UNKNOWN` | Decide whether passive evidence recording is permitted without retry, cleanup, PASS or continuation. No such exception is assumed. |
 | IP-02 separate HA disposition | Credential handoff | Decide whether to commission a narrowly scoped documentary comparison of credential-channel options or retain Option C. No channel or ACL action is approved by this analysis. |
 
 **Recommended decision order for future documentary planning (not a decision made here):**
@@ -305,20 +305,20 @@ After registration, exact readback and Box auxiliary preservation, stop dependen
 
 ### Canonical TOS sources
 
-- \`TOS-ID-15-RT10-HD-001 v0.4\` — main blob \`d848b413d77edd178b2abc63c472c5e645329496\`.
-- \`TOS-ID-15-RT10-TS-001 v0.5\` (RT-10) — main blob \`a716a8c1764d970512a85f6cdf6557b95a450dd4\`.
-- \`TOS-ID-15N v1.0\` — main blob \`e457ba34a7d556526e495f2534dff6d874860f58\`.
-- \`TOS-ID-15-RT10-IP-001 v0.2\` — branch \`docs/rt10-implementation-package-v0.2\`, commit \`e00761c604db0d12f9717e95559cdb82e30de367\`, blob \`841336f28ddc4c9be71fffe9e78e9c076fae071b\`.
+- `TOS-ID-15-RT10-HD-001 v0.4` — main blob `d848b413d77edd178b2abc63c472c5e645329496`.
+- `TOS-ID-15-RT10-TS-001 v0.5` (RT-10) — main blob `a716a8c1764d970512a85f6cdf6557b95a450dd4`.
+- `TOS-ID-15N v1.0` — main blob `e457ba34a7d556526e495f2534dff6d874860f58`.
+- `TOS-ID-15-RT10-IP-001 v0.2` — branch `docs/rt10-implementation-package-v0.2`, commit `e00761c604db0d12f9717e95559cdb82e30de367`, blob `841336f28ddc4c9be71fffe9e78e9c076fae071b`.
 
 ### Lifecycle review and HA disposition
 
-- \`TOS-ID-15-RT10-JR-001 v1.0\` — branch \`docs/rt10-job-object-lifecycle-candidate-v0.1\`, blob \`9431fba6fa347c24b5415e199dc8dc6e902b8b5a\`.
-- \`TOS-ID-15-RT10-DJ-001 v0.1\` — same branch, blob \`7df84e9e9eab99759aa7f2260867774209a14971\`.
+- `TOS-ID-15-RT10-JR-001 v1.0` — branch `docs/rt10-job-object-lifecycle-candidate-v0.1`, blob `9431fba6fa347c24b5415e199dc8dc6e902b8b5a`.
+- `TOS-ID-15-RT10-DJ-001 v0.1` — same branch, blob `7df84e9e9eab99759aa7f2260867774209a14971`.
 
 ### Governance sources
 
-- AOG-001 v0.0.8 — main blob \`8b024bf078e803e72a5fae6a2a9398801d59d289\`.
-- DPCS-001 v1.2 — main blob \`fa8ffe9cd4616402c3dcf33fcf9b1480eda74317\`.
+- AOG-001 v0.0.8 — main blob `8b024bf078e803e72a5fae6a2a9398801d59d289`.
+- DPCS-001 v1.2 — main blob `fa8ffe9cd4616402c3dcf33fcf9b1480eda74317`.
 
 ### Relevant Microsoft documentation already listed in JR-001
 
