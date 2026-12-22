@@ -3,7 +3,7 @@
 
 **Date:** 2026-12-22  
 **Project / workstream:** TOS — ID-15 / RT-10 / Gate 12  
-**Status:** DOCUMENTARY ANALYSIS — READY FOR HUMAN AUTHORITY REVIEW; NOT AN ACCEPTANCE OR IMPLEMENTATION BASELINE  
+**Status:** REGISTERED — VERIFIED ON GITHUB BRANCH; G3 POINTER INTEGRITY BLOCKED; NOT READY FOR FORMAL REVIEW/HANDOFF  
 **Prepared by:** GPT — Project Designer / Coordinator  
 **Canonical repository:** `Sadeghsaadat7/T.OS-project-`  
 **Working branch:** `docs/rt10-job-object-lifecycle-candidate-v0.1`  
@@ -295,9 +295,9 @@ D-J5 must be resolved before Alternative A can be treated as an RT-10 sequence o
 
 ## 12. One next action and stop condition
 
-**One next action — Human Authority:** review this bounded dependency-resolution analysis and issue only the next specific documentary disposition needed, beginning with D-J5 (RT-10 / RT-12 admissibility). No blanket approval is requested.
+**One next action — Human Authority / governance owner:** resolve the G3 pointer-integrity blocker by updating the existing Notion Registry/Checkpoint in place if permitted by current workspace capacity, or explicitly disposition a narrowly scoped temporary exception under DPCS-001 v1.2. Until G3 is resolved or excepted, this artifact is not READY FOR FORMAL REVIEW/HANDOFF and no dependent work may proceed.
 
-After registration, exact readback and Box auxiliary preservation, stop dependent work until the applicable DPCS pointer-integrity requirement is resolved or explicitly excepted by Human Authority. Notion capacity limitations do not make Box a substitute for the Notion Registry/Checkpoint.
+The Box copy is auxiliary recovery only. Notion capacity limitations do not make Box a substitute for the Notion Registry/Checkpoint.
 
 ---
 
