@@ -2,7 +2,7 @@
 
 **Document ID:** TOS-ID-15-RT10-DJ-001  
 **Version:** 0.1  
-**Status:** REGISTERED DOCUMENTARY DECISION RECORD — D-J1 APPROVED; DESIGN BASELINE NOT APPROVED  
+**Status:** REGISTERED — READBACK VERIFIED ON DOCUMENTATION BRANCH; D-J1 APPROVED; DESIGN BASELINE NOT APPROVED  
 **Date:** 2026-12-22  
 **Project / Workstream:** TOS — ID-15 / RT-10 / Gate 12  
 **Authority:** Human Authority (HA)  
@@ -128,13 +128,22 @@ Repository main HEAD: `02f720a672d77f14c49c9f8c6a0793003f8123c6`.
 ## 9. Document-control state
 
 - G0 — Authority and destination: **PASS** (HA authorized GitHub registration; isolated documentation branch created from verified main).
-- G1 — Complete durable registration: **PENDING** until both files are committed.
-- G2 — Readback/content integrity: **PENDING** until exact GitHub readback comparison.
-- G3 — Registry/Checkpoint pointer integrity: **NOT DONE**; no Notion write was authorized in this action.
-- G4 — Independent receiver retrieval: **NOT APPLICABLE** at registration.
-- G5 — GitHub repository registration: **PENDING** until repository, branch, path, commit and blob are read back. Main publication/merge is not included.
+- G1 — Complete durable registration: **PASS**; both complete files are committed to the documentation branch.
+- G2 — Readback/content integrity: **PASS**; exact GitHub readback matched the supplied reviewer report and the submitted decision-record text byte-for-text at the UTF-8 text level.
+- G3 — Registry/Checkpoint pointer integrity: **NOT DONE / BLOCKED**; no Notion write was authorized in this action.
+- G4 — Independent receiver retrieval: **NOT APPLICABLE** at registration; no receiving-agent handoff has occurred.
+- G5 — GitHub registration evidence: **PASS for the named repository branch**; repository, branch, paths, commits and blob SHAs are recorded below. Publication to `main`, merge and rebase were not performed or authorized.
 
 This document records D-J1; it does not constitute approval of the candidate design or any execution.
+
+### Post-registration readback evidence (2026-12-22)
+
+| Artifact | Path | Commit | Blob SHA | Exact readback |
+|---|---|---|---|---|
+| Independent review report | `TOS-ID-15-RT10-JR-001_v1.0_Focused_Independent_Review_Job_Object_Lifecycle.md` | `a16e0d3a04e22f2ac7effd96013afa469c4817e5` | `9431fba6fa347c24b5415e199dc8dc6e902b8b5a` | PASS — exact match to supplied attachment |
+| D-J1 decision record | `TOS-ID-15-RT10-DJ-001_v0.1_Job_Object_Lifecycle_Candidate_Disposition.md` | `1ad8ede7290b23cd84259616e46f00b12490b739` | `3b8b08249230b6ccfcd4cd17f26be07969414b57` | PASS — exact match to submitted content before this metadata update |
+
+The report and decision record are both present on the named branch. This verification does not establish Notion pointer integrity or publication to `main`.
 
 ## 10. Next action
 
